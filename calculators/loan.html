@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대출 이자 계산기 | 원리금균등·원금균등·만기일시 상환표</title>
+<meta name="description" content="대출금액과 금리, 기간을 넣으면 원리금균등·원금균등·만기일시 세 가지 상환방식의 월 상환액과 총 이자를 비교해 줍니다. 회차별 원금·이자·잔금 상환표를 바로 확인하세요.">
+<link rel="canonical" href="https://tools.hrhw-lv.com/calculators/loan.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-9571680296345219">
+<meta name="google-site-verification" content="rdKUUbniwfz6T7Qu24JqPL7slPKa-SV8PjS1WD-lwNM">
+<meta name="theme-color" content="#0f766e">
+<meta name="keywords" content="대출 이자 계산기, 원리금균등상환, 원금균등상환, 만기일시상환, 상환표, 주택담보대출 이자">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="생활 계산기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="대출 이자 계산기 | 원리금균등·원금균등·만기일시 상환표">
+<meta property="og:description" content="세 가지 상환방식의 월 상환액과 총 이자를 비교하고 회차별 상환표를 확인합니다.">
+<meta property="og:url" content="https://tools.hrhw-lv.com/calculators/loan.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="대출 이자 계산기">
+<meta name="twitter:description" content="상환방식별 월 상환액·총 이자·회차별 상환표.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css?v=20261206">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9571680296345219" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "대출 이자 계산기",
+    "url": "https://tools.hrhw-lv.com/calculators/loan.html",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "모든 웹 브라우저",
+    "inLanguage": "ko",
+    "description": "원리금균등·원금균등·만기일시 상환방식의 월 상환액과 총 이자, 회차별 상환표를 계산하는 무료 도구",
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+    "publisher": {"@type": "Organization", "name": "생활 계산기", "url": "https://tools.hrhw-lv.com/"}
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "홈", "item": "https://tools.hrhw-lv.com/"},
+      {"@type": "ListItem", "position": 2, "name": "대출 이자 계산기", "item": "https://tools.hrhw-lv.com/calculators/loan.html"}
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question", "name": "원리금균등과 원금균등은 무엇이 다른가요?",
+       "acceptedAnswer": {"@type": "Answer", "text": "원리금균등은 매달 내는 총액이 같고 그 안에서 이자 비중이 줄어듭니다. 초반 부담이 적지만 총 이자는 더 많습니다. 원금균등은 원금을 매달 똑같이 나눠 갚아 초반 상환액이 크고 매달 줄어들며, 총 이자는 원리금균등보다 적습니다."}},
+      {"@type": "Question", "name": "계산된 이자가 실제 은행 이자와 다른 이유는 무엇인가요?",
+       "acceptedAnswer": {"@type": "Answer", "text": "은행은 대출 실행일과 상환일 사이의 실제 일수로 이자를 계산하고, 3개월·6개월 변동금리처럼 금리가 바뀌는 상품은 회차마다 이율이 달라집니다. 이 계산기는 입력한 연이율이 만기까지 고정된다고 보고 1개월 단위로 계산합니다."}},
+      {"@type": "Question", "name": "만기일시상환은 어떤 경우에 쓰나요?",
+       "acceptedAnswer": {"@type": "Answer", "text": "만기까지 이자만 내다가 만기에 원금을 한 번에 갚는 방식입니다. 매달 부담이 가장 적지만 만기 때 목돈이 필요하고, 총 이자는 세 방식 중 가장 많습니다."}}
+    ]
+  }
+]
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../">
+      <span class="brand-mark" aria-hidden="true">계</span>
+      <span class="brand-text">생활 계산기</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../">홈</a>
+      <a href="salary.html">실수령액</a>
+      <a href="severance.html">퇴직금</a>
+      <a href="loan.html" aria-current="page">대출이자</a>
+      <a href="vat-margin.html">부가세</a>
+      <a href="rent-conversion.html">전월세</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="calc-hero">
+  <div class="wrap">
+    <p class="crumb"><a href="../">홈</a> › 대출 이자 계산기</p>
+    <h1>대출 이자 계산기</h1>
+    <p>대출금액과 금리, 기간을 넣으면 세 가지 상환방식의 월 상환액과 총 이자를 비교해 줍니다. 회차별로 원금과 이자가 어떻게 나뉘는지도 확인하세요.</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="calc-wrap">
+    <section class="panel" aria-labelledby="input-title">
+      <h2 id="input-title"><span class="dot" aria-hidden="true"></span>대출 조건</h2>
+
+      <div class="field">
+        <label for="amount">대출금액</label>
+        <div class="input-row">
+          <input type="text" id="amount" inputmode="numeric" value="30,000">
+          <span class="suffix">만원</span>
+        </div>
+        <span class="hint">예: 30,000 = 3억원</span>
+      </div>
+
+      <div class="field">
+        <label for="rate">연이율</label>
+        <div class="input-row">
+          <input type="text" id="rate" inputmode="decimal" value="4.5">
+          <span class="suffix">%</span>
+        </div>
+        <span class="hint">고정금리 가정. 변동금리는 현재 금리로 계산한 참고값입니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="months">기간</label>
+        <div class="input-row">
+          <input type="text" id="months" inputmode="numeric" value="360">
+          <span class="suffix">개월</span>
+        </div>
+        <span class="hint">30년 = 360개월, 5년 = 60개월</span>
+      </div>
+
+      <div class="field">
+        <label>상환방식</label>
+        <div class="seg" role="radiogroup" aria-label="상환방식">
+          <input type="radio" name="method" id="m-equal" value="equal" checked>
+          <label for="m-equal">원리금균등</label>
+          <input type="radio" name="method" id="m-principal" value="principal">
+          <label for="m-principal">원금균등</label>
+          <input type="radio" name="method" id="m-bullet" value="bullet">
+          <label for="m-bullet">만기일시</label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="grace">거치기간 (이자만 내는 기간)</label>
+        <div class="input-row">
+          <input type="text" id="grace" inputmode="numeric" value="0">
+          <span class="suffix">개월</span>
+        </div>
+        <span class="hint">없으면 0. 거치기간 동안은 이자만 냅니다.</span>
+      </div>
+
+      <p class="err" id="err" role="alert"></p>
+      <p class="notice">입력값은 서버로 전송되지 않습니다.</p>
+    </section>
+
+    <section aria-labelledby="result-title">
+      <div class="result">
+        <p class="label" id="result-title">첫 달 상환액</p>
+        <p class="big" id="r-pay">1,520,056원</p>
+        <p class="sub" id="r-sub">원리금균등 · 총 이자 247,220,135원</p>
+        <div class="result-grid">
+          <div class="cell"><p class="k">총 상환액</p><p class="v" id="r-total">547,220,135원</p></div>
+          <div class="cell"><p class="k">총 이자</p><p class="v" id="r-interest">247,220,135원</p></div>
+          <div class="cell"><p class="k">마지막 달 상환액</p><p class="v" id="r-last">1,520,056원</p></div>
+          <div class="cell"><p class="k">이자 비중</p><p class="v" id="r-ratio">45.2%</p></div>
+        </div>
+      </div>
+      <p class="notice" id="r-warn">금리가 만기까지 같다고 보고 계산한 값입니다. 실제 이자는 실행일·상환일의 실제 일수와 금리 변동에 따라 달라집니다.</p>
+    </section>
+  </div>
+
+  <section class="section tight" aria-labelledby="compare-title">
+    <div class="section-head">
+      <div>
+        <h2 id="compare-title" style="font-size:19px;margin:0">상환방식 비교</h2>
+        <p>같은 조건에서 방식만 바꾼 결과입니다.</p>
+      </div>
+    </div>
+    <div class="table-scroll">
+      <table class="data" id="compare">
+        <thead><tr><th scope="col">상환방식</th><th scope="col">첫 달</th><th scope="col">마지막 달</th><th scope="col">총 이자</th><th scope="col">총 상환액</th></tr></thead>
+        <tbody>
+          <tr><td>원리금균등</td><td id="c-equal-first">—</td><td id="c-equal-last">—</td><td id="c-equal-int">—</td><td id="c-equal-tot">—</td></tr>
+          <tr><td>원금균등</td><td id="c-prin-first">—</td><td id="c-prin-last">—</td><td id="c-prin-int">—</td><td id="c-prin-tot">—</td></tr>
+          <tr><td>만기일시</td><td id="c-bul-first">—</td><td id="c-bul-last">—</td><td id="c-bul-int">—</td><td id="c-bul-tot">—</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section tight" aria-labelledby="table-title">
+    <div class="section-head">
+      <div>
+        <h2 id="table-title" style="font-size:19px;margin:0">회차별 상환표</h2>
+        <p id="table-sub">선택한 상환방식 기준 · 원 단위 반올림</p>
+      </div>
+    </div>
+    <div class="table-scroll" style="max-height:480px;overflow-y:auto">
+      <table class="data" id="schedule">
+        <thead><tr><th scope="col">회차</th><th scope="col">상환액</th><th scope="col">원금</th><th scope="col">이자</th><th scope="col">남은 원금</th></tr></thead>
+        <tbody id="schedule-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="ad">
+    <p class="ad-label">광고</p>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9571680296345219" data-ad-slot="8635777028" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+</div>
+
+<article class="article">
+  <div class="wrap">
+    <h2>세 가지 상환방식의 차이</h2>
+    <div class="table-scroll">
+      <table class="data">
+        <thead><tr><th scope="col">방식</th><th scope="col">매달 상환액</th><th scope="col">총 이자</th><th scope="col">이런 경우에</th></tr></thead>
+        <tbody>
+          <tr><td>원리금균등</td><td>일정</td><td>중간</td><td>매달 나가는 돈을 예측하고 싶을 때 (주택담보대출의 일반적 방식)</td></tr>
+          <tr><td>원금균등</td><td>초반 많고 점점 감소</td><td>가장 적음</td><td>초반 상환 여력이 있고 이자를 줄이고 싶을 때</td></tr>
+          <tr><td>만기일시</td><td>이자만 (가장 적음)</td><td>가장 많음</td><td>만기 때 목돈이 들어올 계획이 있을 때</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>계산식</h2>
+    <ul>
+      <li><strong>원리금균등</strong>: 월 상환액 = 원금 × r ÷ (1 − (1+r)<sup>−n</sup>), r = 연이율 ÷ 12, n = 총 개월 수</li>
+      <li><strong>원금균등</strong>: 매달 원금 = 대출금 ÷ n, 이자 = 남은 원금 × r. 상환액은 매달 줄어듭니다.</li>
+      <li><strong>만기일시</strong>: 매달 이자 = 대출금 × r, 마지막 달에 원금 전액을 더해 갚습니다.</li>
+      <li><strong>거치기간</strong>이 있으면 그 기간에는 이자만 내고, 남은 기간으로 원금을 나눠 갚습니다.</li>
+    </ul>
+
+    <h2>예시: 3억원, 연 4.5%, 30년</h2>
+    <div class="table-scroll">
+      <table class="data">
+        <thead><tr><th scope="col">방식</th><th scope="col">첫 달</th><th scope="col">마지막 달</th><th scope="col">총 이자</th></tr></thead>
+        <tbody>
+          <tr><td>원리금균등</td><td>1,520,056원</td><td>1,520,056원</td><td>247,220,135원</td></tr>
+          <tr><td>원금균등</td><td>1,958,333원</td><td>836,458원</td><td>203,062,500원</td></tr>
+          <tr><td>만기일시</td><td>1,125,000원</td><td>301,125,000원</td><td>405,000,000원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="notice">원금균등은 첫 달 부담이 원리금균등보다 약 44만원 많지만, 30년 총 이자는 약 4,400만원 적습니다.</p>
+
+    <h2>계산에 반영되지 않은 것</h2>
+    <ul>
+      <li>실제 일수 기준 이자 계산(은행은 월별 28~31일을 반영)</li>
+      <li>변동금리·주기형 금리의 금리 변경</li>
+      <li>중도상환수수료와 중도상환으로 줄어드는 이자</li>
+      <li>인지세, 근저당 설정비, 보증료 등 부대비용</li>
+      <li>거치기간 중 이자만 내는 방식의 복리 처리(이 계산기는 단리로 계산)</li>
+    </ul>
+
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details>
+        <summary>원리금균등과 원금균등은 무엇이 다른가요?</summary>
+        <div class="a">
+          <p>원리금균등은 매달 내는 총액이 같고 그 안에서 이자 비중이 줄어듭니다. 초반 부담이 적지만 총 이자는 더 많습니다. 원금균등은 원금을 매달 똑같이 나눠 갚아 초반 상환액이 크고 매달 줄어들며, 총 이자는 원리금균등보다 적습니다.</p>
+        </div>
+      </details>
+      <details>
+        <summary>계산된 이자가 실제 은행 이자와 다른 이유는 무엇인가요?</summary>
+        <div class="a">
+          <p>은행은 대출 실행일과 상환일 사이의 실제 일수로 이자를 계산하고, 변동금리 상품은 회차마다 이율이 달라집니다. 이 계산기는 입력한 연이율이 만기까지 고정된다고 보고 1개월 단위로 계산합니다.</p>
+        </div>
+      </details>
+      <details>
+        <summary>만기일시상환은 어떤 경우에 쓰나요?</summary>
+        <div class="a">
+          <p>만기까지 이자만 내다가 만기에 원금을 한 번에 갚는 방식입니다. 매달 부담이 가장 적지만 만기 때 목돈이 필요하고, 총 이자는 세 방식 중 가장 많습니다.</p>
+        </div>
+      </details>
+      <details>
+        <summary>중도상환하면 이자가 얼마나 줄어드나요?</summary>
+        <div class="a">
+          <p>남은 원금이 줄어든 만큼 이후 이자가 줄어듭니다. 이 계산기에서는 대출금액을 남은 원금으로 바꾸고 기간을 남은 개월로 넣으면 줄어든 이자를 확인할 수 있습니다. 다만 중도상환수수료가 별도로 붙을 수 있습니다.</p>
+        </div>
+      </details>
+    </div>
+
+    <h2>근거 자료</h2>
+    <p class="src">원리금균등분할상환·원금균등분할상환·만기일시상환의 계산 방식은 은행권 대출 상품 설명서와 금융감독원 「금융소비자 정보포털 파인」의 상환방식 안내를 기준으로 했습니다. 이자 계산은 월 단위 단리·복리 표준식입니다.</p>
+    <p class="src">기준일 2026년 12월 6일.</p>
+
+    <h2>다른 계산기</h2>
+    <div class="related">
+      <a href="salary.html">연봉 실수령액 계산기<span>4대보험·소득세 공제</span></a>
+      <a href="severance.html">퇴직금 계산기<span>1일 평균임금</span></a>
+      <a href="vat-margin.html">부가세·마진율 계산기<span>공급가액·마진</span></a>
+      <a href="rent-conversion.html">전월세 전환율 계산기<span>법정 상한과 복비</span></a>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand"><span class="brand-mark small" aria-hidden="true">계</span> 생활 계산기</p>
+        <p class="footer-desc">직장인·자영업자·세입자를 위한 무료 계산기 모음</p>
+      </div>
+      <div>
+        <p class="footer-title">계산기</p>
+        <ul class="footer-links">
+          <li><a href="salary.html">연봉 실수령액</a></li>
+          <li><a href="severance.html">퇴직금</a></li>
+          <li><a href="loan.html">대출 이자</a></li>
+          <li><a href="vat-margin.html">부가세·마진율</a></li>
+          <li><a href="rent-conversion.html">전월세 전환율</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">사이트</p>
+        <ul class="footer-links">
+          <li><a href="../about.html">사이트 소개</a></li>
+          <li><a href="../privacy.html">개인정보처리방침</a></li>
+          <li><a href="https://law.hrhw-lv.com/">생활법률 체크노트</a></li>
+          <li><a href="https://biz.hrhw-lv.com/">1인 창업 실무노트</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 생활 계산기. 계산 결과는 참고용 모의계산이며, 실제 금액은 각 기관의 고지서와 계약서를 기준으로 확인하세요.</p>
+      <p>이 사이트는 Google AdSense 광고를 게재하며, 광고 수익은 운영에 사용됩니다.</p>
+    </div>
+  </div>
+</footer>
+<script src="../assets/calc.js?v=20261206"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+
+  function simulate(P, annualRate, n, method, grace) {
+    var r = annualRate / 100 / 12;
+    var rows = [];
+    var totalInterest = 0;
+    var bal = P;
+    grace = Math.min(grace, n - 1);
+    var amortN = n - grace;
+
+    if (method === 'equal') {
+      var pay = r === 0 ? P / amortN : P * r / (1 - Math.pow(1 + r, -amortN));
+      for (var i = 1; i <= n; i++) {
+        var interest = bal * r;
+        var principal = i <= grace ? 0 : (i === n ? bal : pay - interest);
+        if (i > grace && i < n && principal > bal) principal = bal;
+        var payment = principal + interest;
+        bal = Math.max(0, bal - principal);
+        totalInterest += interest;
+        rows.push({ i: i, pay: payment, prin: principal, int: interest, bal: bal });
+      }
+    } else if (method === 'principal') {
+      var perPrin = P / amortN;
+      for (var j = 1; j <= n; j++) {
+        var interest2 = bal * r;
+        var principal2 = j <= grace ? 0 : (j === n ? bal : Math.min(perPrin, bal));
+        var payment2 = principal2 + interest2;
+        bal = Math.max(0, bal - principal2);
+        totalInterest += interest2;
+        rows.push({ i: j, pay: payment2, prin: principal2, int: interest2, bal: bal });
+      }
+    } else {
+      for (var k = 1; k <= n; k++) {
+        var interest3 = P * r;
+        var principal3 = k === n ? P : 0;
+        var payment3 = principal3 + interest3;
+        bal = principal3 > 0 ? 0 : P;
+        totalInterest += interest3;
+        rows.push({ i: k, pay: payment3, prin: principal3, int: interest3, bal: bal });
+      }
+    }
+    return {
+      rows: rows,
+      first: rows.length ? rows[0].pay : 0,
+      last: rows.length ? rows[rows.length - 1].pay : 0,
+      interest: totalInterest
+    };
+  }
+
+  function pct(a, b) { return b > 0 ? (a / b * 100).toFixed(1) + '%' : '—'; }
+
+  function calc() {
+    var P = CALC.manwonToWon($('amount').value);
+    var rate = CALC.parse($('rate').value);
+    var n = Math.round(CALC.parse($('months').value));
+    var grace = Math.round(CALC.parse($('grace').value)) || 0;
+    var method = document.querySelector('input[name="method"]:checked').value;
+
+    if (P <= 0) { CALC.showError($('err'), '대출금액을 입력해 주세요.'); return; }
+    if (n <= 0) { CALC.showError($('err'), '기간(개월)을 입력해 주세요.'); return; }
+    if (n > 600) { CALC.showError($('err'), '기간은 600개월(50년)까지만 계산합니다.'); return; }
+    if (rate < 0) { CALC.showError($('err'), '연이율은 0% 이상이어야 합니다.'); return; }
+    CALC.showError($('err'), '');
+
+    var res = simulate(P, rate, n, method, grace);
+    var names = { equal: '원리금균등', principal: '원금균등', bullet: '만기일시' };
+    var totalPay = P + res.interest;
+
+    $('r-pay').textContent = CALC.num(res.first) + '원';
+    $('r-sub').textContent = names[method] + ' · ' + n + '개월 · 총 이자 ' + CALC.num(res.interest) + '원';
+    $('r-total').textContent = CALC.num(totalPay) + '원';
+    $('r-interest').textContent = CALC.num(res.interest) + '원';
+    $('r-last').textContent = CALC.num(res.last) + '원';
+    $('r-ratio').textContent = pct(res.interest, totalPay);
+
+    ['equal', 'principal', 'bullet'].forEach(function (m) {
+      var s = simulate(P, rate, n, m, grace);
+      var map = { equal: 'equal', principal: 'prin', bullet: 'bul' };
+      var k = map[m];
+      $('c-' + k + '-first').textContent = CALC.num(s.first) + '원';
+      $('c-' + k + '-last').textContent = CALC.num(s.last) + '원';
+      $('c-' + k + '-int').textContent = CALC.num(s.interest) + '원';
+      $('c-' + k + '-tot').textContent = CALC.num(P + s.interest) + '원';
+    });
+
+    var body = $('schedule-body');
+    var html = [];
+    for (var i = 0; i < res.rows.length; i++) {
+      var row = res.rows[i];
+      html.push('<tr><td>' + row.i + '</td><td>' + CALC.num(row.pay) + '원</td><td>' + CALC.num(row.prin) + '원</td><td>' + CALC.num(row.int) + '원</td><td>' + CALC.num(row.bal) + '원</td></tr>');
+    }
+    body.innerHTML = html.join('');
+    $('table-sub').textContent = names[method] + ' · ' + n + '개월 · 거치 ' + grace + '개월';
+  }
+
+  ['m-equal', 'm-principal', 'm-bullet'].forEach(function (id) {
+    $(id).addEventListener('change', calc);
+  });
+  CALC.bindComma($('amount'), calc);
+  CALC.bindComma($('rate'), calc);
+  CALC.bindComma($('months'), calc);
+  CALC.bindComma($('grace'), calc);
+  calc();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+/* 공통 계산 도우미 — tools.hrhw-lv.com */
+(function (global) {
+  'use strict';
+
+  var CALC = {};
+
+  // 10원 미만 절사 (실무 관행)
+  CALC.floor10 = function (n) {
+    if (!isFinite(n)) return 0;
+    return Math.floor(n / 10) * 10;
+  };
+  CALC.floor1 = function (n) {
+    if (!isFinite(n)) return 0;
+    return Math.floor(n);
+  };
+  CALC.round1 = function (n) {
+    if (!isFinite(n)) return 0;
+    return Math.round(n);
+  };
+
+  // 숫자 → "1,234,567"
+  CALC.num = function (n) {
+    if (!isFinite(n)) return '0';
+    return Math.round(n).toLocaleString('ko-KR');
+  };
+
+  // 숫자 → "123만 4,567원" 형태 (요약용)
+  CALC.won = function (n) {
+    n = Math.round(n || 0);
+    var man = Math.floor(n / 10000);
+    var rest = n % 10000;
+    if (man === 0) return CALC.num(rest) + '원';
+    if (rest === 0) return CALC.num(man) + '만원';
+    return CALC.num(man) + '만 ' + CALC.num(rest) + '원';
+  };
+
+  // 입력 문자열 → 숫자 (콤마·공백·원·만원 제거)
+  CALC.parse = function (raw) {
+    if (typeof raw === 'number') return isFinite(raw) ? raw : 0;
+    if (!raw) return 0;
+    var s = String(raw).replace(/,/g, '').replace(/\s/g, '').replace(/원|만원|만|%/g, '');
+    var v = parseFloat(s);
+    return isFinite(v) ? v : 0;
+  };
+
+  // 만원 단위 입력 → 원
+  CALC.manwonToWon = function (raw) {
+    return CALC.parse(raw) * 10000;
+  };
+
+  // 숫자 입력칸에 콤마 자동 삽입
+  CALC.bindComma = function (el, onChange) {
+    if (!el) return;
+    el.addEventListener('input', function () {
+      var digits = el.value.replace(/[^0-9.]/g, '');
+      var parts = digits.split('.');
+      var intPart = parts[0].replace(/^0+(?=\d)/, '');
+      var out = intPart.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+      if (parts.length > 1) out += '.' + parts[1].slice(0, 2);
+      el.value = out;
+      if (typeof onChange === 'function') onChange();
+    });
+  };
+
+  // 오류 표시
+  CALC.showError = function (el, msg) {
+    if (!el) return;
+    if (msg) {
+      el.textContent = msg;
+      el.classList.add('show');
+    } else {
+      el.textContent = '';
+      el.classList.remove('show');
+    }
+  };
+
+  global.CALC = CALC;
+})(window);
