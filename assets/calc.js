@@ -24,14 +24,19 @@
     return Math.round(n).toLocaleString('ko-KR');
   };
 
-  // 숫자 → "123만 4,567원" 형태 (요약용)
+  // 숫자 → "1억 2,000만원" 형태 (요약용)
   CALC.won = function (n) {
     n = Math.round(n || 0);
-    var man = Math.floor(n / 10000);
-    var rest = n % 10000;
-    if (man === 0) return CALC.num(rest) + '원';
-    if (rest === 0) return CALC.num(man) + '만원';
-    return CALC.num(man) + '만 ' + CALC.num(rest) + '원';
+    var sign = n < 0 ? '-' : '';
+    n = Math.abs(n);
+    var eok = Math.floor(n / 100000000);
+    var man = Math.floor((n % 100000000) / 10000);
+    var won = n % 10000;
+    var parts = [];
+    if (eok) parts.push(eok.toLocaleString('ko-KR') + '억');
+    if (man) parts.push(man.toLocaleString('ko-KR') + '만');
+    if (won || parts.length === 0) parts.push(won.toLocaleString('ko-KR') + '원');
+    return sign + parts.join(' ');
   };
 
   // 입력 문자열 → 숫자 (콤마·공백·원·만원 제거)
