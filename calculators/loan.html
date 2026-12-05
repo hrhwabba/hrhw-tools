@@ -382,10 +382,10 @@
     var grace = Math.round(CALC.parse($('grace').value)) || 0;
     var method = document.querySelector('input[name="method"]:checked').value;
 
-    if (P <= 0) { CALC.showError($('err'), '대출금액을 입력해 주세요.'); return; }
-    if (n <= 0) { CALC.showError($('err'), '기간(개월)을 입력해 주세요.'); return; }
-    if (n > 600) { CALC.showError($('err'), '기간은 600개월(50년)까지만 계산합니다.'); return; }
-    if (rate < 0) { CALC.showError($('err'), '연이율은 0% 이상이어야 합니다.'); return; }
+    if (P <= 0) { CALC.fail($('err'), '대출금액을 입력해 주세요.'); return; }
+    if (n <= 0) { CALC.fail($('err'), '기간(개월)을 입력해 주세요.'); return; }
+    if (n > 600) { CALC.fail($('err'), '기간은 600개월(50년)까지만 계산합니다.'); return; }
+    if (rate < 0) { CALC.fail($('err'), '연이율은 0% 이상이어야 합니다.'); return; }
     CALC.showError($('err'), '');
 
     var res = simulate(P, rate, n, method, grace);

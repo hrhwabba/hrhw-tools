@@ -397,6 +397,14 @@
     return Math.max(200000, 500000 - (total - 120000000) * 0.5);
   }
 
+  var DETAIL_IDS = ['d-pen-base','d-pen','d-health-base','d-health','d-ltc','d-ltc-base','d-emp-base','d-emp','d-tax-base','d-tax-rate','d-tax','d-local','d-total','d-net'];
+  function blankDetail() {
+    DETAIL_IDS.forEach(function (id) {
+      var el = $(id);
+      if (el) el.textContent = '—';
+    });
+  }
+
   function calc() {
     var isYear = $('mode-year').checked;
     var pay = CALC.manwonToWon($('pay').value);
@@ -411,7 +419,8 @@
     }
 
     if (!pay || pay <= 0) {
-      CALC.showError($('err'), '연봉(또는 월급)을 입력해 주세요.');
+      CALC.fail($('err'), '연봉(또는 월급)을 입력해 주세요.');
+      blankDetail();
       return;
     }
     CALC.showError($('err'), '');
@@ -449,7 +458,7 @@
     var netMonthly = monthlyGross - deductMonthly;
 
     $('r-net').textContent = CALC.num(netMonthly) + '원';
-    $('r-annual').textContent = '연 실수령액 ' + CALC.num(netMonthly * 12) + '원 · 세전 월급 ' + CALC.num(monthlyGross) + '원';
+    $('r-annual').textContent = '연 실수령액 ' + CALC.num(netMonthly * 12) + '원 · 세전 월급 ' + CALC.num(Math.floor(monthlyGross)) + '원';
     $('r-ins').textContent = CALC.num(insMonthly) + '원';
     $('r-tax').textContent = CALC.num(taxMonthly + localMonthly) + '원';
     $('r-deduct').textContent = CALC.num(deductMonthly) + '원';
@@ -457,10 +466,10 @@
 
     $('d-pen-base').textContent = CALC.num(penBase) + '원' + (penBase < monthlyGross ? ' (상한 적용)' : '');
     $('d-pen').textContent = CALC.num(pen) + '원';
-    $('d-health-base').textContent = CALC.num(monthlyGross) + '원';
+    $('d-health-base').textContent = CALC.num(Math.floor(monthlyGross)) + '원';
     $('d-health').textContent = CALC.num(health) + '원';
     $('d-ltc').textContent = CALC.num(ltc) + '원';
-    $('d-emp-base').textContent = CALC.num(monthlyGross) + '원';
+    $('d-emp-base').textContent = CALC.num(Math.floor(monthlyGross)) + '원';
     $('d-emp').textContent = CALC.num(emp) + '원';
     $('d-tax-base').textContent = '과세표준 ' + CALC.num(taxBase) + '원';
     $('d-tax-rate').textContent = Math.round(b.rate * 100) + '%';

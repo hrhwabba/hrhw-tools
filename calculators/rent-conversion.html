@@ -376,14 +376,14 @@
   function calcConv() {
     var toMonth = $('c-to-month').checked;
     var rate = CALC.parse($('c-rate').value);
-    if (rate <= 0 || rate > 100) { CALC.showError($('c-err'), '전환율을 0보다 크고 100 이하로 입력하세요.'); return; }
+    if (rate <= 0 || rate > 100) { CALC.fail($('c-err'), '전환율을 0보다 크고 100 이하로 입력하세요.'); return; }
     CALC.showError($('c-err'), '');
 
     if (toMonth) {
       var deposit = CALC.manwonToWon($('m-deposit').value);
       var convert = CALC.manwonToWon($('m-convert').value);
-      if (convert <= 0) { CALC.showError($('c-err'), '월세로 바꿀 금액을 입력해 주세요.'); return; }
-      if (convert > deposit) { CALC.showError($('c-err'), '전환 금액이 보증금보다 클 수 없습니다.'); return; }
+      if (convert <= 0) { CALC.fail($('c-err'), '월세로 바꿀 금액을 입력해 주세요.'); return; }
+      if (convert > deposit) { CALC.fail($('c-err'), '전환 금액이 보증금보다 클 수 없습니다.'); return; }
       var monthly = convert * (rate / 100) / 12;
       var remain = deposit - convert;
 
@@ -399,7 +399,7 @@
     } else {
       var dep2 = CALC.manwonToWon($('d-deposit').value);
       var mon2 = CALC.manwonToWon($('d-monthly').value);
-      if (mon2 <= 0) { CALC.showError($('c-err'), '현재 월세를 입력해 주세요.'); return; }
+      if (mon2 <= 0) { CALC.fail($('c-err'), '현재 월세를 입력해 주세요.'); return; }
       var converted = mon2 * 12 / (rate / 100);
       var total = dep2 + converted;
 
@@ -462,7 +462,7 @@
     var isSale = $('t-sale').checked;
     var dep = CALC.manwonToWon($('f-deposit').value);
     var rent = CALC.manwonToWon($('f-rent').value);
-    if (dep <= 0 && rent <= 0) { CALC.showError($('f-err'), '보증금 또는 거래금액을 입력해 주세요.'); return; }
+    if (dep <= 0 && rent <= 0) { CALC.fail($('f-err'), '보증금 또는 거래금액을 입력해 주세요.'); return; }
     CALC.showError($('f-err'), '');
 
     var base = dep;

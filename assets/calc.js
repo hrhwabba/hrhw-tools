@@ -62,6 +62,21 @@
     });
   };
 
+  // 오류 표시 + 결과 비우기 (잘못된 입력으로 이전 결과가 남는 것을 막음)
+  CALC.fail = function (errEl, msg) {
+    CALC.showError(errEl, msg);
+    var scope = errEl && errEl.closest ? errEl.closest('.calc-wrap') : null;
+    if (!scope) return;
+    var r = scope.querySelector('.result');
+    if (!r) return;
+    var big = r.querySelector('.big');
+    if (big) big.textContent = '—';
+    var sub = r.querySelector('.sub');
+    if (sub) sub.textContent = '입력값을 확인하세요';
+    var vals = r.querySelectorAll('.v');
+    for (var i = 0; i < vals.length; i++) vals[i].textContent = '—';
+  };
+
   // 오류 표시
   CALC.showError = function (el, msg) {
     if (!el) return;

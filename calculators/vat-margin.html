@@ -413,7 +413,7 @@
   function calcVat() {
     var rev = $('v-rev').checked;
     var amt = CALC.parse($('vat-amount').value);
-    if (amt <= 0) { CALC.showError($('vat-err'), '금액을 입력해 주세요.'); return; }
+    if (amt <= 0) { CALC.fail($('vat-err'), '금액을 입력해 주세요.'); return; }
     CALC.showError($('vat-err'), '');
 
     var supply, tax, total;
@@ -454,8 +454,8 @@
     var ship = CALC.parse($('m-ship').value);
     var costHasVat = $('m-cost-vat').checked;
 
-    if (price <= 0) { CALC.showError($('m-err'), '판매가를 입력해 주세요.'); return; }
-    if (feeRate < 0 || feeRate > 100) { CALC.showError($('m-err'), '수수료율은 0~100% 사이로 입력하세요.'); return; }
+    if (price <= 0) { CALC.fail($('m-err'), '판매가를 입력해 주세요.'); return; }
+    if (feeRate < 0 || feeRate > 100) { CALC.fail($('m-err'), '수수료율은 0~100% 사이로 입력하세요.'); return; }
     CALC.showError($('m-err'), '');
 
     var supply = price / 1.1;
@@ -489,7 +489,7 @@
     var rev = CALC.parse($('s-rev').value);
     var rate = parseFloat($('s-industry').value);
     var credit = CALC.parse($('s-credit').value);
-    if (rev <= 0) { CALC.showError($('s-err'), '연 매출을 입력해 주세요.'); return; }
+    if (rev <= 0) { CALC.fail($('s-err'), '연 매출을 입력해 주세요.'); return; }
     CALC.showError($('s-err'), '');
 
     var before = rev * rate * 0.1;
