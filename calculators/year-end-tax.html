@@ -203,13 +203,13 @@
     <section aria-labelledby="result-title">
       <div class="result">
         <p class="label" id="result-title">연말정산 예상 결과</p>
-        <p class="big" id="r-diff">1,226,250원 환급</p>
-        <p class="sub" id="r-sub">결정세액 1,562,484원 · 기납부세액 2,788,734원 (자동 추정)</p>
+        <p class="big" id="r-diff">326,250원 환급</p>
+        <p class="sub" id="r-sub">결정세액 2,462,466원 · 기납부세액 2,788,716원 (자동 추정)</p>
         <div class="result-grid">
-          <div class="cell"><p class="k">산출세액</p><p class="v" id="r-gross-tax">3,122,484원</p></div>
-          <div class="cell"><p class="k">세액공제 합계</p><p class="v" id="r-credit">1,560,000원</p></div>
-          <div class="cell"><p class="k">결정세액 (소득세)</p><p class="v" id="r-decided">1,562,484원</p></div>
-          <div class="cell"><p class="k">지방소득세 포함 환급액</p><p class="v" id="r-local">1,348,875원</p></div>
+          <div class="cell"><p class="k">산출세액</p><p class="v" id="r-gross-tax">3,122,466원</p></div>
+          <div class="cell"><p class="k">세액공제 합계</p><p class="v" id="r-credit">660,000원</p></div>
+          <div class="cell"><p class="k">결정세액 (소득세)</p><p class="v" id="r-decided">2,462,466원</p></div>
+          <div class="cell"><p class="k">지방소득세 포함 환급액</p><p class="v" id="r-local">358,875원</p></div>
         </div>
       </div>
       <p class="notice">모의계산입니다. 의료비·교육비·기부금·보장성보험료 세액공제와 전통시장·대중교통 카드 추가한도는 반영하지 않아 실제 환급액이 더 커질 수 있습니다.</p>
@@ -234,7 +234,7 @@
           <tr><td>4대보험료 공제</td><td>국민연금·건강·장기요양·고용 근로자 부담분</td><td id="d-ins">4,858,560원</td></tr>
           <tr><td>신용카드 등 소득공제</td><td>총급여 25% 초과분 × 공제율 (한도 적용)</td><td id="d-card">2,175,000원</td></tr>
           <tr class="total"><td>소득공제 합계</td><td colspan="1">근로소득금액 한도 내</td><td id="d-ded">8,533,440원</td></tr>
-          <tr class="total"><td>과세표준</td><td>총급여 − 근로소득공제 − 소득공제</td><td id="d-base">29,216,560원</td></tr>
+          <tr class="total"><td>과세표준</td><td>총급여 − 근로소득공제 − 소득공제</td><td id="d-base">29,216,440원</td></tr>
         </tbody>
       </table>
     </div>
@@ -254,12 +254,12 @@
           <tr><th scope="col">항목</th><th scope="col">기준</th><th scope="col">금액</th></tr>
         </thead>
         <tbody>
-          <tr><td>산출세액</td><td id="d-rate">과세표준 × 15% − 누진공제 1,260,000원</td><td id="d-tax">3,122,484원</td></tr>
+          <tr><td>산출세액</td><td id="d-rate">과세표준 × 15% − 누진공제 1,260,000원</td><td id="d-tax">3,122,466원</td></tr>
           <tr><td>근로소득세액공제</td><td>산출세액×55%(130만원 초과분 30%), 총급여 한도</td><td id="d-c-labor">660,000원</td></tr>
           <tr><td>자녀세액공제</td><td>1명 25만·2명 55만·3명 이상 95만원</td><td id="d-c-child">0원</td></tr>
-          <tr><td>연금계좌 세액공제</td><td>납입액 × 15%(총급여 5,500만원 초과 12%)</td><td id="d-c-pension">900,000원</td></tr>
+          <tr><td>연금계좌 세액공제</td><td>납입액 × 15%(총급여 5,500만원 초과 12%)</td><td id="d-c-pension">0원</td></tr>
           <tr><td>월세 세액공제</td><td>월세 × 17%(총급여 5,500만원 초과 15%)</td><td id="d-c-rent">0원</td></tr>
-          <tr class="total"><td>결정세액</td><td>산출세액 − 세액공제</td><td id="d-decided">1,562,484원</td></tr>
+          <tr class="total"><td>결정세액</td><td>산출세액 − 세액공제</td><td id="d-decided">2,462,466원</td></tr>
         </tbody>
       </table>
     </div>
@@ -269,10 +269,10 @@
           <tr><th scope="col">환급액 계산</th><th scope="col">금액</th></tr>
         </thead>
         <tbody>
-          <tr><td>기납부세액 (회사가 뗀 소득세)</td><td id="d-prepaid">2,788,734원</td></tr>
-          <tr><td>− 결정세액 (소득세)</td><td id="d-decided2">1,562,484원</td></tr>
-          <tr class="total"><td>환급액 (소득세)</td><td id="d-refund">1,226,250원</td></tr>
-          <tr><td>지방소득세 10% 포함</td><td id="d-refund-local">1,348,875원</td></tr>
+          <tr><td>기납부세액 (회사가 뗀 소득세)</td><td id="d-prepaid">2,788,716원</td></tr>
+          <tr><td>− 결정세액 (소득세)</td><td id="d-decided2">2,462,466원</td></tr>
+          <tr class="total"><td>환급액 (소득세)</td><td id="d-refund">326,250원</td></tr>
+          <tr><td>지방소득세 10% 포함</td><td id="d-refund-local">358,875원</td></tr>
         </tbody>
       </table>
     </div>
@@ -510,7 +510,7 @@
     $('d-ded').textContent = CALC.num(a.dedApplied) + '원';
     $('d-base').textContent = CALC.num(a.taxBase) + '원';
 
-    if (cardCredit + checkCard > 0) {
+    if (creditCard + checkCard > 0) {
       var msg = '카드 사용액 ' + CALC.num(creditCard + checkCard) + '원 − 최저사용금액 ' + CALC.num(r.threshold) + '원(총급여 25%) 기준으로 계산했습니다.';
       if (r.cardDed >= r.cardLimit && r.cardRaw > r.cardLimit) msg += ' 공제 한도 ' + CALC.num(r.cardLimit) + '원을 넘어 한도까지만 반영했습니다.';
       if (r.cardDed === 0) msg += ' 사용액이 최저사용금액을 넘지 않아 공제가 0원입니다.';
