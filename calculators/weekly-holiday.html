@@ -167,9 +167,9 @@
           <tr><th scope="col">단계</th><th scope="col">계산</th><th scope="col">값</th></tr>
         </thead>
         <tbody>
-          <tr><td>1주 소정근로시간</td><td>하루 5시간 × 주 3일</td><td id="d-hours">15시간</td></tr>
+          <tr><td>1주 소정근로시간</td><td id="d-calc-hours">하루 5시간 × 주 3일</td><td id="d-hours">15시간</td></tr>
           <tr><td>15시간 요건</td><td>4주 평균 1주 소정근로시간 15시간 이상</td><td id="d-check">충족</td></tr>
-          <tr><td>주휴시간</td><td>15시간 ÷ 40 × 8 (최대 8시간)</td><td id="d-holiday-hours">3시간</td></tr>
+          <tr><td>주휴시간</td><td id="d-calc-holiday">15시간 ÷ 40 × 8 (최대 8시간)</td><td id="d-holiday-hours">3시간</td></tr>
           <tr><td>주휴수당 (1주)</td><td>주휴시간 × 시급</td><td id="d-pay">30,960원</td></tr>
           <tr class="total"><td>월 환산 주휴수당</td><td>1주 주휴수당 × 4.345주</td><td id="d-month">134,529원</td></tr>
         </tbody>
@@ -346,7 +346,9 @@
     if (!wage || wage <= 0) {
       CALC.fail($('err'), '시급을 입력해 주세요.');
       $('d-hours').textContent = '—';
+      $('d-calc-hours').textContent = '—';
       $('d-check').textContent = '—';
+      $('d-calc-holiday').textContent = '—';
       $('d-holiday-hours').textContent = '—';
       $('d-pay').textContent = '—';
       $('d-month').textContent = '—';
@@ -355,7 +357,9 @@
     if (!perDay || perDay <= 0 || !days || days <= 0) {
       CALC.fail($('err'), '하루 근무시간과 주 근무일수를 입력해 주세요.');
       $('d-hours').textContent = '—';
+      $('d-calc-hours').textContent = '—';
       $('d-check').textContent = '—';
+      $('d-calc-holiday').textContent = '—';
       $('d-holiday-hours').textContent = '—';
       $('d-pay').textContent = '—';
       $('d-month').textContent = '—';
@@ -374,6 +378,8 @@
       attended: attended
     });
 
+    $('d-calc-hours').textContent = '하루 ' + CALC.num(perDay) + '시간 × 주 ' + CALC.num(days) + '일';
+    $('d-calc-holiday').textContent = (r.weeklyHours >= 40 ? '주 40시간 이상 → 8시간' : CALC.num(r.weeklyHours) + '시간 ÷ 40 × 8');
     $('r-hours').textContent = hours(r.weeklyHours);
     $('r-work').textContent = CALC.num(r.workPay) + '원';
     $('r-week').textContent = CALC.num(r.weekTotal) + '원';
