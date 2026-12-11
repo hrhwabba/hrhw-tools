@@ -242,7 +242,7 @@
           <div class="cell"><p class="k">적용 비율</p><p class="v" id="r-which">하한 적용</p></div>
         </div>
       </div>
-      <p class="notice">2026년 상한액 68,100원·하한액 66,048원(8시간 기준) 적용. 실제 지급액은 이직확인서와 고용센터 판정에 따라 달라집니다.</p>
+      <p class="notice" id="r-note">2026년 상한액 68,100원·하한액 66,048원(8시간 기준) 적용. 실제 지급액은 이직확인서와 고용센터 판정에 따라 달라집니다.</p>
     </section>
   </div>
 
@@ -527,7 +527,7 @@
     $('d-base-f').textContent = '3개월 임금 총액 ' + CALC.num(wage) + '원 ÷ 92일';
     $('d-base').textContent = CALC.num(base) + '원';
     $('d-raw').textContent = CALC.num(raw) + '원';
-    $('d-cap-f').textContent = r.label + '년 1일 상한';
+    $('d-cap-f').textContent = year === '2027' ? '2027년 상한 미고시 · 2026년 값 잠정' : r.label + '년 1일 상한';
     $('d-cap').textContent = CALC.num(r.cap) + '원';
     $('d-low-f').textContent = '최저임금 ' + CALC.num(r.min) + '원 × ' + hours + '시간 × 0.8';
     $('d-low').textContent = CALC.num(low) + '원';
@@ -535,6 +535,10 @@
     $('d-days-f').textContent = (age >= 50 || disabled ? '50세 이상·장애인' : '50세 미만') + ' · ' + DAYS_LABEL[insured];
     $('d-days').textContent = days + '일';
     $('d-total').textContent = CALC.num(day * days) + '원';
+
+    $('r-note').textContent = (year === '2027')
+      ? '2027년 이직 기준 최저임금 10,700원으로 하한 68,480원(8시간)을 적용합니다. 2027년 상한액은 고시 전이라 2026년 상한 68,100원을 잠정 적용하며, 하한이 더 높으면 하한을 씁니다. 실제 지급액은 이직확인서와 고용센터 판정에 따라 달라집니다.'
+      : '2026년 상한액 68,100원·하한액 66,048원(8시간 기준) 적용. 실제 지급액은 이직확인서와 고용센터 판정에 따라 달라집니다.';
   }
 
   CALC.bindComma($('age'), calc);
