@@ -1,6 +1,6 @@
 # 생활 계산기 (tools.hrhw-lv.com)
 
-직장인·자영업자·세입자를 위한 무료 계산기 7종을 정적 HTML로 제공하는 사이트입니다.
+직장인·자영업자·세입자를 위한 무료 계산기 10종을 정적 HTML로 제공하는 사이트입니다.
 
 ## 구성
 - `/` — 계산기 허브
@@ -8,9 +8,14 @@
 - `/calculators/weekly-holiday.html` — 주휴수당 (2026년 최저시급 10,320원, 주 15시간 요건)
 - `/calculators/year-end-tax.html` — 연말정산 환급액 (2026년 귀속, 카드·연금계좌·월세 공제)
 - `/calculators/severance.html` — 퇴직금 (근로기준법 1일 평균임금)
+- `/calculators/unemployment.html` — 실업급여·구직급여 (2026년 상한 68,100원·하한 66,048원, 소정급여일수)
+- `/calculators/withholding-33.html` — 3.3% 원천징수·실수령액 (소득세 3%+지방소득세 0.3%, 소액부징수)
+- `/calculators/simplified-vat.html` — 간이과세자 부가세 (업종 부가율 15~40%, 4,800만원 면제, 카드 1.3%)
 - `/calculators/loan.html` — 대출 이자 (원리금균등·원금균등·만기일시)
 - `/calculators/vat-margin.html` — 부가세·마진율·간이과세
 - `/calculators/rent-conversion.html` — 전월세 전환율·중개보수
+- `/contact.html`, `/terms.html`, `/disclaimer.html`, `/privacy.html`, `/about.html` — 문의·약관·면책·개인정보·소개
+- `/assets/og/` — 페이지별 1200×630 공유 이미지(og:image)
 - `/assets/style.css`, `/assets/calc.js` — 공용 스타일과 계산 도우미(주휴수당 `CALC.weeklyHoliday`, 연말정산 `CALC.yearEndTax` 포함)
 
 ## 운영 메모
@@ -26,3 +31,12 @@
 
 - 최저임금이 바뀌면 `calculators/weekly-holiday.html`의 기본 시급과 예시 표를 고칩니다.
 - 세법(소득세법 제47조·제59조의2·제59조의3, 조세특례제한법 제126조의2·제95조의2)이 바뀌면 `assets/calc.js`의 `CALC.yearEndTax` 안 상수(카드 한도·공제율·자녀 공제액)를 고칩니다.
+
+## 빌드
+공통 부분(내비게이션·푸터·og:image·정책 페이지·sitemap)은 `work/build/tools_site.py`에서 만듭니다.
+
+    python3 work/build/tools_site.py          # 정책 페이지·새 계산기·공통 영역 갱신
+    python3 work/build/tools_site.py --patch  # 기존 페이지의 내비·푸터·og만 갱신
+
+새 계산기 본문은 `work/build/tools_p_unemployment.py`, `tools_p_withholding.py`,
+`tools_p_simplified_vat.py`에 있습니다. 요율이 바뀌면 각 파일의 상수와 표를 함께 고칩니다.
