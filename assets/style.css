@@ -226,7 +226,7 @@ details.more-rows summary{cursor:pointer;font-size:13.5px;font-weight:600;color:
 
 /* 내비 19개 한 줄 유지 (데스크톱) */
 @media (min-width:1040px){
-  .site-header .wrap{max-width:1280px}
-  .nav{gap:1px}
-  .nav a{font-size:12.5px;padding:6px 7px}
+  .site-header .wrap{max-width:1360px}
+  .nav{gap:0}
+  .nav a{font-size:12px;padding:6px 6px;letter-spacing:-.01em}
 }
