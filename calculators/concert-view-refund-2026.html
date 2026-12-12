@@ -479,10 +479,10 @@
     var score = 0;
     if (grade === 'general') score += 3;
     else if (grade === 'vague') score += 2;
-    else if (grade === 'unknown') score += 1;
-    // restricted = 0
+    else if (grade === 'restricted') score -= 3;
+    else score += 1;
     if (cause === 'structure' || cause === 'screen' || cause === 'pillar') score += 2;
-    else score += 0;
+    else score -= 4;
     if (degree === 'most') score += 3;
     else if (degree === 'half') score += 2;
     else if (degree === 'some') score += 1;
