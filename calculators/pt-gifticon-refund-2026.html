@@ -526,7 +526,7 @@
       $('r-big').textContent = won(refund);
       $('r-sub').textContent = '총 계약대금 ' + won(total) + '의 10% 위약금 ' + won(penalty) + ' · 이용분 ' + won(usedAmt) + ' 공제';
       $('detail-note').textContent = '10%를 넘는 위약금, 정상가 기준 공제, 카드 수수료·사은품 비용 공제는 소비자분쟁해결기준과 약관규제법상 다툴 수 있습니다.';
-      $('r-note').textContent = '소비자분쟁해결기준(체육시설업)의 소비자 귀책 중도해지 기준입니다. 계약서에 별도 약정이 있으면 그 약정과 법령을 함께 놓고 다툴 수 있습니다.';
+      $('r-note').textContent = '소비자분쟁해결기준(고시 제2019-9호) 체육시설업·헬스·피트니스업의 소비자 귀책 중도해지 기준입니다. 계약서에 별도 약정이 있으면 그 약정과 법령을 함께 놓고 다툴 수 있습니다.';
       setCells('총 결제액', won(total), '공제 합계', won(usedAmt + penalty), '위약금', won(penalty), '1회 단가', won(per));
     } else {
       refund = Math.round(total - usedAmt + penalty);
@@ -538,7 +538,7 @@
       $('r-big').textContent = won(refund);
       $('r-sub').textContent = '사업자 귀책 · 이용분 ' + won(usedAmt) + ' 공제 후 위약금 ' + won(penalty) + ' 배상';
       $('detail-note').textContent = '사업자 귀책이 인정되려면 시설·일정·트레이너 문제를 증명해야 합니다. 예약 거부 문자, 일정 변경 기록, 환불 요청 문자를 모으세요.';
-      $('r-note').textContent = '소비자분쟁해결기준(체육시설업)의 사업자 귀책 계약해제 기준입니다. 사업자 귀책 인정 여부는 증거에 따라 달라집니다.';
+      $('r-note').textContent = '소비자분쟁해결기준(고시 제2019-9호)의 사업자 귀책 계약해제 기준입니다. 사업자 귀책 인정 여부는 증거에 따라 달라집니다.';
       setCells('총 결제액', won(total), '이용분 공제', won(usedAmt), '위약금 배상', '+' + won(penalty), '1회 단가', won(per));
     }
     $('detail-sub').textContent = fault === 'me'
@@ -578,7 +578,7 @@
 
     $('r-big').textContent = won(refund);
     $('r-sub').textContent = '미사용 잔액 ' + won(remain) + '의 ' + rateLabel + ' · 구매일 ' + dstr + ' 기준';
-    $('detail-sub').textContent = '신유형 상품권 표준약관 · 소비자분쟁해결기준(2025. 12. 18. 시행)';
+    $('detail-sub').textContent = '신유형 상품권 표준약관(제10073호, 2025. 9. 11. 개정) · 소비자분쟁해결기준';
     $('detail-note').textContent = '계산의 출발점은 액면가가 아니라 실제 구매액입니다. 경품·이벤트로 무상 제공된 기프티콘은 이 기준이 적용되지 않습니다.';
     setCells('구매액', won(price), '미사용 잔액', won(remain),
       '환급률', rateLabel,
