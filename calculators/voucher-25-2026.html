@@ -275,7 +275,7 @@
         <div class="result-grid">
           <div class="cell"><p class="k" id="r-c1k">2025년 신고 매출</p><p class="v" id="r-c1">8,000만원</p></div>
           <div class="cell"><p class="k" id="r-c2k">판정에 쓰는 매출</p><p class="v" id="r-c2">8,000만원</p></div>
-          <div class="cell"><p class="k">지원 금액</p><p class="v" id="r-c3">25만원</p></div>
+          <div class="cell"><p class="k" id="r-c3k">지원 금액</p><p class="v" id="r-c3">25만원</p></div>
           <div class="cell"><p class="k">신청 마감</p><p class="v" id="r-c4">D-6 · 12/18 18시</p></div>
         </div>
       </div>
@@ -654,7 +654,8 @@
     $('r-c1').textContent = d.u > 0 ? d.u + '일 (12/31까지)' : '종료';
     $('r-c2k').textContent = '쓸 수 있는 항목';
     $('r-c2').textContent = '8개';
-    $('r-c3').textContent = '통신비 제외';
+    $('r-c3k').textContent = '통신비';
+    $('r-c3').textContent = '사용 불가';
     $('r-c4').textContent = d.apply;
     $('check-table').style.display = 'none';
     $('check-table').parentElement.parentElement.style.display = 'none';
@@ -734,6 +735,7 @@
     $('r-c1').textContent = manLabel(salesMan);
     $('r-c2k').textContent = is2025 ? '환산매출 (' + usedMonths + '개월 기준)' : '판정에 쓰는 매출';
     $('r-c2').textContent = manLabel(basisMan);
+    $('r-c3k').textContent = '지원 금액';
     $('r-c3').textContent = allOk ? '25만원' : '—';
     $('r-c4').textContent = d.apply;
   }
