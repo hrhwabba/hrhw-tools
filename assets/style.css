@@ -39,8 +39,9 @@ img{max-width:100%}
 }
 .brand-mark.small{width:24px;height:24px;font-size:12px;border-radius:7px}
 .brand-text{font-size:17px;white-space:nowrap}
-.nav{display:flex;gap:4px;flex-wrap:wrap}
-.nav a{color:#c8d3d7;font-size:14px;padding:7px 9px;border-radius:8px}
+.nav{display:flex;gap:4px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{color:#c8d3d7;font-size:14px;padding:7px 9px;border-radius:8px;white-space:nowrap}
 .nav a:hover{background:rgba(255,255,255,.08);color:#fff;text-decoration:none}
 .nav a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.12)}
 
@@ -223,9 +224,9 @@ details.more-rows summary{cursor:pointer;font-size:13.5px;font-weight:600;color:
 .copybtn:hover{background:#f1f4f5}
 .copyok{font-size:13px;font-weight:700;color:var(--brand-dark)}
 
-/* 내비 16개 한 줄 유지 (데스크톱) */
+/* 내비 19개 한 줄 유지 (데스크톱) */
 @media (min-width:1040px){
   .site-header .wrap{max-width:1280px}
   .nav{gap:1px}
-  .nav a{font-size:13px;padding:6px 8px}
+  .nav a{font-size:12.5px;padding:6px 7px}
 }
