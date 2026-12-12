@@ -39,7 +39,7 @@ img{max-width:100%}
 }
 .brand-mark.small{width:24px;height:24px;font-size:12px;border-radius:7px}
 .brand-text{font-size:17px;white-space:nowrap}
-.nav{display:flex;gap:6px;flex-wrap:wrap}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
 .nav a{color:#c8d3d7;font-size:14.5px;padding:7px 10px;border-radius:8px}
 .nav a:hover{background:rgba(255,255,255,.08);color:#fff;text-decoration:none}
 .nav a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.12)}
