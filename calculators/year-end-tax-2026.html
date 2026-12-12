@@ -509,12 +509,15 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   function won(n) { return CALC.won(n); }
+  function money(n) { var s = CALC.won(n); return /원$/.test(s) ? s : s + '원'; }
   function man(n) { return Math.round(n).toLocaleString('ko-KR') + '원'; }
 
-  var TODAY = new Date();
+  // 한국 시간(KST) 기준 날짜 — 해외 접속이나 UTC 기기에서도 하루 어긋나지 않게
+  var KST = 9 * 3600 * 1000;
+  var nowK = new Date(Date.now() + KST);
+  var todayK = Date.UTC(nowK.getUTCFullYear(), nowK.getUTCMonth(), nowK.getUTCDate());
   function dday(y, m, d) {
-    var end = new Date(y, m - 1, d, 23, 59, 59);
-    var diff = Math.ceil((end - TODAY) / 86400000);
+    var diff = Math.round((Date.UTC(y, m - 1, d) - todayK) / 86400000);
     if (diff < 0) return '지났음';
     if (diff === 0) return '오늘';
     return 'D-' + diff;
@@ -694,9 +697,9 @@
     // 할 일
     var li = [];
     li.push('홈택스 → 장려금·연말정산·기부금 → 편리한 연말정산 → 연말정산 미리보기에서 예상 결정세액을 확인합니다. (' + dday(2026, 12, 18) + ')');
-    if (gap > 0) li.push('연금계좌에 ' + won(gap) + '을 12월 31일 전에 더 넣습니다. ' + (pkind === 'only' ? '연금저축 600만원을 채운 뒤 IRP를 열어 300만원을 더 넣어야 900만원이 됩니다.' : '연금저축 600만원을 먼저 채우고 IRP로 300만원을 더하는 순서가 중도인출이 쉬워 유리합니다.'));
-    if (thrLeft > 0) li.push('카드 사용액이 총급여 25% 문턱에 ' + won(thrLeft) + ' 모자랍니다. 남은 12월 지출을 체크카드·현금영수증으로 돌려 문턱을 넘기세요.');
-    else if (cardLeft > 0) li.push('카드 기본한도가 ' + won(cardLeft) + ' 남았습니다. 12월 지출은 체크카드·현금영수증(30%)으로 결제하세요.');
+    if (gap > 0) li.push('연금계좌에 ' + money(gap) + '을 12월 31일 전에 더 넣습니다. ' + (pkind === 'only' ? '연금저축 600만원을 채운 뒤 IRP를 열어 300만원을 더 넣어야 900만원이 됩니다.' : '연금저축 600만원을 먼저 채우고 IRP로 300만원을 더하는 순서가 중도인출이 쉬워 유리합니다.'));
+    if (thrLeft > 0) li.push('카드 사용액이 총급여 25% 문턱에 ' + money(thrLeft) + ' 모자랍니다. 남은 12월 지출을 체크카드·현금영수증으로 돌려 문턱을 넘기세요.');
+    else if (cardLeft > 0) li.push('카드 기본한도가 ' + money(cardLeft) + ' 남았습니다. 12월 지출은 체크카드·현금영수증(30%)으로 결제하세요.');
     else li.push('카드 소득공제 한도는 이미 찼습니다. 12월 추가 사용은 공제에 영향이 없으니 혜택 좋은 카드로 쓰세요.');
     if (rentEligible) li.push('월세 공제 증빙을 준비합니다 — 임대차계약서, 주민등록등본, 월세 이체 내역(현금이면 임대인 확인서). 주말부부는 배우자 주소지 서류도 따로 챙깁니다.');
     if (houseDed === 0 && pay <= 70000000) li.push('주택청약종합저축에 300만원까지 넣으면 소득공제 120만원이 됩니다. 무주택 세대주 요건을 확인하세요.');
