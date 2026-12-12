@@ -320,10 +320,10 @@
           <tr><th scope="col">확인 항목</th><th scope="col">내 입력</th><th scope="col">판정</th></tr>
         </thead>
         <tbody id="check-body">
-          <tr><td>대상 근로자</td><td id="d1">있음</td><td id="d1r">대상</td></tr>
-          <tr><td>요청 방식</td><td id="d2">개별 요청</td><td id="d2r">적법</td></tr>
-          <tr><td>해당일 근로시간</td><td id="d3">4시간 이하</td><td id="d3r">단서 적용 가능</td></tr>
-          <tr><td>요청 기록</td><td id="d4">남김</td><td id="d4r">충분</td></tr>
+          <tr><td id="d1l">대상 근로자</td><td id="d1">있음</td><td id="d1r">대상</td></tr>
+          <tr><td id="d2l">요청 방식</td><td id="d2">개별 요청</td><td id="d2r">적법</td></tr>
+          <tr><td id="d3l">해당일 근로시간</td><td id="d3">4시간 이하</td><td id="d3r">단서 적용 가능</td></tr>
+          <tr><td id="d4l">요청 기록</td><td id="d4">남김</td><td id="d4r">충분</td></tr>
         </tbody>
       </table>
     </div>
@@ -463,6 +463,10 @@
     $(id + 'r').style.color = bad ? '#b42318' : '';
     $(id + 'r').style.fontWeight = bad ? '700' : '';
   }
+  function setLabels(a, b, c, d) {
+    $('d1l').textContent = a; $('d2l').textContent = b;
+    $('d3l').textContent = c; $('d4l').textContent = d;
+  }
 
   function labor() {
     var who = $('l-who').value;
@@ -472,6 +476,7 @@
     var rec = $('l-record').value;
 
     $('detail-sub').textContent = '근로기준법 제54조 제1항 단서 · 법률 제21784호(2026. 12. 10. 시행)';
+    setLabels('대상 근로자', '요청 방식', '해당일 근로시간', '요청 기록');
     var target = who !== 'no';
     var overOk = over === 'le';
     var reqOk = (req === 'person' || req === 'contract');
@@ -545,6 +550,7 @@
     var check = $('p-check').value;
 
     $('detail-sub').textContent = '전자금융거래법 제25조의4~제25조의5 · 법률 제21205호(2026. 12. 17. 시행)';
+    setLabels('우리 위치', '정산 구조', '분기 거래 총액', '보호조치 확인');
     var applied = exempt === 'direct' || role === 'pg';
     if (exempt === 'sub') applied = false;
 
