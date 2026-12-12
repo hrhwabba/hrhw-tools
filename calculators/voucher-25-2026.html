@@ -276,7 +276,7 @@
           <div class="cell"><p class="k" id="r-c1k">2025년 신고 매출</p><p class="v" id="r-c1">8,000만원</p></div>
           <div class="cell"><p class="k" id="r-c2k">판정에 쓰는 매출</p><p class="v" id="r-c2">8,000만원</p></div>
           <div class="cell"><p class="k" id="r-c3k">지원 금액</p><p class="v" id="r-c3">25만원</p></div>
-          <div class="cell"><p class="k">신청 마감</p><p class="v" id="r-c4">D-6 · 12/18 18시</p></div>
+          <div class="cell"><p class="k" id="r-c4k">신청 마감</p><p class="v" id="r-c4">D-6 · 12/18 18시</p></div>
         </div>
       </div>
       <p class="notice" id="r-note">최종 대상 여부는 소상공인시장진흥공단이 국세청 과세정보로 확인해 알림톡으로 알려 줍니다. 이 진단은 공고 기준 모의 판정입니다.</p>
@@ -656,7 +656,8 @@
     $('r-c2').textContent = '8개';
     $('r-c3k').textContent = '통신비';
     $('r-c3').textContent = '사용 불가';
-    $('r-c4').textContent = d.apply;
+    $('r-c4k').textContent = '사용 기한';
+    $('r-c4').textContent = '12/31 (목)';
     $('check-table').style.display = 'none';
     $('check-table').parentElement.parentElement.style.display = 'none';
     $('r-note').textContent = '잔액은 카드사 앱에서 확인하고, 12월 고지분(전기·가스·수도, 4대 보험료)부터 결제하세요. 통신비는 사용할 수 없습니다.';
@@ -737,6 +738,7 @@
     $('r-c2').textContent = manLabel(basisMan);
     $('r-c3k').textContent = '지원 금액';
     $('r-c3').textContent = allOk ? '25만원' : '—';
+    $('r-c4k').textContent = '신청 마감';
     $('r-c4').textContent = d.apply;
   }
 
