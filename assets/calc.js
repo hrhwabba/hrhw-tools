@@ -250,5 +250,195 @@
     };
   };
 
+  // ── 공통: 10원 미만 절사·원 단위 반올림 (부동소수 오차 보정) ──
+  CALC.floor10e = function (n) {
+    return isFinite(n) ? Math.floor(n / 10 + 1e-9) * 10 : 0;
+  };
+  CALC.round0 = function (n) {
+    return isFinite(n) ? Math.floor(n + 0.5) : 0;
+  };
+
+  // ── 원천징수 2.2% 판별 (소득세법 §129①3 개정안, 지급일 기준) ──
+  // 2026-12 ~ 2027-12 공휴일 (우주항공청 2027년 월력요항, 2026-06-29)
+  CALC.HOLIDAYS = {
+    '2026-12-25': 1, '2027-01-01': 1,
+    '2027-02-06': 1, '2027-02-07': 1, '2027-02-08': 1, '2027-02-09': 1,
+    '2027-03-01': 1, '2027-05-01': 1, '2027-05-03': 1, '2027-05-05': 1, '2027-05-13': 1,
+    '2027-06-06': 1, '2027-07-17': 1, '2027-07-19': 1, '2027-08-15': 1, '2027-08-16': 1,
+    '2027-09-14': 1, '2027-09-15': 1, '2027-09-16': 1, '2027-10-03': 1, '2027-10-04': 1,
+    '2027-10-09': 1, '2027-10-11': 1, '2027-12-25': 1, '2027-12-27': 1
+  };
+  CALC.ymd = function (d) {
+    var m = d.getMonth() + 1, dd = d.getDate();
+    return d.getFullYear() + '-' + (m < 10 ? '0' + m : m) + '-' + (dd < 10 ? '0' + dd : dd);
+  };
+  CALC.addMonths = function (d, n) {
+    var y = d.getFullYear(), m = d.getMonth() + n, last = new Date(y, m + 1, 0).getDate();
+    return new Date(y, m, Math.min(d.getDate(), last));
+  };
+  CALC.nextBiz = function (d) {
+    var x = new Date(d.getTime());
+    while (x.getDay() === 0 || x.getDay() === 6 || CALC.HOLIDAYS[CALC.ymd(x)]) x.setDate(x.getDate() + 1);
+    return x;
+  };
+  CALC.whDue = function (pay) {
+    var t = CALC.addMonths(pay, 1);
+    return {
+      tax: CALC.nextBiz(new Date(t.getFullYear(), t.getMonth(), 10)),
+      simple: CALC.nextBiz(new Date(t.getFullYear(), t.getMonth() + 1, 0)),
+      doc: CALC.nextBiz(new Date(pay.getFullYear() + 1, 2, 10)),
+      income: CALC.nextBiz(new Date(pay.getFullYear() + 1, 4, 31)),
+      legalTax: new Date(t.getFullYear(), t.getMonth(), 10),
+      legalSimple: new Date(t.getFullYear(), t.getMonth() + 1, 0),
+      legalDoc: new Date(pay.getFullYear() + 1, 2, 10),
+      legalIncome: new Date(pay.getFullYear() + 1, 4, 31)
+    };
+  };
+  // 직군 코드 → 세율(%). 11~15=3% 고정, 20=20%, 0·90=지급일 기준 3%→2%
+  CALC.whRate = function (type, pay) {
+    if (type === 11 || type === 12 || type === 13 || type === 14 || type === 15) return 3;
+    if (type === 20) return 20;
+    if (type !== 0 && type !== 90) return null;
+    return pay.getTime() >= new Date(2027, 0, 1).getTime() ? 2 : 3;
+  };
+  CALC.withholding = function (o) {
+    var p = CALC.whRate(o.type, o.pay);
+    if (p === null) return { na: true };
+    var raw = o.amount * p / 100;
+    var tax = o.roundWon ? CALC.round0(raw) : CALC.floor10e(raw);
+    var local = o.roundWon ? CALC.round0(tax * 0.1) : CALC.floor10e(tax * 0.1);
+    var exempt = false;
+    if (o.small && tax < 1000) { tax = 0; local = 0; exempt = true; }
+    return { pct: p, tax: tax, local: local, total: tax + local,
+             net: o.amount - tax - local, exempt: exempt };
+  };
+  CALC.solveGross = function (net, o) {
+    var p = CALC.whRate(o.type, o.pay), i;
+    if (p === null || !(net > 0)) return { gross: 0, alts: [] };
+    var rate = p * 1.1 / 100;
+    var opt = function (amount) {
+      return CALC.withholding({ amount: amount, type: o.type, pay: o.pay, roundWon: o.roundWon, small: o.small });
+    };
+    var lo = Math.max(1, Math.floor(net)), hi = Math.ceil(net / (1 - rate)) + 10000, guard = 0;
+    while (opt(hi).net < net && guard++ < 50) hi += 10000;
+    while (lo < hi) {
+      var mid = Math.floor((lo + hi) / 2);
+      if (opt(mid).net >= net) hi = mid; else lo = mid + 1;
+    }
+    var alts = [];
+    for (i = lo + 1; i <= lo + 2500 && alts.length < 4; i++) if (opt(i).net === net) alts.push(i);
+    return { gross: lo, alts: alts };
+  };
+
+  // ── 상품명·금지어·마진 (스마트스토어·쿠팡) ──
+  CALC.BANNED = [
+    { t: '최저가', lv: 'A', b: '표시광고법 §3①1, 네이버·쿠팡 상품명 금지', alt: '판매가 19,900원' },
+    { t: '1위', lv: 'A', b: '표시광고법 §3①1·§5', alt: '판매량 근거 수치' },
+    { t: '완판', lv: 'A', b: '표시광고법 §3①1', alt: '재고 수량' },
+    { t: '역대급', lv: 'A', b: '표시광고법 §3①1', alt: '—' },
+    { t: '유일', lv: 'A', b: '표시광고법 §3①1·§5', alt: '—' },
+    { t: '100%', lv: 'A', b: '표시광고법 §5(실증 대상)', alt: '시험성적서 수치' },
+    { t: '부작용 없음', lv: 'A', b: '표시광고법 §3①1', alt: '—' },
+    { t: '완전 제거', lv: 'A', b: '표시광고법 §3①1', alt: '먼지 99% 제거(시험 기준)' },
+    { t: '치료', lv: 'A', b: '표시광고법 §3①1, 의료법 §56', alt: '—' },
+    { t: '항암', lv: 'A', b: '표시광고법 §3①1', alt: '—' },
+    { t: '면역력 강화', lv: 'A', b: '식품표시광고법 §8', alt: '—' },
+    { t: '무료배송', lv: 'A', b: '네이버·쿠팡 상품명 금지', alt: '배송비 2,500원' },
+    { t: '특가', lv: 'A', b: '네이버·쿠팡 상품명 금지', alt: '—' },
+    { t: '할인', lv: 'A', b: '네이버·쿠팡 상품명 금지', alt: '—' },
+    { t: '한정수량', lv: 'A', b: '쿠팡 상품명 금지', alt: '재고 30개' },
+    { t: '1+1', lv: 'A', b: '쿠팡 상품명 금지', alt: '2개입' },
+    { t: '당일출고', lv: 'A', b: '네이버·쿠팡 상품명 금지', alt: '평일 14시 이전 결제' },
+    { t: '오늘만', lv: 'A', b: '쿠팡 상품명 금지', alt: '—' },
+    { t: '마감', lv: 'A', b: '쿠팡 상품명 금지(기간 문구)', alt: '—' },
+    { t: '품절임박', lv: 'A', b: '쿠팡 상품명 금지', alt: '—' },
+    { t: '인증', lv: 'B', b: '표시광고법 §5, 상품정보고시 Ⅱ-6', alt: 'KC 인증번호 R-2024-1234567' },
+    { t: '특허', lv: 'B', b: '표시광고법 §5', alt: '특허 제10-1234567호' },
+    { t: '시험완료', lv: 'B', b: '표시광고법 §5', alt: '시험성적서 번호' },
+    { t: '임상', lv: 'B', b: '표시광고법 §5', alt: '임상시험 등록번호' },
+    { t: '살균 99.9', lv: 'B', b: '표시광고법 §5', alt: '시험 조건 병기' },
+    { t: '항균', lv: 'B', b: '표시광고법 §5', alt: '시험성적서 수치' },
+    { t: '저자극', lv: 'B', b: '표시광고법 §5', alt: '피부자극 시험 결과' },
+    { t: '정품', lv: 'B', b: '상표권·표시광고법 §3①2', alt: '제조사 공식 유통' },
+    { t: '공식', lv: 'B', b: '상표권', alt: '브랜드명' },
+    { t: '본사직영', lv: 'B', b: '표시광고법 §3①2', alt: '판매자 상호' },
+    { t: '국내산', lv: 'B', b: '농수산물 원산지표시법, 표시광고법 §5', alt: '원산지: 대한민국' },
+    { t: '무독성', lv: 'B', b: '표시광고법 §5', alt: '시험성적서 수치' },
+    { t: '강력한', lv: 'C', b: '주관 표현', alt: '흡입력 12,000Pa' },
+    { t: '최고급', lv: 'C', b: '주관 표현', alt: '소재·등급 표기' },
+    { t: '프리미엄', lv: 'C', b: '주관 표현', alt: '—' },
+    { t: '명품', lv: 'C', b: '주관 표현', alt: '브랜드명' },
+    { t: '타사 대비', lv: 'C', b: '표시광고법 §3①3(부당 비교)', alt: '자사 기준 표' },
+    { t: '보다 우수', lv: 'C', b: '표시광고법 §3①3', alt: '수치 비교' },
+    { t: '업계 최초', lv: 'C', b: '표시광고법 §5', alt: '출시일·근거' },
+    { t: '대박', lv: 'C', b: '주관 표현', alt: '—' }
+  ];
+  CALC.BANNED_SPECIAL = ['!', '@', '#', '$', '%', '^', '*', '_', '=', '[', ']', '{', '}', '|', '~', '<', '>'];
+  CALC.bannedHits = function (s) {
+    var out = [], i;
+    for (i = 0; i < CALC.BANNED.length; i++) {
+      if (s.indexOf(CALC.BANNED[i].t) >= 0) out.push(CALC.BANNED[i]);
+    }
+    return out;
+  };
+  CALC.gradeOf = function (s) {
+    var hits = CALC.bannedHits(s || ''), i, a = false, b = false;
+    for (i = 0; i < hits.length; i++) {
+      if (hits[i].lv === 'A') a = true;
+      if (hits[i].lv === 'B') b = true;
+    }
+    return a ? 'A' : (b ? 'B' : (hits.length ? 'C' : ''));
+  };
+  CALC.checkTitle = function (s, ch) {
+    s = s || '';
+    var L = s.length, st, i;
+    if (ch === 'naver' || ch === 'both') st = L <= 50 ? 'PASS' : (L <= 100 ? '주의' : 'FAIL');
+    else if (ch === 'coupang') st = L <= 80 ? 'PASS' : (L <= 100 ? '주의' : (L <= 120 ? '경고' : 'FAIL'));
+    else st = L <= 80 ? 'PASS' : (L <= 100 ? '주의' : 'FAIL');
+    var hits = CALC.bannedHits(s);
+    var sp = [];
+    for (i = 0; i < CALC.BANNED_SPECIAL.length; i++) {
+      if (s.indexOf(CALC.BANNED_SPECIAL[i]) >= 0) sp.push(CALC.BANNED_SPECIAL[i]);
+    }
+    var words = s.split(/[\s,]+/).filter(function (w) { return w.length >= 2; });
+    var rep = words.filter(function (w, k) {
+      return words.indexOf(w) === k && words.filter(function (x) { return x === w; }).length >= 3;
+    });
+    var lv = hits.some(function (h) { return h.lv === 'A'; }) ? 'A'
+           : hits.some(function (h) { return h.lv === 'B'; }) ? 'B'
+           : hits.length ? 'C' : '';
+    var order = { 'PASS': 0, '주의': 1, '경고': 2, 'FAIL': 3 }, verdict = st;
+    if (lv === 'A' || rep.length || (sp.length && ch !== 'naver')) verdict = 'FAIL';
+    else if ((lv === 'B' || lv === 'C') && order[st] < 1) verdict = '주의';
+    return { len: L, state: st, verdict: verdict, hits: hits, specials: sp, repeats: rep };
+  };
+  CALC.margin = function (o) {
+    var r0 = CALC.round0, iv = function (x) { return x - r0(x / 1.1); };
+    var supply = r0(o.price / 1.1), fee = r0(o.price * o.feeRate);
+    var profit = supply - (o.cost - iv(o.cost)) - (fee - iv(fee))
+               - (o.ship - iv(o.ship)) - (o.ad - iv(o.ad));
+    return { supply: supply, vatOut: o.price - supply, fee: fee,
+             vatIn: iv(o.cost) + iv(fee) + iv(o.ship) + iv(o.ad),
+             profit: profit, rate: supply ? profit / supply : 0 };
+  };
+  CALC.bepPrice = function (o) {
+    var p = Math.ceil((o.cost + o.ship + o.ad) / (1 - o.feeRate)), i, m;
+    for (i = Math.max(1, p - 45); i <= p + 60; i++) {
+      m = CALC.margin({ price: i, cost: o.cost, ship: o.ship, ad: o.ad, feeRate: o.feeRate });
+      if (m.profit >= 0) return { price: i, profit: m.profit };
+    }
+    return null;
+  };
+  CALC.priceForRate = function (o) {
+    var denom = 1 - o.feeRate - o.target;
+    if (denom <= 0) return null;
+    var p = Math.ceil((o.cost + o.ship + o.ad) / denom), i, m;
+    for (i = Math.max(1, p - 45); i <= p + 200; i++) {
+      m = CALC.margin({ price: i, cost: o.cost, ship: o.ship, ad: o.ad, feeRate: o.feeRate });
+      if (m.rate >= o.target) return { price: i, profit: m.profit, rate: m.rate };
+    }
+    return null;
+  };
+
   global.CALC = CALC;
 })(window);
