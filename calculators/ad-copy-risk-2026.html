@@ -549,7 +549,24 @@
   function deptOf(code) { return DEPT[PREFIX[code.charAt(0)]] || '—'; }
   function gradeOf(lv) { return lv === 40 ? 'L1' : (lv === 20 ? 'L2' : 'L3'); }
 
-  var lastAlts = '';
+  var lastAlts = '', touched = false;
+
+  function idle() {
+    $('s-verdict').textContent = '대기';
+    $('s-verdict').className = 'pill';
+    $('s-score').textContent = '리스크 —/100';
+    $('s-count').textContent = '검사 대기';
+    $('s-l1').textContent = '—';
+    $('s-l2').textContent = '—';
+    $('s-l3').textContent = '—';
+    $('s-len').textContent = '0자';
+    $('s-note').textContent = '이 검사는 문구 패턴만 봅니다. 이미지·영상 속 인물·자막은 검사하지 않습니다.';
+    $('s-rows').innerHTML = '<tr><td colspan="6" style="text-align:left;color:var(--muted)">붙여넣은 문구에서 검출된 규칙이 여기에 나옵니다.</td></tr>';
+    $('s-hl').textContent = '검사할 문구를 붙여넣으면 검출 구간을 표시합니다.';
+    $('s-alt').innerHTML = '<span class="tag-soft">검출된 규칙의 대체 문안이 여기에 나옵니다.</span>';
+    $('s-alt-actions').hidden = true;
+    lastAlts = '';
+  }
 
   function calc() {
     CALC.showError($('err'), '');
@@ -563,11 +580,8 @@
     $('s-chan').hidden = true;
 
     if (!raw.trim()) {
-      CALC.fail($('err'), '검사할 문구를 붙여넣어 주세요.');
-      $('s-rows').innerHTML = '<tr><td colspan="6" style="text-align:left;color:var(--muted)">붙여넣은 문구에서 검출된 규칙이 여기에 나옵니다.</td></tr>';
-      $('s-hl').textContent = '검사할 문구를 붙여넣으면 검출 구간을 표시합니다.';
-      $('s-alt').innerHTML = '<span class="tag-soft">검출된 규칙의 대체 문안이 여기에 나옵니다.</span>';
-      $('s-alt-actions').hidden = true;
+      CALC.showError($('err'), touched ? '검사할 문구를 붙여넣어 주세요.' : '');
+      idle();
       return;
     }
     if (raw.length > 2000) {
@@ -668,7 +682,7 @@
     }
   });
 
-  $('c-text').addEventListener('input', calc);
+  $('c-text').addEventListener('input', function () { touched = true; calc(); });
   var ids = ['c-cat', 'c-plain', 'c-ai', 'c-chan'];
   for (var i = 0; i < ids.length; i++) $(ids[i]).addEventListener('change', calc);
 

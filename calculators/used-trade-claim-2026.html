@@ -723,7 +723,8 @@
     var badge = $('f-path');
     badge.textContent = info.label;
     badge.className = 'freeze-badge ' + info.cls;
-    $('f-days').textContent = r.days ? info.days : '—';
+    $('f-days').textContent = r.path === 'NEW_PHISHING_67' ? '최장 ' + r.days + '영업일'
+      : (r.path === 'SELLER_FROZEN' ? '공고일 기준 2개월 내 이의' : '—');
     $('f-text').textContent = info.text;
 
     var warns = [];
