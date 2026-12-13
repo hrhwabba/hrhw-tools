@@ -1,6 +1,6 @@
 # 생활 계산기 (tools.hrhw-lv.com)
 
-직장인·자영업자·세입자를 위한 무료 계산기·진단기 15종을 정적 HTML로 제공하는 사이트입니다.
+직장인·자영업자·세입자를 위한 무료 계산기·진단기 33종을 정적 HTML로 제공하는 사이트입니다.
 
 ## 구성
 - `/` — 계산기 허브
@@ -18,6 +18,13 @@
 - `/calculators/privacy-leak-emergency-2026.html` — 개인정보 유출 응급처치 진단기 (여신거래·계좌개설 안심차단, 엠세이퍼, 30분 순서표)
 - `/calculators/condensation-mold-notice-2026.html` — 결로·곰팡이 책임 판별·집주인 통지 문자 (민법 제623조·제634조)
 - `/calculators/pt-gifticon-refund-2026.html` — PT 위약금 정산·만료 기프티콘 90% 환급 (체육시설법 제22조, 신유형 상품권 표준약관)
+- `/calculators/leasehold-registration-order-2027.html` — 임차권등기명령 비용·7단계 (인지 2,000원, 송달료 5,640원×3회, 등록면허세 7,200원)
+- `/calculators/lease-dispute-check-2027.html` — 월세 연체 해지·갱신거절·원상복구 판별 (주택 2기·상가 3기, 환산보증금 기준)
+- `/calculators/policy-fund-fit-2027.html` — 소상공인 정책자금 자격 진단 (2027 상반기, 9개 자금·신용점수)
+- `/calculators/card-refund-check-2026.html` — 카드 연회비 일할 환불·불공정 약관 판별 (공정위 2026-12-10 약관 30선)
+- `/calculators/debt-relief-fit-2027.html` — 채무조정·새출발기금·소상공인 대환대출 자격 진단 (2027 Q1)
+- `/calculators/flight-delay-claim-2026.html` — 항공 지연·결항 보상금·여행자보험 판별 (소비자분쟁해결기준·몬트리올·EU261)
+- `/calculators/silson5-refinance-2027.html` — 실손 5세대 전환 손익·대환대출 손익분기 판독 (2027)
 - `/contact.html`, `/terms.html`, `/disclaimer.html`, `/privacy.html`, `/about.html` — 문의·약관·면책·개인정보·소개
 - `/assets/og/` — 페이지별 1200×630 공유 이미지(og:image)
 - `/assets/style.css`, `/assets/calc.js` — 공용 스타일과 계산 도우미(주휴수당 `CALC.weeklyHoliday`, 연말정산 `CALC.yearEndTax` 포함)
