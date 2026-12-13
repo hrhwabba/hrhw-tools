@@ -1,0 +1,1121 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>퇴직금 재계산·IRP 퇴직소득세·2027 구직급여 판별기 — 통상임금 vs 평균임금·30/40/50% 감면</title>
+<meta name="description" content="2024-12-19 대법원 전원합의체를 반영해 1일 평균임금과 1일 통상임금을 비교하고 법정 퇴직금·미지급 차액·지연이자(연 20%)를 계산합니다. IRP 퇴직소득세 7단계와 연금수령 3단계 감면(30·40·50%), 2027년 구직급여 하한 68,480원과 상한 68,100원의 역전까지 한 화면에서 판정합니다.">
+<link rel="canonical" href="https://tools.hrhw-lv.com/calculators/severance-irp-unemployment-2027.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-9571680296345219">
+<meta name="google-site-verification" content="rdKUUbniwfz6T7Qu24JqPL7slPKa-SV8PjS1WD-lwNM">
+<meta name="theme-color" content="#0f766e">
+<meta name="keywords" content="퇴직금 재계산, 통상임금 평균임금, 2024다247190, 재직조건부 상여 통상임금, IRP 퇴직소득세, 퇴직소득세 계산, 연금수령 감면 30 40 50, 연금수령한도, 2027 실업급여, 구직급여 하한 68480, 상한 68100, 소정급여일수">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="생활 계산기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="퇴직금 재계산·IRP 퇴직소득세·2027 구직급여 판별기">
+<meta property="og:description" content="통상임금이 122,488원에서 160,765원으로 오르면 퇴직금 차액은 670만원. IRP를 20년 나눠 받으면 퇴직소득세가 35% 줄고, 2027년 구직급여는 하한이 상한을 넘습니다.">
+<meta property="og:url" content="https://tools.hrhw-lv.com/calculators/severance-irp-unemployment-2027.html">
+<meta property="og:image" content="https://tools.hrhw-lv.com/assets/og/severance-irp-unemployment-2027.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="퇴직금 재계산·IRP 퇴직소득세·2027 구직급여 판별기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="퇴직금·IRP·2027 실업급여 판별기">
+<meta name="twitter:description" content="상여가 통상임금에 들어오면 1일 기준임금이 38,277원 오릅니다. 같은 5.8년치에 곱하면 670만원입니다.">
+<meta name="twitter:image" content="https://tools.hrhw-lv.com/assets/og/severance-irp-unemployment-2027.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css?v=20261214c">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9571680296345219" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "퇴직금 재계산·IRP 퇴직소득세·구직급여 판별기",
+    "url": "https://tools.hrhw-lv.com/calculators/severance-irp-unemployment-2027.html",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "모든 웹 브라우저",
+    "inLanguage": "ko",
+    "description": "근로기준법 제2조와 근로자퇴직급여 보장법 제8조로 1일 평균임금과 1일 통상임금을 비교해 법정 퇴직금·미지급 차액·지연이자를 계산하고, 소득세법 제48조·제55조제2항·제129조제1항제5호의3으로 퇴직소득세와 연금수령 감면을, 고용보험법 제45조·제46조·제50조로 2027년 구직급여일액과 소정급여일수를 판정하는 무료 도구",
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+    "publisher": {"@type": "Organization", "name": "생활 계산기", "url": "https://tools.hrhw-lv.com/"}
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "홈", "item": "https://tools.hrhw-lv.com/"},
+      {"@type": "ListItem", "position": 2, "name": "퇴직금·IRP·구직급여 판별기", "item": "https://tools.hrhw-lv.com/calculators/severance-irp-unemployment-2027.html"}
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@context": "https://schema.org", "@type": "Question", "name": "재직조건부 상여도 정말 통상임금에 들어가나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 대법원 2024. 12. 19. 선고 2020다247190 전원합의체 판결이 고정성을 통상임금의 개념적 징표에서 제외했습니다. 지급일 현재 재직자에게만 주는 조건이 붙어 있어도 소정근로 대가성·정기성·일률성이 있으면 통상임금입니다. 다만 새 법리는 선고일 이후 통상임금 산정분부터 적용됩니다."}},
+      {"@context": "https://schema.org", "@type": "Question", "name": "지난 3년치를 다 다시 계산할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 판결은 효력을 스스로 제한해 2024-12-19 이후 제공한 근로의 법정수당과 그 이후 산정한 퇴직금에만 적용합니다. 2024-12-18까지의 법정수당은 원칙적으로 종전 법리이고, 선고일 현재 법원에 계속 중이던 병행사건만 소급됩니다."}},
+      {"@context": "https://schema.org", "@type": "Question", "name": "평균임금과 통상임금 중 무엇을 쓰나요?", "acceptedAnswer": {"@type": "Answer", "text": "둘 중 큰 값을 씁니다. 근로기준법 제2조제2항이 평균임금이 통상임금보다 적으면 통상임금을 평균임금으로 하도록 정하고 있습니다. 1월·7월에 상여를 주는 회사에서 12월에 퇴직하면 3개월 안에 상여가 없어 평균임금이 낮게 나오므로, 통상임금이 구제합니다."}},
+      {"@context": "https://schema.org", "@type": "Question", "name": "퇴직금을 통장으로 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "원칙적으로 개인형퇴직연금(IRP) 계정으로 이전하는 방법으로 지급합니다. 예외는 55세 이후 퇴직, 300만원 이하, 사망, 외국인 근로자의 출국, 다른 법령상 공제 다섯 가지뿐입니다. 300만원을 1원이라도 넘으면 IRP가 원칙입니다."}},
+      {"@context": "https://schema.org", "@type": "Question", "name": "IRP에 넣으면 세금이 얼마나 줄어드나요?", "acceptedAnswer": {"@type": "Answer", "text": "퇴직급여 1억원·근속 15년이면 일시금 퇴직소득세는 217만 5,000원(지방세 포함 239만 2,500원)입니다. 연금으로 10년 받으면 30%, 20년이면 평균 35%, 25년이면 평균 38%가 줄어 1억원 기준 90만 9,150원이 절약됩니다."}},
+      {"@context": "https://schema.org", "@type": "Question", "name": "20년 넘게 받으면 50% 감면인가요?", "acceptedAnswer": {"@type": "Answer", "text": "21년차부터 그 해에 받은 몫에 50% 감면이 적용됩니다. 앞의 10년은 70%, 11~20년은 60%로 이미 정산됐으므로 전체 기간이 50%가 되지는 않습니다. 25년을 받으면 평균 감면율은 38%입니다."}},
+      {"@context": "https://schema.org", "@type": "Question", "name": "IRP에 오래 두기만 하면 감면되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 감면 연차는 실제로 연금을 받은 해부터 쌓입니다. 55세에 계좌만 열어 두고 65세에 처음 받으면 그 해가 1년차입니다. 반대로 연금수령한도 계산에 쓰는 연금수령연차는 55세부터 흘러가므로 두 연차를 구분해야 합니다."}},
+      {"@context": "https://schema.org", "@type": "Question", "name": "2027년 실업급여 상한은 68,100원인가요?", "acceptedAnswer": {"@type": "Answer", "text": "상한액은 68,100원이 맞지만 하한액이 68,480원이라 상한이 하한보다 380원 낮아집니다. 고용보험법 제46조제2항이 60% 금액이 최저구직급여일액보다 낮으면 하한을 지급하도록 정하므로, 2027년에는 8시간 근로자 전원이 하루 68,480원이 됩니다."}},
+      {"@context": "https://schema.org", "@type": "Question", "name": "12월 31일과 1월 1일 이직이 그렇게 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "기준은 신청일이 아니라 이직일입니다. 2026-12-31 이직은 하한 66,048원, 2027-01-01 이직은 68,480원이라 하루 2,432원, 소정급여일수 180일이면 43만 7,760원 차이가 납니다. 퇴직일을 정할 수 있는 처지라면 이 하루를 계산에 넣으세요."}},
+      {"@context": "https://schema.org", "@type": "Question", "name": "회사가 이직사유를 '개인 사정'으로 적었습니다.", "acceptedAnswer": {"@type": "Answer", "text": "실제 사유가 고용보험법 시행규칙 별표 2의 14가지에 있고 인과관계가 증명되면 정당한 사유로 인정될 수 있습니다. 회사에 사유 정정을 요청하고, 거부되면 근로복지공단에 피보험자격 확인청구를 하고, 결과에 이의가 있으면 안 날부터 90일 안에 심사청구를 합니다."}}
+    ]
+  }
+]
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../">
+      <span class="brand-mark" aria-hidden="true">계</span>
+      <span class="brand-text">생활 계산기</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../">홈</a>
+      <a href="../calculators/salary.html">실수령액</a>
+      <a href="../calculators/weekly-holiday.html">주휴수당</a>
+      <a href="../calculators/year-end-tax.html">연말정산</a>
+      <a href="../calculators/year-end-tax-2026.html">놓친공제</a>
+      <a href="../calculators/labor-inspection-check-2026.html">노무점검</a>
+      <a href="../calculators/settlement-csv-merge-2026.html">정산CSV</a>
+      <a href="../calculators/severance.html">퇴직금</a>
+      <a href="../calculators/unemployment.html">실업급여</a>
+      <a href="../calculators/withholding-33.html">3.3%</a>
+      <a href="../calculators/vat-margin.html">부가세</a>
+      <a href="../calculators/simplified-vat.html">간이과세</a>
+      <a href="../calculators/loan.html">대출이자</a>
+      <a href="../calculators/rent-conversion.html">전월세</a>
+      <a href="../calculators/voucher-25-2026.html">바우처</a>
+      <a href="../calculators/live-commerce-refund-2026.html">라방 환불</a>
+      <a href="../calculators/privacy-leak-emergency-2026.html">유출대응</a>
+      <a href="../calculators/condensation-mold-notice-2026.html">결로</a>
+      <a href="../calculators/pt-gifticon-refund-2026.html">PT환급</a>
+      <a href="../calculators/law-changes-dec-2026.html">법개정</a>
+      <a href="../calculators/mobile-id-forgery-check-2026.html">신분증</a>
+      <a href="../calculators/concert-view-refund-2026.html">공연</a>
+      <a href="../calculators/ai-ad-job-ad-check-2026.html">AI광고</a>
+      <a href="../calculators/withholding-22.html">2.2%</a>
+      <a href="../calculators/seller-listing-check-2026.html">상품명</a>
+      <a href="../calculators/used-trade-claim-2026.html">중고거래</a>
+      <a href="../calculators/ad-copy-risk-2026.html">광고문구</a>
+      <a href="../calculators/leasehold-registration-order-2027.html">임차권등기</a>
+      <a href="../calculators/lease-dispute-check-2027.html">임대차분쟁</a>
+      <a href="../calculators/policy-fund-fit-2027.html">정책자금</a>
+      <a href="../calculators/card-refund-check-2026.html">카드환불</a>
+      <a href="../calculators/debt-relief-fit-2027.html">채무조정</a>
+      <a href="../calculators/flight-delay-claim-2026.html">항공보상</a>
+      <a href="../calculators/silson5-refinance-2027.html">실손전환</a>
+      <a href="../calculators/academy-refund-edu-tax-2027.html">학원환불</a>
+      <a href="../calculators/commercial-keymoney-2027.html">권리금</a>
+      <a href="../calculators/family-loan-gift-tax-2027.html">가족차용</a>
+      <a href="../calculators/severance-irp-unemployment-2027.html" aria-current="page">퇴직IRP</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="calc-hero">
+  <div class="wrap">
+    <p class="crumb"><a href="../">홈</a> › 퇴직금·IRP·구직급여 판별</p>
+    <h1>퇴직금이 670만원 모자랄 때<br>통상임금과 IRP가 갈라놓는 숫자</h1>
+    <p>퇴직금은 <strong>1일 평균임금</strong>과 <strong>1일 통상임금</strong> 중 큰 값에 30일을 곱해 계산합니다. 2024-12-19 대법원 전원합의체가 <strong>고정성</strong>을 통상임금의 징표에서 빼면서, "지급일 재직자에게만"이라는 조건이 붙은 상여도 통상임금에 들어갑니다. 같은 사람의 1일 기준임금이 <strong>122,488원에서 160,765원</strong>으로 오르고, 5.8년치에 곱하면 <strong>670만원</strong>이 됩니다. 받는 방식(일시금·연금 5·10·20·25년)은 퇴직소득세를 <strong>30·40·50%</strong>까지 바꿉니다.</p>
+    <p><strong>기준일 2026년 12월 14일</strong> · 근로기준법 [법률] §2①6·§2②·§36·§37①1·§49 · 시행령 §6①·§17 · 근로자퇴직급여 보장법 §8①·§9①·§9②·§10·§43 · 소득세법 §48①·§55②·§129①5의3·§146② · 고용보험법 §45·§46·§50·§58 · 시행령 §68① · 2027 최저임금 고시 제2026-60호 · 개정안 의안 2223414(2026-12-02 의결, 공포 전)</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="callout" style="background:#fffdf5;border:1px solid #eddcb8;border-left:3px solid #d97706;border-radius:8px;padding:14px 16px;margin:16px 0">
+    <p style="font-weight:700;margin:0 0 6px">2026-12-14 확인 — 숫자부터</p>
+    <p style="margin:0">① 월 기본급 300만·고정수당 20만·정기상여 연 400%(재직조건부)에 5.84년 근속이면, 종전 퇴직금 <strong>21,453,857원</strong>이 신법으로는 <strong>28,158,099원</strong>입니다 — 차액 <strong>6,704,242원</strong>. ② 퇴직급여 1억·근속 15년의 퇴직소득세는 일시금 <strong>217만 5,000원</strong>, 20년 연금이면 <strong>141만 3,750원</strong>입니다. ③ 2027년 구직급여는 하한 <strong>68,480원</strong>이 상한 <strong>68,100원</strong>을 넘어, 8시간 근로자는 <strong>전원 하루 68,480원</strong>입니다.</p>
+  </div>
+
+  <div class="calc-wrap">
+    <section class="panel" aria-labelledby="sv-title">
+      <h2 id="sv-title"><span class="dot" aria-hidden="true"></span>① 퇴직금 재계산기 — 평균임금 vs 통상임금</h2>
+
+      <p class="grp">근속과 3개월 임금</p>
+
+      <div class="field">
+        <label for="sv-days">계속근로일수(일)</label>
+        <div class="input-row">
+          <input type="text" id="sv-days" inputmode="numeric" value="2,131" autocomplete="off">
+          <span class="suffix">일</span>
+        </div>
+        <span class="hint">입사일부터 퇴직일까지입니다. 2021-03-02 ~ 2026-12-31이면 2,131일입니다. 365로 나눈 5.84년이 30일분에 곱해집니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="sv-base">월 기본급(원)</label>
+        <div class="input-row">
+          <input type="text" id="sv-base" inputmode="numeric" value="3,000,000" autocomplete="off">
+          <span class="suffix">원</span>
+        </div>
+        <span class="hint">통상임금의 기준입니다. 3개월분은 여기에 3을 곱해 임금총액에 들어갑니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="sv-allow">월 고정수당(원)</label>
+        <div class="input-row">
+          <input type="text" id="sv-allow" inputmode="numeric" value="200,000" autocomplete="off">
+          <span class="suffix">원</span>
+        </div>
+        <span class="hint">직책·자격·근속·위험수당처럼 매월 정액으로 나오는 항목입니다. 식대·차량유지비 같은 실비변상은 제외하고 넣으세요.</span>
+      </div>
+
+      <div class="field">
+        <label for="sv-bonus-rate">정기상여 연간 지급률(기본급 기준 %)</label>
+        <div class="input-row">
+          <input type="text" id="sv-bonus-rate" inputmode="numeric" value="400" autocomplete="off">
+          <span class="suffix">%</span>
+        </div>
+        <span class="hint">연 400%면 기본급의 4배, 월 환산 100만원입니다. 설·추석상여도 정기 지급이면 합쳐서 넣으세요.</span>
+      </div>
+
+      <div class="field">
+        <label for="sv-bonus-cond">상여 지급 조건</label>
+        <select id="sv-bonus-cond">
+          <option value="none">조건 없음 — 전원에게 정기 지급</option>
+          <option value="tenure" selected>지급일 현재 재직자에게만(재직조건부)</option>
+          <option value="days">근무일수 조건 — 소정근로일수 이내</option>
+          <option value="excess">근무일수 조건 — 소정근로일수를 초과</option>
+          <option value="perf">순수 성과급 — 실적·평가에 연동</option>
+        </select>
+        <span class="hint">2024-12-19 전원합의체가 갈랐습니다. 재직조건부와 소정근로일수 이내 조건은 통상임금에 <strong>포함</strong>, 소정근로일수를 넘는 조건과 순수 성과급은 <strong>제외</strong>입니다.</span>
+      </div>
+
+      <p class="grp">3개월 안에 실제로 지급된 돈</p>
+
+      <div class="field">
+        <label for="sv-bonus3">직전 3개월에 지급된 상여(원)</label>
+        <div class="input-row">
+          <input type="text" id="sv-bonus3" inputmode="numeric" value="0" autocomplete="off">
+          <span class="suffix">원</span>
+        </div>
+        <span class="hint">평균임금은 <strong>실제 지급된</strong> 임금만 봅니다. 1월·7월에 상여를 주는 회사에서 12월에 퇴직하면 3개월(10~12월) 안에 상여가 없어 0입니다. 이 빈틈을 통상임금이 메웁니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="sv-leave">직전 3개월에 지급된 연차수당(원)</label>
+        <div class="input-row">
+          <input type="text" id="sv-leave" inputmode="numeric" value="0" autocomplete="off">
+          <span class="suffix">원</span>
+        </div>
+        <span class="hint">퇴직으로 정산해 실제 지급된 미사용 연차수당은 <strong>평균임금에는 들어가고 통상임금에는 들어가지 않습니다</strong>(법정수당).</span>
+      </div>
+
+      <div class="field">
+        <label for="sv-dcount">3개월 총일수(일)</label>
+        <div class="input-row">
+          <input type="text" id="sv-dcount" inputmode="numeric" value="92" autocomplete="off">
+          <span class="suffix">일</span>
+        </div>
+        <span class="hint">2026-10-01 ~ 12-31이면 92일입니다. 월 단위로 잘라 3개월분 급여 3회로 세면 총일수와 어긋납니다.</span>
+      </div>
+
+      <p class="grp">통상임금 환산</p>
+
+      <div class="field">
+        <label for="sv-hours">1일 소정근로시간(시간)</label>
+        <div class="input-row">
+          <input type="text" id="sv-hours" inputmode="numeric" value="8" autocomplete="off">
+          <span class="suffix">시간</span>
+        </div>
+        <span class="hint">주 40시간제면 8시간입니다. 월 소정근로시간은 (주 소정 + 주휴) × 365 ÷ 7 ÷ 12로 계산해 209시간이 됩니다(시행령 §6①의 통상임금 환산 관행).</span>
+      </div>
+
+      <p class="grp">기한과 지연이자</p>
+
+      <div class="field">
+        <label for="sv-retire">퇴직일</label>
+        <div class="input-row">
+          <input type="date" id="sv-retire" value="2026-12-31">
+        </div>
+        <span class="hint">퇴직일부터 <strong>14일</strong> 이내에 지급해야 합니다(퇴직급여법 §9①). 14일이 되는 날의 <strong>다음 날</strong>부터 연 20%가 붙습니다(근로기준법 §37①1, 시행령 §17).</span>
+      </div>
+
+      <div class="field">
+        <label for="sv-delay">지급이 늦어진 일수(일)</label>
+        <div class="input-row">
+          <input type="text" id="sv-delay" inputmode="numeric" value="30" autocomplete="off">
+          <span class="suffix">일</span>
+        </div>
+        <span class="hint">지연이자 기산일 다음 날부터 실제 지급일까지입니다. 30일 늦으면 차액의 약 1.64%가 이자로 붙습니다.</span>
+      </div>
+
+      <p class="err" id="sv-err" role="alert"></p>
+      <p class="notice">입력값은 서버로 전송되지 않고 이 화면에서만 계산됩니다.</p>
+    </section>
+
+    <section aria-labelledby="sv-result-title">
+      <div class="result">
+        <p class="label" id="sv-result-title">법정 퇴직금(신법 기준)</p>
+        <p class="big" id="sv-main">28,158,099원</p>
+        <p class="sub" id="sv-sub">1일 통상임금 160,765원이 적용되어 종전 계산보다 6,704,242원 많습니다. 2024-12-19 이후 산정분이라 정기상여가 통상임금에 포함됩니다.</p>
+        <div class="result-grid">
+          <div class="cell"><p class="k">1일 평균임금</p><p class="v" id="sv-g1" style="font-size:15px">104,347원</p></div>
+          <div class="cell"><p class="k">1일 통상임금</p><p class="v" id="sv-g2" style="font-size:15px">160,765원</p></div>
+          <div class="cell"><p class="k">적용임금</p><p class="v" id="sv-g3" style="font-size:15px">160,765원</p></div>
+          <div class="cell"><p class="k">미지급 차액</p><p class="v" id="sv-g4" style="font-size:15px">6,704,242원</p></div>
+        </div>
+      </div>
+      <p class="notice" id="sv-note">차액은 <strong>청구할 수 있는 금액</strong>이고, 지연이자는 그 차액에 붙습니다. 회사가 이미 정산한 금액은 뺀 나머지입니다.</p>
+      <ul class="warnlist" id="sv-warn"></ul>
+      <div class="panel" style="margin-top:14px">
+        <p style="font-weight:700;margin:0 0 6px">계산 근거</p>
+        <div class="table-scroll">
+          <table class="data" style="font-size:12.5px;white-space:normal;word-break:keep-all">
+            <tbody>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">근속</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sv-b1">2,131일 = 5.84년 · 30일분 × 5.84</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">3개월 임금총액</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sv-b2">9,600,000원 (기본급·수당 3개월 + 상여 0 + 연차 0)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">1일 평균임금</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sv-b3">104,347원 (9,600,000 ÷ 92)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">1일 통상임금(종전)</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sv-b4">122,488원 (209시간 기준, 상여 제외)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">1일 통상임금(신법)</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sv-b5">160,765원 (209시간 기준, 상여 포함)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">적용임금</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sv-b6">통상임금 160,765원 (둘 중 큰 값)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">퇴직금(신법)</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sv-b7">28,158,099원</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">퇴직금(종전)</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sv-b8">21,453,857원</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">지급기한</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sv-b9">2027-01-14까지 (퇴직일부터 14일)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">지연이자(연 20%)</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sv-b10">110,206원 (차액 × 20% × 30일 ÷ 365, 2027-01-15부터)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="calc-wrap">
+    <section class="panel" aria-labelledby="ir-title">
+      <h2 id="ir-title"><span class="dot" aria-hidden="true"></span>② IRP 퇴직소득세 &amp; 연금수령 3단계 감면 계산기</h2>
+
+      <div class="field">
+        <label for="ir-pay">퇴직급여(원)</label>
+        <div class="input-row">
+          <input type="text" id="ir-pay" inputmode="numeric" value="100,000,000" autocomplete="off">
+          <span class="suffix">원</span>
+        </div>
+        <span class="hint">IRP에 들어온 <strong>세전 전액</strong>입니다. 퇴직소득세를 떼지 않고 입금되는 것이 원칙입니다(소득세법 §146②).</span>
+      </div>
+
+      <div class="field">
+        <label for="ir-years">근속연수(년)</label>
+        <div class="input-row">
+          <input type="text" id="ir-years" inputmode="decimal" value="15" autocomplete="off">
+          <span class="suffix">년</span>
+        </div>
+        <span class="hint">1년 미만은 1년으로 봅니다(§48① 괄호). 6년 3개월이면 7년입니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="ir-mode">받는 방식</label>
+        <select id="ir-mode">
+          <option value="lump" selected>일시금 — 퇴직소득세 100%</option>
+          <option value="5">연금 5년 — 지급기간 최소</option>
+          <option value="10">연금 10년 — 30% 감면 구간 최대</option>
+          <option value="20">연금 20년 — 평균 35% 감면</option>
+          <option value="25">연금 25년 — 평균 38% 감면</option>
+          <option value="30">연금 30년 — 50% 구간 포함</option>
+        </select>
+        <span class="hint">연금 감면은 <strong>그 해에 받은 몫</strong>에만 적용됩니다. 1~10년차는 세액의 70%(30% 감면), 11~20년차 60%(40%), 21년차 이후 50%(50%)입니다(§129①5의3, 2026-01-01 이후 수령분).</span>
+      </div>
+
+      <p class="err" id="ir-err" role="alert"></p>
+      <p class="notice">입력값은 서버로 전송되지 않고 이 화면에서만 계산됩니다.</p>
+    </section>
+
+    <section aria-labelledby="ir-result-title">
+      <div class="result">
+        <p class="label" id="ir-result-title">퇴직소득세 (선택한 방식)</p>
+        <p class="big" id="ir-main">2,175,000원</p>
+        <p class="sub" id="ir-sub">일시금이면 지방소득세를 포함해 2,392,500원입니다. 연금으로 나눠 받으면 받은 연차에 따라 세액이 줄어듭니다.</p>
+        <div class="result-grid">
+          <div class="cell"><p class="k">일시금 총부담</p><p class="v" id="ir-g1" style="font-size:15px">2,392,500원</p></div>
+          <div class="cell"><p class="k">선택 방식 총부담</p><p class="v" id="ir-g2" style="font-size:15px">2,392,500원</p></div>
+          <div class="cell"><p class="k">절감액</p><p class="v" id="ir-g3" style="font-size:15px">0원</p></div>
+          <div class="cell"><p class="k">연간 수령액</p><p class="v" id="ir-g4" style="font-size:15px">—</p></div>
+        </div>
+      </div>
+      <p class="notice" id="ir-note">퇴직소득세는 <strong>환산급여</strong>에 세율을 매기고 다시 12로 나눠 근속연수를 곱하는 <strong>연분연승</strong> 구조입니다. 그래서 같은 금액이라도 근속이 길수록 실효세율이 낮아집니다.</p>
+      <ul class="warnlist" id="ir-warn"></ul>
+      <div class="panel" style="margin-top:14px">
+        <p style="font-weight:700;margin:0 0 6px">계산 근거</p>
+        <div class="table-scroll">
+          <table class="data" style="font-size:12.5px;white-space:normal;word-break:keep-all">
+            <tbody>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">근속연수</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ir-b1">15년 (1년 미만은 1년)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">근속연수공제</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ir-b2">27,500,000원</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">환산급여</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ir-b3">58,000,000원 (72,500,000 × 12 ÷ 15)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">환산급여공제</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ir-b4">38,000,000원</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">과세표준</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ir-b5">20,000,000원</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">환산산출세액</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ir-b6">1,740,000원</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">퇴직소득세</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ir-b7">2,175,000원</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">지방소득세</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ir-b8">217,500원</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">평균 감면율</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ir-b9">0% (일시금)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">1년차 수령한도</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ir-b10">— (일시금은 해당 없음)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="calc-wrap">
+    <section class="panel" aria-labelledby="ue-title">
+      <h2 id="ue-title"><span class="dot" aria-hidden="true"></span>③ 2027 구직급여 판독기 — 하한이 상한을 넘는 해</h2>
+
+      <div class="field">
+        <label for="ue-year">이직 연도</label>
+        <select id="ue-year">
+          <option value="2027" selected>2027년 이직 — 최저임금 10,700원</option>
+          <option value="2026">2026년 이직 — 최저임금 10,320원</option>
+        </select>
+        <span class="hint">기준은 신청일이 아니라 <strong>이직일</strong>입니다(§45④). 12월 31일에 그만두고 1월에 신청해도 그 해 값입니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="ue-age">연령 구분</label>
+        <select id="ue-age">
+          <option value="under50" selected>50세 미만</option>
+          <option value="over50">50세 이상 또는 장애인</option>
+        </select>
+        <span class="hint">소정급여일수가 갈립니다. 50세 이상·장애인은 같은 피보험기간에 30~60일이 더 붙습니다(§50①, 별표 1).</span>
+      </div>
+
+      <div class="field">
+        <label for="ue-months">피보험기간(개월)</label>
+        <div class="input-row">
+          <input type="text" id="ue-months" inputmode="numeric" value="48" autocomplete="off">
+          <span class="suffix">개월</span>
+        </div>
+        <span class="hint">고용보험 가입기간입니다. 수급 요건은 이직 전 18개월 동안 <strong>피보험 단위기간 180일 이상</strong>이고, 주 5일 근무자는 보통 8개월 이상 다녀야 채워집니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="ue-wage3">이직 전 3개월 임금총액(원)</label>
+        <div class="input-row">
+          <input type="text" id="ue-wage3" inputmode="numeric" value="9,000,000" autocomplete="off">
+          <span class="suffix">원</span>
+        </div>
+        <span class="hint">평균임금의 분자입니다. 통상임금이 더 크면 통상임금을 씁니다(§45②).</span>
+      </div>
+
+      <div class="field">
+        <label for="ue-dcount">3개월 총일수(일)</label>
+        <div class="input-row">
+          <input type="text" id="ue-dcount" inputmode="numeric" value="92" autocomplete="off">
+          <span class="suffix">일</span>
+        </div>
+        <span class="hint">달력 일수로 셉니다. 2026-10-01 ~ 12-31이면 92일입니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="ue-hours">1일 소정근로시간(시간)</label>
+        <div class="input-row">
+          <input type="text" id="ue-hours" inputmode="numeric" value="8" autocomplete="off">
+          <span class="suffix">시간</span>
+        </div>
+        <span class="hint">최저기초일액과 하한액의 기준입니다. 8시간이면 하한이 68,480원, 4시간이면 34,240원으로 비례합니다.</span>
+      </div>
+
+      <p class="err" id="ue-err" role="alert"></p>
+      <p class="notice">입력값은 서버로 전송되지 않고 이 화면에서만 계산됩니다.</p>
+    </section>
+
+    <section aria-labelledby="ue-result-title">
+      <div class="result">
+        <p class="label" id="ue-result-title">1일 구직급여</p>
+        <p class="big" id="ue-main">68,480원</p>
+        <p class="sub" id="ue-sub">기초일액의 60%인 58,695원이 하한 68,480원보다 낮아 하한을 적용했습니다. 2027년에는 이 역전 때문에 8시간 근로자가 모두 같은 금액을 받습니다.</p>
+        <div class="result-grid">
+          <div class="cell"><p class="k">기초일액</p><p class="v" id="ue-g1" style="font-size:15px">97,826원</p></div>
+          <div class="cell"><p class="k">60%</p><p class="v" id="ue-g2" style="font-size:15px">58,695원</p></div>
+          <div class="cell"><p class="k">하한</p><p class="v" id="ue-g3" style="font-size:15px">68,480원</p></div>
+          <div class="cell"><p class="k">상한</p><p class="v" id="ue-g4" style="font-size:15px">68,100원</p></div>
+        </div>
+      </div>
+      <p class="notice" id="ue-note">수급기간은 이직일 <strong>다음 날</strong>부터 12개월이고, 실업 신고일부터 <strong>7일</strong>은 대기기간입니다(§48①·§49①). 소정급여일수를 다 쓰지 못하면 남은 일수는 사라집니다.</p>
+      <ul class="warnlist" id="ue-warn"></ul>
+      <div class="panel" style="margin-top:14px">
+        <p style="font-weight:700;margin:0 0 6px">계산 근거</p>
+        <div class="table-scroll">
+          <table class="data" style="font-size:12.5px;white-space:normal;word-break:keep-all">
+            <tbody>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">최저임금</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ue-b1">시간급 10,700원 (2027년)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">최저기초일액</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ue-b2">85,600원 (10,700 × 8시간)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">기초일액</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ue-b3">97,826원 (3개월 임금총액 ÷ 92일)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">60% 금액</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ue-b4">58,695원</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">최저구직급여일액</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ue-b5">68,480원 (최저기초일액 × 80%)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">상한액</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ue-b6">68,100원 (113,500 × 60%)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">적용 1일액</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ue-b7">68,480원 (하한 우선)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">소정급여일수</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ue-b8">180일 (3~5년 미만·50세 미만)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">총 수령액</td><td style="white-space:normal;text-align:left;vertical-align:top" id="ue-b9">12,326,400원 (68,480 × 180)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="section tight" aria-labelledby="day-title">
+    <div class="section-head">
+      <div>
+        <h2 id="day-title" style="font-size:19px;margin:0">④ 날짜 — 다섯 개의 시계가 서로 다릅니다</h2>
+        <p>퇴직일·IRP 입금일·수령일·이직일·신청일을 섞으면 계산이 통째로 틀어집니다</p>
+      </div>
+    </div>
+    <div class="table-scroll">
+      <table class="data" style="font-size:12.5px;white-space:normal;word-break:keep-all">
+            <tbody>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px"><strong>14일</strong></td><td style="white-space:normal;text-align:left;vertical-align:top">퇴직일부터 퇴직금 지급기한입니다. 특별한 사정이 있으면 당사자 합의로 연장할 수 있지만, 넘기면 14일이 되는 날의 다음 날부터 연 20%가 붙습니다 · 퇴직급여법 §9①, 근로기준법 §37①1</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px"><strong>60일</strong></td><td style="white-space:normal;text-align:left;vertical-align:top">퇴직 후 지급받은 날부터 60일 안에 IRP 계좌에 넣으면 원천징수가 이연됩니다. 넘기면 세금을 뗀 뒤 환급 절차를 거쳐야 합니다 · 소득세법 §146②</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px"><strong>55세</strong></td><td style="white-space:normal;text-align:left;vertical-align:top">IRP 연금 개시 최소 나이입니다. 지급기간은 <strong>5년 이상</strong>이어야 하고, 연금계좌 가입 후 5년 경과 요건은 이연퇴직소득에는 적용하지 않습니다 · 퇴직급여법 시행령 §18①, 소득세법 시행령 §40의2③</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px"><strong>12개월</strong></td><td style="white-space:normal;text-align:left;vertical-align:top">구직급여 수급기간은 이직일 다음 날부터 12개월입니다. 소정급여일수보다 짧으면 그 안에 다 받아야 합니다 · 고용보험법 §48①</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px"><strong>10일</strong></td><td style="white-space:normal;text-align:left;vertical-align:top">사업주가 이직확인서 발급 요청을 받은 날부터의 기한입니다. 미발급·거짓 발급은 300만원 이하 과태료 대상입니다 · 고용보험법 §42③·§118①2</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px"><strong>2027-01-01</strong></td><td style="white-space:normal;text-align:left;vertical-align:top">최저임금 10,700원과 구직급여 하한 68,480원이 적용되는 첫날입니다. 이직일이 12-31이면 2026년 값(하한 66,048원)입니다 · 고시 제2026-60호</td></tr>
+            </tbody>
+          </table>
+    </div>
+    <p class="notice">구직급여 상한을 <strong>최저시급 × 8 × 1.374</strong>(117,614원)로 올려 하루 상한을 70,568원으로 맞추는 시행령 개정안이 2026-09-22 입법예고됐습니다. <strong>2026-12-14 기준 공포 전</strong>이라 이 페이지는 현행 상한 68,100원으로 계산하고, 역전은 §46②의 하한 우선 규정으로 처리합니다.</p>
+  </section>
+
+  <section class="section tight">
+    <div class="ad">
+      <p class="ad-label">광고</p>
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9571680296345219" data-ad-slot="8635777028" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+  </section>
+
+  <aside class="kit-cta" data-kit-url="" hidden>
+    <p class="kit-cta-kicker">운영자가 만든 유료 자료</p>
+    <p class="kit-cta-title">2027 퇴직금·IRP·실업급여 방어 키트 — 엑셀 9시트 + 문안 6종</p>
+    <p class="kit-cta-desc">통상임금 항목 판정 13개, 퇴직금 두 계산 비교, 지연이자 계산, 퇴직소득세·연금 시뮬, 소정급여일수 판독, 이직확인서 정정 문안까지 받습니다.</p>
+    <p class="kit-cta-actions"><a class="btn sm" href="#" rel="noopener">키트 구성 보기</a><span class="kit-cta-price">17,000원부터</span></p>
+  </aside>
+
+  <article class="article">
+    <h2>퇴직금은 세 단입니다 — 그리고 두 번째 단이 싸움의 자리</h2>
+    <p>퇴직금은 한 줄로 끝나지 않습니다. <strong>① 1일 평균임금 = (퇴직 전 3개월 임금총액) ÷ 그 기간 총일수</strong>, <strong>② 적용임금 = 평균임금과 통상임금 중 큰 값</strong>(근로기준법 §2②), <strong>③ 퇴직금 = 적용임금 × 30일 × (계속근로일수 ÷ 365)</strong>(퇴직급여법 §8①)입니다.</p>
+    <p>2024-12-19 대법원 판결은 1단을 바꾸지 않았습니다. 바꾼 것은 <strong>2단에 들어가는 통상임금의 범위</strong>입니다. 상여가 통상임금에 들어가면 2단의 값이 커지고, 평균임금이 그보다 작은 사람은 퇴직금이 통째로 올라갑니다.</p>
+    <p>평균임금이 더 작아지는 이유는 단순합니다. 평균임금은 <strong>3개월 동안 실제로 지급된 임금</strong>만 봅니다. 상여를 1월·7월에 주는 회사에서 12월에 퇴직하면 3개월(10~12월) 안에 상여가 없어 평균임금이 낮게 나옵니다. 이때 통상임금(상여 포함)이 구제합니다. 반대로 매달 성과급이 나오는 직장이라면 평균임금이 더 클 수 있으니, 두 값을 모두 계산해 비교해야 합니다.</p>
+
+    <h2>2024-12-19 전원합의체 — 고정성이 사라졌습니다</h2>
+    <p>대법원은 2024. 12. 19. 선고 2020다247190 전원합의체 판결(2023다302838도 같은 날)에서 2013년 전원합의체 판례를 변경하고 <strong>고정성(fixedness)</strong>을 통상임금의 개념적 징표에서 제외했습니다. "앞으로 변동될 수 있으면 통상임금이 아니다"라는 논리가 더 이상 성립하지 않습니다.</p>
+    <div class="table-scroll">
+      <table class="data" style="font-size:12.5px;white-space:normal;word-break:keep-all">
+        <tbody>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">재직조건부 상여</td><td style="white-space:normal;text-align:left;vertical-align:top">종전 부정 → <strong>통상임금 해당</strong>. 재직은 소정근로 제공의 당연한 전제이고 퇴직은 장애사유일 뿐</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">근무일수 조건부</td><td style="white-space:normal;text-align:left;vertical-align:top"><strong>소정근로일수 이내</strong>의 조건이면 포함. 실제 근무일수가 못 미쳐 못 받았어도 산입. 소정근로일수를 <strong>초과</strong>하는 조건은 여전히 제외(초과근로의 대가)</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">순수 성과급</td><td style="white-space:normal;text-align:left;vertical-align:top">여전히 <strong>제외</strong>. 다만 <strong>최소 보장액</strong>은 포함</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">법정수당</td><td style="white-space:normal;text-align:left;vertical-align:top">연차수당·주휴수당은 성질상 통상임금이 <strong>될 수 없음</strong></td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">실비변상·복리후생</td><td style="white-space:normal;text-align:left;vertical-align:top">식대(비과세)·차량유지비·출장비·경조사비는 <strong>제외</strong>. 다만 임금으로 규정·과세된 식대는 다툼</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>실무 의미는 분명합니다. "상여는 지급일 현재 재직자에게만 준다"는 규정 한 줄로 통상임금을 피해가던 방식이 막혔습니다. 2024-12-19 이후 산정분부터는 그 문구가 있어도 상여가 통상임금에 들어갑니다.</p>
+
+    <h2>소급은 2024-12-19 이후 산정분부터입니다</h2>
+    <p>판결은 효력을 스스로 제한했습니다. 2024-12-19 이후 제공한 연장·야간·휴일근로의 법정수당과, 그 이후 산정한 퇴직금에는 새 법리가 적용됩니다. 2024-12-18까지 제공한 근로의 법정수당은 원칙적으로 종전 법리이고, <strong>선고일 현재 법원에 계속 중이던 병행사건</strong>에만 소급됩니다.</p>
+    <p>그래서 "판결 났으니 3년치 전부"라고 쓰는 자료는 효력 범위를 빼먹은 것입니다. 회사가 이 부분을 근거로 전부 거부하면 정당한 부분까지 함께 묶여 지연됩니다. <strong>2024-12-19 이후 산정분</strong>을 먼저 떼어내는 것이 협상의 요령입니다. 퇴직금 청구권의 소멸시효는 3년(퇴직급여법 §10)이라 2023-12-14 이후 퇴직자가 아직 청구 가능 범위에 있습니다.</p>
+
+    <h2>IRP는 60일 안에 넣어야 이연됩니다</h2>
+    <p>2022-04-14 이후 퇴직자부터 퇴직금은 근로자가 지정한 <strong>IRP 계정으로 이전</strong>하는 방법으로 지급합니다(퇴직급여법 §9②). 예외는 55세 이후 퇴직, <strong>300만원 이하</strong>(고시 제2026-65호), 사망, 외국인 근로자의 출국, 다른 법령상 공제 다섯 가지뿐입니다. 300만원을 1원이라도 넘으면 IRP가 원칙입니다.</p>
+    <p>IRP에 들어간 퇴직급여는 <strong>세전 전액</strong>입니다. 퇴직소득세를 떼지 않고 입금하고(소득세법 §146②), 연금외수령을 하기 전까지 원천징수하지 않습니다. 다만 근로자가 직접 지급받은 경우에는 <strong>60일 이내</strong>에 연금계좌에 입금해야 이연되고, 넘기면 세금을 뗀 뒤 환급 절차를 거쳐야 합니다.</p>
+
+    <h2>퇴직소득세는 7단계 — 연분연승</h2>
+    <p>근로소득세와 구조가 다릅니다. 1년치로 환산해 세율을 매기고, 다시 근속연수를 곱해 되돌립니다.</p>
+    <p>① 퇴직소득금액 = 퇴직급여 − 비과세소득 → ② <strong>근속연수공제</strong>(5년 이하 100만×연수 / 5~10년 500만+200만×(연수−5) / 10~20년 1,500만+250만×(연수−10) / 20년 초과 4,000만+300만×(연수−20)) → ③ 환산급여 = (①−②)×12÷근속연수 → ④ <strong>환산급여공제</strong>(800만 이하 100% / 800만~7,000만 800만+60% / 7,000만~1억 4,520만+55% / 1억~3억 6,170만+45% / 3억 초과 1억 5,170만+35%) → ⑤ 과세표준 = ③−④ → ⑥ 환산산출세액 = ⑤×기본세율−누진공제 → ⑦ 퇴직소득세 = ⑥÷12×근속연수, 여기에 지방소득세 10%가 붙습니다(소득세법 §48①·§55②, 시행령 §105).</p>
+    <p>1억원·근속 15년이면 근속연수공제 2,750만원, 환산급여 5,800만원, 환산급여공제 3,800만원, 과세표준 2,000만원, 환산산출세액 174만원, 퇴직소득세 <strong>217만 5,000원</strong>(지방세 포함 239만 2,500원)입니다. 1억원을 한 번에 받는데 세금이 2.4%인 이유는 근속 15년을 1년치로 환산해 과세하기 때문입니다.</p>
+
+    <h2>연금수령 감면은 2026년부터 3단계입니다</h2>
+    <p>2025-12-23 개정(법률 제21221호)으로 <strong>2026-01-01 이후 연금수령분부터</strong> 1~10년차는 연금외수령 세율의 70%(30% 감면), 11~20년차 60%(40% 감면), <strong>21년차 이후 50%(50% 감면)</strong>입니다(소득세법 §129①5의3). 2025년까지 받은 몫은 종전 규정(70%·60%)이 적용됩니다.</p>
+    <p>"20년 넘기면 40% 감면"도 "20년 넘기면 전체가 50%"도 아닙니다. 감면은 <strong>그 해에 받은 몫에만</strong> 적용되고 연차별로 누적됩니다. 20년이면 (10년×70% + 10년×60%) ÷ 20 = 평균 65% 부담, 즉 35% 감면입니다. 25년이면 (10×70 + 10×60 + 5×50) ÷ 25 = 62%, 38% 감면입니다. 1억원·15년 기준으로 일시금 239만 2,500원이 20년 연금이면 155만 5,125원, 25년이면 148만 3,350원이 됩니다.</p>
+
+    <h2>연금수령한도와 두 개의 '연차'</h2>
+    <p>연금수령으로 인정받으려면 55세 이후 개시 신청, 가입 5년 경과(이연퇴직소득은 예외), 그리고 <strong>연금수령한도 이내 인출</strong> 세 가지를 모두 채워야 합니다(소득세법 시행령 §40의2③). 한도는 <strong>평가액 ÷ (11 − 연금수령연차) × 120%</strong>이고, 11년차 이상은 계산식이 적용되지 않습니다. 한도를 넘겨 인출한 금액은 연금외수령으로 보아 퇴직소득세 100%가 붙습니다.</p>
+    <p>여기서 가장 많이 틀리는 것이 <strong>두 개의 연차</strong>입니다. <strong>연금수령연차</strong>는 최초로 연금을 받을 수 있게 된 날이 속한 과세기간부터 세어 받지 않아도 매년 쌓이고, 한도 계산에 쓰입니다. <strong>연금 실제 수령연차</strong>는 실제로 받은 해만 쌓이고, 감면 세율에 쓰입니다. "IRP에 10년 묵히면 감면된다"는 틀린 말입니다. 55세에 계좌만 열어 두고 65세에 처음 받으면 그 해가 1년차입니다.</p>
+
+    <h2>2027년에는 하한이 상한을 넘습니다</h2>
+    <p>2027년 최저임금은 시간급 <strong>10,700원</strong>입니다(고용노동부고시 제2026-60호). 최저기초일액은 10,700 × 8 = 85,600원, 최저구직급여일액은 그 80%인 <strong>68,480원</strong>입니다. 반면 상한액은 시행령 §68①의 기초일액 상한 113,500원에 60%를 곱한 <strong>68,100원</strong>입니다. 하한이 상한보다 <strong>380원</strong> 높습니다.</p>
+    <p>고용보험법 §46②은 60% 금액이 최저구직급여일액보다 낮으면 하한을 지급하도록 정합니다. 그래서 2027년에는 8시간 근로자 전원이 평균임금과 무관하게 <strong>하루 68,480원</strong>이 됩니다. 상한과 하한이 동시에 걸리는 해라는 점이 2027년의 특징입니다.</p>
+    <p>정부는 2026-09-22 시행령 개정안을 입법예고했습니다. 기초일액 상한을 최저시급 × 8 × 1.374(= 117,614원)로 올려 하루 상한을 70,568원으로 맞추는 안입니다. <strong>2027-01-01 시행 예정, 공포 전</strong>이므로 이 페이지는 현행 68,100원으로 계산하고 하한 우선으로 처리합니다.</p>
+
+    <h2>자주 틀리는 다섯 가지</h2>
+    <ol>
+      <li><strong>"판결 났으니 3년치 전부"</strong> — 2024-12-19 이후 산정분만 새 법리입니다. 병행사건만 소급됩니다.</li>
+      <li><strong>"묻고 있는데 평균임금이 낮다"</strong> — 3개월 안에 상여가 없었기 때문입니다. 통상임금과 비교해야 합니다.</li>
+      <li><strong>"10년 받으면 30%, 20년 받으면 40%"</strong> — 21년차부터 50%가 더해져 20년 평균은 35%입니다.</li>
+      <li><strong>"IRP에 오래 두면 감면"</strong> — 감면 연차는 실제로 받은 해부터 쌓입니다.</li>
+      <li><strong>"2027년 상한이 68,100원이니 그게 내 일액"</strong> — 하한 68,480원이 우선합니다.</li>
+    </ol>
+
+    <h2>계산에 반영되지 않은 것</h2>
+    <ul>
+      <li>포괄임금 약정의 유효성과 실제 연장근로시간 — 통상임금이 오르면 포괄임금 기준액도 다시 봐야 합니다.</li>
+      <li>중간정산 이력 — 법정 사유와 근로자 요구가 없으면 무효이고 계속근로기간은 끊기지 않습니다.</li>
+      <li>연차수당·연장수당 등 파급 수당 — 같은 통상임금으로 따로 계산해야 합니다(시효 3년).</li>
+      <li>IRP 안의 다른 재원(세액공제 받은 납입금·운용수익) — 인출 순서가 달라 세율이 다릅니다.</li>
+      <li>건강보험료·국민연금과의 상호작용 — 퇴직 후 소득 변동에 따라 달라집니다.</li>
+      <li>단시간 근로자의 최저기초일액 — 조문 문구에 따라 소정근로시간으로 비례 계산했으나 고용센터 실무 확인이 필요합니다.</li>
+    </ul>
+
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details><summary>재직조건부 상여도 정말 통상임금에 들어가나요?</summary><div class="a"><p>네. 대법원 2024. 12. 19. 선고 2020다247190 전원합의체 판결이 고정성을 통상임금의 개념적 징표에서 제외했습니다. 지급일 현재 재직자에게만 주는 조건이 붙어 있어도 소정근로 대가성·정기성·일률성이 있으면 통상임금입니다. 다만 새 법리는 선고일 이후 통상임금 산정분부터 적용됩니다.</p></div></details>
+      <details><summary>지난 3년치를 다 다시 계산할 수 있나요?</summary><div class="a"><p>아닙니다. 판결은 효력을 스스로 제한해 2024-12-19 이후 제공한 근로의 법정수당과 그 이후 산정한 퇴직금에만 적용합니다. 2024-12-18까지의 법정수당은 원칙적으로 종전 법리이고, 선고일 현재 법원에 계속 중이던 병행사건만 소급됩니다.</p></div></details>
+      <details><summary>평균임금과 통상임금 중 무엇을 쓰나요?</summary><div class="a"><p>둘 중 큰 값을 씁니다. 근로기준법 제2조제2항이 평균임금이 통상임금보다 적으면 통상임금을 평균임금으로 하도록 정하고 있습니다. 1월·7월에 상여를 주는 회사에서 12월에 퇴직하면 3개월 안에 상여가 없어 평균임금이 낮게 나오므로, 통상임금이 구제합니다.</p></div></details>
+      <details><summary>퇴직금을 통장으로 받을 수 있나요?</summary><div class="a"><p>원칙적으로 개인형퇴직연금(IRP) 계정으로 이전하는 방법으로 지급합니다. 예외는 55세 이후 퇴직, 300만원 이하, 사망, 외국인 근로자의 출국, 다른 법령상 공제 다섯 가지뿐입니다. 300만원을 1원이라도 넘으면 IRP가 원칙입니다.</p></div></details>
+      <details><summary>IRP에 넣으면 세금이 얼마나 줄어드나요?</summary><div class="a"><p>퇴직급여 1억원·근속 15년이면 일시금 퇴직소득세는 217만 5,000원(지방세 포함 239만 2,500원)입니다. 연금으로 10년 받으면 30%, 20년이면 평균 35%, 25년이면 평균 38%가 줄어 1억원 기준 90만 9,150원이 절약됩니다.</p></div></details>
+      <details><summary>20년 넘게 받으면 50% 감면인가요?</summary><div class="a"><p>21년차부터 그 해에 받은 몫에 50% 감면이 적용됩니다. 앞의 10년은 70%, 11~20년은 60%로 이미 정산됐으므로 전체 기간이 50%가 되지는 않습니다. 25년을 받으면 평균 감면율은 38%입니다.</p></div></details>
+      <details><summary>IRP에 오래 두기만 하면 감면되나요?</summary><div class="a"><p>아닙니다. 감면 연차는 실제로 연금을 받은 해부터 쌓입니다. 55세에 계좌만 열어 두고 65세에 처음 받으면 그 해가 1년차입니다. 반대로 연금수령한도 계산에 쓰는 연금수령연차는 55세부터 흘러가므로 두 연차를 구분해야 합니다.</p></div></details>
+      <details><summary>2027년 실업급여 상한은 68,100원인가요?</summary><div class="a"><p>상한액은 68,100원이 맞지만 하한액이 68,480원이라 상한이 하한보다 380원 낮아집니다. 고용보험법 제46조제2항이 60% 금액이 최저구직급여일액보다 낮으면 하한을 지급하도록 정하므로, 2027년에는 8시간 근로자 전원이 하루 68,480원이 됩니다.</p></div></details>
+      <details><summary>12월 31일과 1월 1일 이직이 그렇게 다른가요?</summary><div class="a"><p>기준은 신청일이 아니라 이직일입니다. 2026-12-31 이직은 하한 66,048원, 2027-01-01 이직은 68,480원이라 하루 2,432원, 소정급여일수 180일이면 43만 7,760원 차이가 납니다. 퇴직일을 정할 수 있는 처지라면 이 하루를 계산에 넣으세요.</p></div></details>
+      <details><summary>회사가 이직사유를 '개인 사정'으로 적었습니다.</summary><div class="a"><p>실제 사유가 고용보험법 시행규칙 별표 2의 14가지에 있고 인과관계가 증명되면 정당한 사유로 인정될 수 있습니다. 회사에 사유 정정을 요청하고, 거부되면 근로복지공단에 피보험자격 확인청구를 하고, 결과에 이의가 있으면 안 날부터 90일 안에 심사청구를 합니다.</p></div></details>
+    </div>
+
+    <h2>함께 보면 좋은 곳</h2>
+    <div class="related">
+      <a href="family-loan-gift-tax-2027.html"><strong>가족 간 차용증·증여세 판별기</strong><span>목돈 운용 점검</span></a>
+      <a href="salary.html"><strong>연봉 실수령액 계산기</strong><span>월 현금흐름</span></a>
+      <a href="silson5-refinance-2027.html"><strong>실손 5세대 전환·대환대출 판독기</strong><span>고정 지출 점검</span></a>
+      <a href="https://law.hrhw-lv.com/"><strong>생활법률 체크노트</strong><span>진정·내용증명 절차</span></a>
+    </div>
+
+    <h2>근거 자료</h2>
+    <p class="src">
+      기준일 2026년 12월 14일. 「근로기준법」 제2조제1항제6호·제2조제2항·제36조·제37조제1항제1호·제49조 · 「근로기준법 시행령」 제6조제1항·제17조 · 「근로자퇴직급여 보장법」 제8조제1항·제9조제1항·제9조제2항·제10조·제43조 · 같은 법 시행령 제3조의2·제18조 · 고용노동부고시 제2026-65호(2026-09-01, 300만원 이하) · 「소득세법」 제14조제3항제9호다목·제20조의3제1항제2호가목·제48조제1항·제55조제2항·제64조의4·제129조제1항제5호의2·제5호의3·제146조제2항(법률 제21221호, 2025-12-23 공포) · 「소득세법 시행령」 제40조의2제3항·제4항·제40조의3·제105조·제187조의3 · 「고용보험법」 제17조제1항·제40조제1항·제42조제3항·제43조제4항·제45조·제46조·제48조제1항·제49조제1항·제50조제1항·제58조·제64조·제87조제2항·제89조제2항·제118조제1항제2호·제3호 · 「고용보험법 시행령」 제68조제1항·제84조제1항·별표 1 · 「고용보험법 시행규칙」 제82조의2·제101조제2항 별표 2 · 「2027년 적용 최저임금 고시」 고용노동부고시 제2026-60호(2026-08-05, 시간급 10,700원·월 2,236,300원) · 대법원 2024. 12. 19. 선고 2020다247190 전원합의체, 2023다302838 전원합의체(고정성 폐기·효력 제한) · 대법원 2022. 5. 26. 선고 2022다200249(지연이자 다툼) · 고용보험법 시행령 제68조제1항 개정안 입법예고(2026-09-22, 2027-01-01 시행 예정, 공포 전) · 소득세법 일부개정법률안(대안) 의안번호 2223414(2026-12-02 본회의 의결, 2026-12-14 공포 전 — 청년 퇴직연금계좌 세액공제 12%→15%, 퇴직소득세·IRP 연금과세 조항은 변경 없음). 값이 바뀌면 이 페이지의 계산식과 표를 함께 고칩니다. 이 페이지는 참고 도구이며 법률·세무 자문이 아닙니다.
+    </p>
+  </article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand"><span class="brand-mark small" aria-hidden="true">계</span> 생활 계산기</p>
+        <p class="footer-desc">직장인·자영업자·세입자를 위한 무료 계산기 모음</p>
+      </div>
+      <div>
+        <p class="footer-title">계산기</p>
+        <ul class="footer-links">
+          <li><a href="../calculators/salary.html">연봉 실수령액 계산기</a></li>
+          <li><a href="../calculators/weekly-holiday.html">주휴수당 계산기</a></li>
+          <li><a href="../calculators/year-end-tax.html">연말정산 환급액 계산기</a></li>
+          <li><a href="../calculators/year-end-tax-2026.html">연말정산 놓친 공제 10초 진단기</a></li>
+          <li><a href="../calculators/labor-inspection-check-2026.html">30인 미만 노동감독 현장 점검 자가진단</a></li>
+          <li><a href="../calculators/settlement-csv-merge-2026.html">다채널 정산 CSV 통합 변환기</a></li>
+          <li><a href="../calculators/severance.html">퇴직급여 계산기</a></li>
+          <li><a href="../calculators/unemployment.html">실업급여 계산기 2026</a></li>
+          <li><a href="../calculators/withholding-33.html">3.3% 원천징수·실수령액 계산기</a></li>
+          <li><a href="../calculators/withholding-22.html">원천징수 2.2% 판별·실지급액 계산기</a></li>
+          <li><a href="../calculators/vat-margin.html">부가세·마진율 계산기</a></li>
+          <li><a href="../calculators/simplified-vat.html">간이과세자 부가세 계산기</a></li>
+          <li><a href="../calculators/loan.html">대출 이자 계산기</a></li>
+          <li><a href="../calculators/rent-conversion.html">전월세 전환율·복비 계산기</a></li>
+          <li><a href="../calculators/voucher-25-2026.html">소상공인 바우처 25만 원 진단기</a></li>
+          <li><a href="../calculators/live-commerce-refund-2026.html">SNS·라방 환불 1분 진단기</a></li>
+          <li><a href="../calculators/privacy-leak-emergency-2026.html">개인정보 유출 응급처치 진단기</a></li>
+          <li><a href="../calculators/condensation-mold-notice-2026.html">결로·곰팡이 책임 판별·통지 문자</a></li>
+          <li><a href="../calculators/pt-gifticon-refund-2026.html">PT 위약금·기프티콘 환급 계산기</a></li>
+          <li><a href="../calculators/law-changes-dec-2026.html">12월 달라지는 법·제도 체크기</a></li>
+          <li><a href="../calculators/mobile-id-forgery-check-2026.html">모바일 신분증 위조 판별 체크</a></li>
+          <li><a href="../calculators/concert-view-refund-2026.html">공연 시야제한 환불·배상 진단기</a></li>
+          <li><a href="../calculators/ai-ad-job-ad-check-2026.html">AI 광고·구인공고 위반 체크</a></li>
+          <li><a href="../calculators/seller-listing-check-2026.html">상품명·금지어·마진 10초 계산기</a></li>
+          <li><a href="../calculators/used-trade-claim-2026.html">중고거래 회수비용 계산기</a></li>
+          <li><a href="../calculators/ad-copy-risk-2026.html">광고 문구 리스크 진단기</a></li>
+          <li><a href="../calculators/leasehold-registration-order-2027.html">임차권등기명령 비용 계산기</a></li>
+          <li><a href="../calculators/lease-dispute-check-2027.html">임대차 연체·갱신·원상복구 판별기</a></li>
+          <li><a href="../calculators/policy-fund-fit-2027.html">소상공인 정책자금 자격 진단기</a></li>
+          <li><a href="../calculators/card-refund-check-2026.html">카드 연회비 환불·약관 30선 판별기</a></li>
+          <li><a href="../calculators/debt-relief-fit-2027.html">채무조정·새출발기금 자격 진단기</a></li>
+          <li><a href="../calculators/flight-delay-claim-2026.html">항공 지연·결항 보상금 청구 판별기</a></li>
+          <li><a href="../calculators/silson5-refinance-2027.html">실손 5세대 전환·대환대출 손익 판독기</a></li>
+          <li><a href="../calculators/academy-refund-edu-tax-2027.html">학원비 반환·교육비 세액공제 판별기</a></li>
+          <li><a href="../calculators/commercial-keymoney-2027.html">상가 권리금 회수·원상복구 판정기</a></li>
+          <li><a href="../calculators/family-loan-gift-tax-2027.html">가족 간 차용증 적정이자·증여세 판별기</a></li>
+          <li><a href="../calculators/severance-irp-unemployment-2027.html">퇴직금 재계산·IRP 퇴직소득세 판별기</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">사이트</p>
+        <ul class="footer-links">
+          <li><a href="../about.html">사이트 소개</a></li>
+          <li><a href="../privacy.html">개인정보처리방침</a></li>
+          <li><a href="../terms.html">이용약관</a></li>
+          <li><a href="../disclaimer.html">면책 고지</a></li>
+          <li><a href="../contact.html">문의</a></li>
+        </ul>
+        <p class="footer-title" style="margin-top:14px">함께 보는 블로그</p>
+        <ul class="footer-links">
+          <li><a href="https://law.hrhw-lv.com/">생활법률 체크노트</a></li>
+          <li><a href="https://biz.hrhw-lv.com/">1인 창업 실무노트</a></li>
+          <li><a href="https://ai.hrhw-lv.com/">일상 AI 연구소</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 생활 계산기. 계산 결과는 참고용 모의계산이며, 실제 금액은 각 기관의 고지서와 계약서를 기준으로 확인하세요.</p>
+      <p>이 사이트는 Google AdSense 광고를 게재하며, 광고 수익은 운영에 사용됩니다.</p>
+    </div>
+  </div>
+</footer>
+<script src="../assets/calc.js?v=20261214c"></script>
+<script>
+/* __CORE_START__ */
+(function (g) {
+  'use strict';
+  var C = {};
+
+  C.WAGE_CAP = 113500;
+  C.MIN_WAGE = { 2026: 10320, 2027: 10700 };
+  C.BRACKETS = [
+    { up: 14000000, rate: 0.06, cut: 0 },
+    { up: 50000000, rate: 0.15, cut: 1260000 },
+    { up: 88000000, rate: 0.24, cut: 5760000 },
+    { up: 150000000, rate: 0.35, cut: 15440000 },
+    { up: 300000000, rate: 0.38, cut: 19940000 },
+    { up: 500000000, rate: 0.40, cut: 25940000 },
+    { up: 1000000000, rate: 0.42, cut: 35940000 },
+    { up: Infinity, rate: 0.45, cut: 65940000 }
+  ];
+
+  C.num = function (n) {
+    var s = String(Math.round(n || 0));
+    var neg = s.charAt(0) === '-';
+    if (neg) s = s.slice(1);
+    var out = s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return neg ? '-' + out : out;
+  };
+
+  C.parseDate = function (s) {
+    var p = String(s || '').split('-');
+    if (p.length !== 3) return null;
+    var y = parseInt(p[0], 10), m = parseInt(p[1], 10), d = parseInt(p[2], 10);
+    if (!y || !m || !d) return null;
+    var t = Date.UTC(y, m - 1, d);
+    var k = new Date(t);
+    if (k.getUTCFullYear() !== y || k.getUTCMonth() !== m - 1 || k.getUTCDate() !== d) return null;
+    return t;
+  };
+
+  C.fmtDate = function (t) {
+    if (t === null) return '';
+    var d = new Date(t), m = d.getUTCMonth() + 1, dd = d.getUTCDate();
+    return d.getUTCFullYear() + '-' + (m < 10 ? '0' + m : m) + '-' + (dd < 10 ? '0' + dd : dd);
+  };
+
+  // 기본세율 산출세액 (소득세법 §55①)
+  C.basicTax = function (base) {
+    if (!(base > 0)) return 0;
+    for (var i = 0; i < C.BRACKETS.length; i++) {
+      if (base <= C.BRACKETS[i].up) {
+        return Math.max(0, Math.floor(base * C.BRACKETS[i].rate - C.BRACKETS[i].cut + 1e-9));
+      }
+    }
+    return 0;
+  };
+
+  // §8①·§2② — 평균임금과 통상임금을 비교해 법정 퇴직금과 종전 계산의 차액을 낸다.
+  C.severance = function (o) {
+    var days = o.days || 0;
+    var base = o.base || 0, allow = o.allow || 0;
+    var rate = o.bonusRate || 0, cond = o.bonusCond || 'none';
+    var bonus3 = o.bonus3 || 0, leave = o.leave || 0;
+    var dcount = o.dcount || 0, hours = o.hours || 8;
+
+    var wage3 = (base + allow) * 3 + bonus3 + leave;
+    var avg = dcount > 0 ? Math.floor(wage3 / dcount + 1e-9) : 0;
+    var monthlyBonus = Math.floor(base * rate / 100 / 12 + 1e-9);
+    // 2024-12-19 전원합의체: 재직조건부·소정근로일수 이내 조건은 포함. 초과 조건·순수 성과급은 제외.
+    var newIncl = (cond === 'none' || cond === 'tenure' || cond === 'days');
+    var oldIncl = (cond === 'none');
+    // 월 소정근로시간 — (주 소정 + 주휴) × 365 ÷ 7 ÷ 12, 주 40시간제면 209시간
+    var monthsStd = Math.ceil((5 * hours + Math.min(hours, 8)) * 365 / 7 / 12 - 1e-9);
+    var ordNew = Math.floor((base + allow + (newIncl ? monthlyBonus : 0)) / monthsStd * hours + 1e-9);
+    var ordOld = Math.floor((base + allow + (oldIncl ? monthlyBonus : 0)) / monthsStd * hours + 1e-9);
+    var applyNew = Math.max(avg, ordNew);
+    var applyOld = Math.max(avg, ordOld);
+    var severNew = Math.floor(applyNew * 30 * days / 365 + 1e-9);
+    var severOld = Math.floor(applyOld * 30 * days / 365 + 1e-9);
+    var diff = severNew - severOld;
+    var retire = C.parseDate(o.retire);
+    var deadline = retire === null ? '' : C.fmtDate(retire + 14 * 86400000);
+    var from = retire === null ? '' : C.fmtDate(retire + 15 * 86400000);
+    var delay = o.delay || 0;
+    var interest = diff > 0 ? Math.floor(diff * 0.2 * delay / 365 + 1e-9) : 0;
+
+    return {
+      days: days, years: days / 365, wage3: wage3, dcount: dcount, avg: avg,
+      monthlyBonus: monthlyBonus, monthsStd: monthsStd, ordNew: ordNew, ordOld: ordOld,
+      applyNew: applyNew, applyOld: applyOld, severNew: severNew, severOld: severOld,
+      diff: diff, interest: interest, claim: diff + interest,
+      deadline: deadline, from: from, delay: delay,
+      basis: avg >= ordNew ? 'avg' : 'ordinary',
+      bonusIn: newIncl, bonusOld: oldIncl,
+      cond: cond, rate: rate
+    };
+  };
+
+  // 소득세법 §48① — 근속연수공제
+  C.yearsDeduction = function (y) {
+    if (y <= 5) return 1000000 * y;
+    if (y <= 10) return 5000000 + 2000000 * (y - 5);
+    if (y <= 20) return 15000000 + 2500000 * (y - 10);
+    return 40000000 + 3000000 * (y - 20);
+  };
+
+  // 소득세법 §48①2 — 환산급여공제
+  C.convDeduction = function (v) {
+    if (v <= 8000000) return v;
+    if (v <= 70000000) return 8000000 + (v - 8000000) * 0.6;
+    if (v <= 100000000) return 45200000 + (v - 70000000) * 0.55;
+    if (v <= 300000000) return 61700000 + (v - 100000000) * 0.45;
+    return 151700000 + (v - 300000000) * 0.35;
+  };
+
+  // §48·§55②·§129①5의3 — 퇴직소득세와 연금수령 감면(30·40·50%)
+  C.irp = function (o) {
+    var pay = o.pay || 0;
+    var years = o.years || 0;
+    var n = parseInt(o.mode, 10) || 0;
+    var yrs = Math.max(1, Math.ceil(years - 1e-9));
+    var ded = C.yearsDeduction(yrs);
+    var after = Math.max(0, pay - ded);
+    var conv = after * 12 / yrs;
+    var cd = C.convDeduction(conv);
+    var taxBase = Math.max(0, Math.floor(conv + 0.5) - Math.floor(cd + 0.5));
+    var convTax = C.basicTax(taxBase);
+    var retireTax = Math.floor(convTax / 12 * yrs + 1e-9);
+    var local = Math.floor(retireTax * 0.1 + 1e-9);
+    var lumpTotal = retireTax + local;
+
+    var factor = 1, reducePct = 0, annTax = retireTax, annLocal = local, annTotal = lumpTotal;
+    var saving = 0, annual = 0, limit = 0;
+    if (n > 0) {
+      var sum = Math.min(n, 10) * 0.7
+              + Math.max(0, Math.min(n, 20) - 10) * 0.6
+              + Math.max(0, n - 20) * 0.5;
+      factor = sum / n;
+      annTax = Math.floor(retireTax * factor + 1e-9);
+      annLocal = Math.floor(annTax * 0.1 + 1e-9);
+      annTotal = annTax + annLocal;
+      saving = lumpTotal - annTotal;
+      reducePct = Math.round((1 - factor) * 100);
+      annual = Math.floor(pay / n + 1e-9);
+      limit = Math.floor(pay / 10 * 1.2 + 1e-9);
+    }
+    return {
+      pay: pay, years: years, yrs: yrs, ded: ded, after: after, conv: conv,
+      convDed: cd, taxBase: taxBase, convTax: convTax, retireTax: retireTax,
+      local: local, lumpTotal: lumpTotal, mode: n, factor: factor,
+      annTax: annTax, annLocal: annLocal, annTotal: annTotal,
+      saving: saving, reducePct: reducePct, annual: annual, limit: limit
+    };
+  };
+
+  // 고용보험법 §45·§46·§50 — 2027년은 하한(68,480)이 상한(68,100)을 넘는다(§46②).
+  C.jobseeker = function (o) {
+    var year = parseInt(o.year, 10) || 2027;
+    var age = o.age || 'under50';
+    var months = o.months || 0;
+    var wage3 = o.wage3 || 0, dcount = o.dcount || 0, hours = o.hours || 8;
+    var minWage = C.MIN_WAGE[year] || C.MIN_WAGE[2027];
+    var minBase = minWage * hours;
+    var lower = Math.floor(minBase * 0.8 + 1e-9);
+    var upper = Math.floor(C.WAGE_CAP * 0.6 + 1e-9);
+    var raw = dcount > 0 ? Math.floor(wage3 / dcount + 1e-9) : 0;
+    var baseDay = raw, floored = false, capped = false;
+    if (baseDay < minBase) { baseDay = minBase; floored = true; }
+    if (baseDay > C.WAGE_CAP) { baseDay = C.WAGE_CAP; capped = true; }
+    var sixty = Math.floor(baseDay * 0.6 + 1e-9);
+    var daily = Math.max(lower, Math.min(sixty, upper));
+    var days = months < 12 ? 120
+      : months < 36 ? (age === 'over50' ? 180 : 150)
+      : months < 60 ? (age === 'over50' ? 210 : 180)
+      : months < 120 ? (age === 'over50' ? 240 : 210)
+      : (age === 'over50' ? 270 : 240);
+    return {
+      year: year, minWage: minWage, minBase: minBase, raw: raw, baseDay: baseDay, dcount: dcount,
+      sixty: sixty, lower: lower, upper: upper, daily: daily, days: days,
+      total: daily * days, inverted: lower > upper,
+      floored: floored, capped: capped, months: months, age: age,
+      bound: sixty < lower ? 'lower' : (sixty > upper ? 'upper' : 'sixty')
+    };
+  };
+
+  g.EXIT = C;
+})(window);
+/* __CORE_END__ */
+</script>
+<script>
+(function () {
+  'use strict';
+  var R = window.EXIT;
+  var $ = function (id) { return document.getElementById(id); };
+  var num = function (n) { return Math.round(n).toLocaleString('ko-KR'); };
+  var int = function (v) { return parseInt(String(v).replace(/[^0-9]/g, ''), 10) || 0; };
+  var dec = function (v) {
+    var s = String(v).replace(/[^0-9.]/g, '');
+    var p = parseFloat(s);
+    return isFinite(p) ? p : 0;
+  };
+
+  function notes(id, list) {
+    var ul = $(id);
+    ul.innerHTML = '';
+    for (var i = 0; i < list.length; i++) {
+      var li = document.createElement('li');
+      li.textContent = list[i];
+      ul.appendChild(li);
+    }
+  }
+
+  function severance() {
+    var days = int($('sv-days').value);
+    var base = int($('sv-base').value);
+    if (days <= 0) { CALC.fail($('sv-err'), '계속근로일수를 입력해 주세요.'); return; }
+    if (base <= 0) { CALC.fail($('sv-err'), '월 기본급을 입력해 주세요.'); return; }
+    var dcount = int($('sv-dcount').value);
+    if (dcount <= 0) { CALC.fail($('sv-err'), '3개월 총일수를 입력해 주세요.'); return; }
+    CALC.showError($('sv-err'), '');
+
+    var r = R.severance({
+      days: days,
+      base: base,
+      allow: int($('sv-allow').value),
+      bonusRate: dec($('sv-bonus-rate').value),
+      bonusCond: $('sv-bonus-cond').value,
+      bonus3: int($('sv-bonus3').value),
+      leave: int($('sv-leave').value),
+      dcount: dcount,
+      hours: Math.max(1, int($('sv-hours').value)),
+      retire: $('sv-retire').value,
+      delay: int($('sv-delay').value)
+    });
+
+    $('sv-main').textContent = num(r.severNew) + '원';
+    $('sv-main').style.color = r.diff > 0 ? '#7fe0c8' : '#ffb3ab';
+
+    var sub;
+    if (r.diff > 0) {
+      sub = '1일 ' + (r.basis === 'avg' ? '평균임금' : '통상임금') + ' ' + num(r.applyNew) +
+            '원이 적용되어 종전 계산보다 ' + num(r.diff) + '원 많습니다. ' +
+            (r.bonusIn ? '2024-12-19 이후 산정분이라 정기상여가 통상임금에 포함됩니다.' : '정기상여가 통상임금에 들어가지 않아 차액이 0원입니다.');
+    } else {
+      sub = '1일 ' + (r.basis === 'avg' ? '평균임금' : '통상임금') + ' ' + num(r.applyNew) +
+            '원으로 계산했습니다. 통상임금이 올라도 평균임금이 더 크면 퇴직금은 늘지 않습니다.';
+    }
+    $('sv-sub').textContent = sub;
+
+    $('sv-g1').textContent = num(r.avg) + '원';
+    $('sv-g2').textContent = num(r.ordNew) + '원';
+    $('sv-g3').textContent = num(r.applyNew) + '원';
+    $('sv-g4').textContent = num(r.diff) + '원';
+
+    $('sv-b1').textContent = num(r.days) + '일 = ' + (Math.round(r.years * 100) / 100) + '년 · 30일분 × ' + (Math.round(r.years * 100) / 100);
+    $('sv-b2').textContent = num(r.wage3) + '원 (기본급·수당 3개월 + 상여 ' + num(int($('sv-bonus3').value)) + ' + 연차 ' + num(int($('sv-leave').value)) + ')';
+    $('sv-b3').textContent = num(r.avg) + '원 (' + num(r.wage3) + ' ÷ ' + num(r.dcount) + ')';
+    $('sv-b4').textContent = num(r.ordOld) + '원 (' + num(r.monthsStd) + '시간 기준, 상여 ' + (r.bonusOld ? '포함' : '제외') + ')';
+    $('sv-b5').textContent = num(r.ordNew) + '원 (' + num(r.monthsStd) + '시간 기준, 상여 ' + (r.bonusIn ? '포함' : '제외') + ')';
+    $('sv-b6').textContent = (r.basis === 'avg' ? '평균임금' : '통상임금') + ' ' + num(r.applyNew) + '원 (둘 중 큰 값)';
+    $('sv-b7').textContent = num(r.severNew) + '원';
+    $('sv-b8').textContent = num(r.severOld) + '원';
+    $('sv-b9').textContent = r.deadline ? r.deadline + '까지 (퇴직일부터 14일)' : '퇴직일을 입력하세요';
+    $('sv-b10').textContent = r.interest > 0
+      ? num(r.interest) + '원 (차액 × 20% × ' + r.delay + '일 ÷ 365, ' + r.from + '부터)'
+      : '0원 (차액이 없거나 지연일수 0)';
+
+    var ns = [];
+    if (r.diff > 0) {
+      ns.push('차액 ' + num(r.diff) + '원과 지연이자 ' + num(r.interest) + '원을 합치면 ' + num(r.claim) + '원입니다. 먼저 산정내역 공개를 서면으로 요구하고, 그다음 내용증명으로 지급을 최고하세요.');
+    }
+    if (r.bonusIn && r.cond !== 'none') {
+      ns.push('재직조건부·근무일수 조건부 상여를 통상임금에 넣었습니다. 2024-12-19 전원합의체가 고정성을 징표에서 제외한 결과입니다. 회사가 종전 판례를 근거로 들면 판결 선고일과 효력 범위를 지적하세요.');
+    }
+    if (r.cond === 'excess') {
+      ns.push('소정근로일수를 초과하는 근무일수 조건은 초과근로의 대가로 보아 통상임금에서 제외했습니다. 계약서상 소정근로일수와 실제 근무일수를 대조하세요.');
+    }
+    if (r.cond === 'perf') {
+      ns.push('순수 성과급은 통상임금이 아닙니다. 다만 지급 규정에 최소 보장액이 있으면 그 부분은 포함되므로 규정 문구를 확인하세요.');
+    }
+    if (r.basis === 'avg') {
+      ns.push('평균임금이 통상임금보다 커서 평균임금으로 계산했습니다. 3개월 안에 상여·연차수당이 실제로 지급됐는지 급여대장으로 확인하세요.');
+    }
+    ns.push('퇴직금 청구권의 소멸시효는 3년입니다(퇴직급여법 §10). 퇴직일이 2023-12-14 이후면 아직 살아 있습니다. 14일이 지나면 연 20% 지연이자가 붙습니다.');
+    ns.push('퇴직금은 원칙적으로 IRP 계정으로 이전해 지급합니다. 300만원 이하·55세 이후 퇴직 등 다섯 가지 예외만 통장 수령이 가능합니다.');
+    notes('sv-warn', ns);
+  }
+
+  function irp() {
+    var pay = int($('ir-pay').value);
+    if (pay <= 0) { CALC.fail($('ir-err'), '퇴직급여를 입력해 주세요.'); return; }
+    CALC.showError($('ir-err'), '');
+
+    var r = R.irp({
+      pay: pay,
+      years: dec($('ir-years').value),
+      mode: $('ir-mode').value
+    });
+
+    $('ir-main').textContent = num(r.mode > 0 ? r.annTax : r.retireTax) + '원';
+    $('ir-main').style.color = '#7fe0c8';
+
+    var sub;
+    if (r.mode > 0) {
+      sub = '연금 ' + r.mode + '년으로 나눠 받으면 평균 ' + r.reducePct + '%가 줄어 ' + num(r.saving) +
+            '원이 절약됩니다. 매년 약 ' + num(r.annual) + '원씩 받는 구조입니다.';
+    } else {
+      sub = '일시금이면 지방소득세를 포함해 ' + num(r.lumpTotal) + '원입니다. 연금으로 나눠 받으면 받은 연차에 따라 세액이 줄어듭니다.';
+    }
+    $('ir-sub').textContent = sub;
+
+    $('ir-g1').textContent = num(r.lumpTotal) + '원';
+    $('ir-g2').textContent = num(r.annTotal) + '원';
+    $('ir-g3').textContent = num(r.saving) + '원';
+    $('ir-g4').textContent = r.mode > 0 ? num(r.annual) + '원' : '—';
+
+    $('ir-b1').textContent = r.yrs + '년 (1년 미만은 1년)';
+    $('ir-b2').textContent = num(r.ded) + '원';
+    $('ir-b3').textContent = num(Math.floor(r.conv + 0.5)) + '원 (' + num(r.after) + ' × 12 ÷ ' + r.yrs + ')';
+    $('ir-b4').textContent = num(Math.floor(r.convDed + 0.5)) + '원';
+    $('ir-b5').textContent = num(r.taxBase) + '원';
+    $('ir-b6').textContent = num(r.convTax) + '원';
+    $('ir-b7').textContent = num(r.retireTax) + '원';
+    $('ir-b8').textContent = num(r.local) + '원';
+    $('ir-b9').textContent = r.mode > 0
+      ? r.reducePct + '% (부담률 ' + (Math.round(r.factor * 1000) / 10) + '%)'
+      : '0% (일시금)';
+    $('ir-b10').textContent = r.mode > 0
+      ? num(r.limit) + '원 (평가액 ÷ 10 × 120%)'
+      : '— (일시금은 해당 없음)';
+
+    var ns = [];
+    ns.push('퇴직소득세는 환산급여에 세율을 매기고 다시 12로 나눠 근속연수를 곱합니다. 근속이 길수록 실효세율이 낮아지는 구조입니다.');
+    if (r.mode === 0) {
+      ns.push('일시금으로 받으면 그 자리에서 퇴직소득세가 확정됩니다. 나중에 IRP로 옮겨 감면을 되살릴 수 없습니다.');
+    } else {
+      ns.push('연금 감면은 그 해에 받은 몫에만 적용됩니다. 1~10년차 70%, 11~20년차 60%, 21년차 이후 50% 부담입니다(2026-01-01 이후 수령분).');
+      if (r.mode <= 10) {
+        ns.push('10년까지만 받으면 30% 감면 구간에 머뭅니다. 11년차부터 부담률이 60%로 내려가므로, 지급기간을 11년 이상으로 설계하면 절감이 커집니다.');
+      }
+      if (r.mode >= 11 && r.mode <= 20) {
+        ns.push('20년을 넘겨 21년차까지 가면 그 해부터 부담률이 50%로 내려갑니다. 다만 지급기간 5년 이상 요건과 수령 개시 나이(55세)를 함께 봐야 합니다.');
+      }
+      if (r.annual > r.limit) {
+        ns.push('연간 수령액이 1년차 연금수령한도를 넘습니다. 한도를 넘긴 인출분은 연금외수령으로 보아 퇴직소득세 100%가 붙습니다(시행령 §40의2⑤).');
+      }
+    }
+    ns.push('연금수령으로 인정받으려면 55세 이후 개시 신청, 가입 5년 경과(이연퇴직소득은 예외), 연금수령한도 이내 인출을 모두 채워야 합니다(시행령 §40의2③).');
+    ns.push('IRP에 넣은 퇴직급여는 세전 전액입니다. 근로자가 직접 받은 경우에는 지급받은 날부터 60일 안에 연금계좌에 입금해야 원천징수가 이연됩니다(§146②).');
+    ns.push('세액공제 받은 개인 납입금과 운용수익은 따로 과세됩니다. 연금수령 시 3.3~5.5%, 연금외수령 시 기타소득세 16.5%입니다.');
+    notes('ir-warn', ns);
+  }
+
+  function ue() {
+    var wage3 = int($('ue-wage3').value);
+    if (wage3 <= 0) { CALC.fail($('ue-err'), '이직 전 3개월 임금총액을 입력해 주세요.'); return; }
+    var dcount = int($('ue-dcount').value);
+    if (dcount <= 0) { CALC.fail($('ue-err'), '3개월 총일수를 입력해 주세요.'); return; }
+    CALC.showError($('ue-err'), '');
+
+    var r = R.jobseeker({
+      year: $('ue-year').value,
+      age: $('ue-age').value,
+      months: int($('ue-months').value),
+      wage3: wage3,
+      dcount: dcount,
+      hours: Math.max(1, int($('ue-hours').value))
+    });
+
+    $('ue-main').textContent = num(r.daily) + '원';
+    $('ue-main').style.color = '#7fe0c8';
+
+    var sub;
+    if (r.bound === 'lower') {
+      sub = '기초일액의 60%인 ' + num(r.sixty) + '원이 하한 ' + num(r.lower) +
+            '원보다 낮아 하한을 적용했습니다.' + (r.inverted ? ' 2027년에는 이 역전 때문에 8시간 근로자가 모두 같은 금액을 받습니다.' : '');
+    } else if (r.bound === 'upper') {
+      sub = '기초일액이 상한에 걸려 60%가 ' + num(r.sixty) + '원이 되었고, 상한액 ' + num(r.upper) + '원을 적용했습니다.';
+    } else {
+      sub = '기초일액의 60%인 ' + num(r.sixty) + '원을 그대로 적용했습니다.';
+    }
+    $('ue-sub').textContent = sub;
+
+    $('ue-g1').textContent = num(r.baseDay) + '원';
+    $('ue-g2').textContent = num(r.sixty) + '원';
+    $('ue-g3').textContent = num(r.lower) + '원';
+    $('ue-g4').textContent = num(r.upper) + '원';
+
+    $('ue-b1').textContent = '시간급 ' + num(r.minWage) + '원 (' + r.year + '년)';
+    $('ue-b2').textContent = num(r.minBase) + '원 (' + num(r.minWage) + ' × ' + int($('ue-hours').value) + '시간)';
+    $('ue-b3').textContent = num(r.baseDay) + '원 (' + (r.capped
+      ? '평균임금 ' + num(r.raw) + '원 → 상한 113,500원 적용'
+      : (r.floored
+        ? '평균임금 ' + num(r.raw) + '원 → 최저기초일액 ' + num(r.minBase) + '원으로 보정'
+        : '3개월 임금총액 ÷ ' + num(r.dcount) + '일')) + ')';
+    $('ue-b4').textContent = num(r.sixty) + '원';
+    $('ue-b5').textContent = num(r.lower) + '원 (최저기초일액 × 80%)';
+    $('ue-b6').textContent = num(r.upper) + '원 (113,500 × 60%)';
+    $('ue-b7').textContent = num(r.daily) + '원 (' +
+      (r.bound === 'lower' ? '하한 우선' : (r.bound === 'upper' ? '상한 적용' : '60% 그대로')) + ')';
+    $('ue-b8').textContent = num(r.days) + '일 (' + (r.months < 12 ? '1년 미만' :
+      (r.months < 36 ? '1~3년 미만' : (r.months < 60 ? '3~5년 미만' : (r.months < 120 ? '5~10년 미만' : '10년 이상')))) +
+      '·' + (r.age === 'over50' ? '50세 이상·장애인' : '50세 미만') + ')';
+    $('ue-b9').textContent = num(r.total) + '원 (' + num(r.daily) + ' × ' + r.days + ')';
+
+    var ns = [];
+    if (r.inverted) {
+      ns.push(r.year + '년에는 최저구직급여일액 ' + num(r.lower) + '원이 상한액 ' + num(r.upper) + '원보다 ' + num(r.lower - r.upper) + '원 높습니다. §46②에 따라 하한이 우선합니다.');
+    }
+    if (r.months < 12) {
+      ns.push('피보험기간이 12개월 미만입니다. 소정급여일수는 120일이지만, 수급 요건인 피보험 단위기간 180일은 별도로 채워야 합니다.');
+    }
+    if (r.months * 30 < 180) {
+      ns.push('피보험기간이 6개월 안팎이면 피보험 단위기간 180일을 못 채울 수 있습니다. 주 5일 근무자는 유급주휴일이 포함돼 보통 8개월 이상 다녀야 합니다.');
+    }
+    ns.push('기준은 신청일이 아니라 이직일입니다. ' + r.year + '년 이직이면 ' + num(r.minWage) + '원 기준이 적용됩니다.');
+    ns.push('수급기간은 이직일 다음 날부터 12개월이고, 실업 신고일부터 7일은 대기기간입니다(§48①·§49①).');
+    ns.push('자발적 이직이면 원칙적으로 수급자격이 없습니다. 다만 시행규칙 별표 2의 14가지 정당한 사유에 해당하고 인과관계가 증명되면 인정될 수 있습니다.');
+    if (r.raw > 0 && !r.capped && !r.floored) {
+      ns.push('2028-01-01 이후 이직자부터는 기초일액이 이직 전 1년 보수 기준으로 바뀝니다. 2027년 이직자는 3개월 평균임금 그대로입니다.');
+    }
+    notes('ue-warn', ns);
+  }
+
+  var commaIds = ['sv-days', 'sv-base', 'sv-allow', 'sv-bonus3', 'sv-leave', 'sv-dcount',
+                  'sv-hours', 'sv-delay', 'ir-pay'];
+  for (var i = 0; i < commaIds.length; i++) CALC.bindComma($(commaIds[i]), commaIds[i].indexOf('sv-') === 0 ? severance : irp);
+
+  CALC.bindComma($('ir-years'), irp);
+  CALC.bindComma($('sv-bonus-rate'), severance);
+  $('sv-bonus-rate').addEventListener('change', severance);
+  $('ir-years').addEventListener('change', irp);
+  $('sv-bonus-cond').addEventListener('change', severance);
+  $('sv-retire').addEventListener('change', severance);
+  $('sv-retire').addEventListener('input', severance);
+  $('ir-mode').addEventListener('change', irp);
+
+  var ueIds = ['ue-wage3', 'ue-dcount', 'ue-hours', 'ue-months'];
+  for (var j = 0; j < ueIds.length; j++) CALC.bindComma($(ueIds[j]), ue);
+  $('ue-year').addEventListener('change', ue);
+  $('ue-age').addEventListener('change', ue);
+
+  var cta = document.querySelector('.kit-cta');
+  if (cta && cta.getAttribute('data-kit-url')) {
+    cta.hidden = false;
+    var link = cta.querySelector('a.btn');
+    if (link) link.href = cta.getAttribute('data-kit-url');
+  }
+
+  severance();
+  irp();
+  ue();
+})();
+</script>
+</body>
+</html>

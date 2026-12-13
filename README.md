@@ -1,6 +1,6 @@
 # 생활 계산기 (tools.hrhw-lv.com)
 
-직장인·자영업자·세입자를 위한 무료 계산기·진단기 33종을 정적 HTML로 제공하는 사이트입니다.
+직장인·자영업자·세입자를 위한 무료 계산기·진단기 37종을 정적 HTML로 제공하는 사이트입니다.
 
 ## 구성
 - `/` — 계산기 허브
@@ -25,6 +25,10 @@
 - `/calculators/debt-relief-fit-2027.html` — 채무조정·새출발기금·소상공인 대환대출 자격 진단 (2027 Q1)
 - `/calculators/flight-delay-claim-2026.html` — 항공 지연·결항 보상금·여행자보험 판별 (소비자분쟁해결기준·몬트리올·EU261)
 - `/calculators/silson5-refinance-2027.html` — 실손 5세대 전환 손익·대환대출 손익분기 판독 (2027)
+- `/calculators/academy-refund-edu-tax-2027.html` — 학원비·교습비 반환·교육비 세액공제 판별 (학원법 별표 4, 교육비 15%·300만, 카드 중복공제)
+- `/calculators/commercial-keymoney-2027.html` — 상가 권리금 회수 6개월 타임라인·원상복구 감가 판독 (임대차보호법 제10조의4, 3년 시효)
+- `/calculators/family-loan-gift-tax-2027.html` — 가족 간 차용증 적정이자 4.6%·무이자 한도·증여세 판별 (원천징수 27.5%, 혼인·출산 공제 1.5억)
+- `/calculators/severance-irp-unemployment-2027.html` — 퇴직금 재계산(통상임금 vs 평균임금)·IRP 퇴직소득세·2027 구직급여 판별
 - `/contact.html`, `/terms.html`, `/disclaimer.html`, `/privacy.html`, `/about.html` — 문의·약관·면책·개인정보·소개
 - `/assets/og/` — 페이지별 1200×630 공유 이미지(og:image)
 - `/assets/style.css`, `/assets/calc.js` — 공용 스타일과 계산 도우미(주휴수당 `CALC.weeklyHoliday`, 연말정산 `CALC.yearEndTax` 포함)
