@@ -263,10 +263,10 @@ div.table-wrap table.data th:first-child,div.table-wrap table.data td:first-chil
 #sent-rows td:nth-child(3){min-width:160px}
 #sent-rows td:nth-child(4){min-width:160px}
 
-/* 내비 27개 한 줄 유지 (데스크톱) */
+/* 내비 33개 — 데스크톱에서 두 줄 허용 (잘림 방지) */
 @media (min-width:1040px){
   .site-header .wrap{max-width:1400px}
-  .nav{gap:0}
+  .nav{gap:0;flex-wrap:wrap;justify-content:flex-end;row-gap:2px}
   .nav a{font-size:10.5px;padding:6px 4px;letter-spacing:-.02em}
 }
 
@@ -329,6 +329,7 @@ div.table-wrap table.data th:first-child,div.table-wrap table.data td:first-chil
 }
 @media (min-width:1040px){
   .nav a{font-size:10.5px;padding:6px 4px}
+  .site-header .nav{max-height:none}
 }
 
 /* ---------------------------------------------------------------- 지급정지 경로 배지 (중고거래 도구) */
