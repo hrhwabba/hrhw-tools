@@ -440,5 +440,167 @@
     return null;
   };
 
+  // ── 중고거래 미수령·파손 회수비용 (민사소송 등 인지법 §2①·§2②·§7②·§7④·§16①) ──
+  // 100원 미만 버림 (§2②). 결과가 1,000원 미만이면 1,000원.
+  CALC.floor100 = function (n) {
+    if (!isFinite(n)) return 0;
+    return Math.floor(n / 100 + 1e-9) * 100;
+  };
+  // 전자소송 10분의 9, 1원 미만 버림 (§16①)
+  CALC.elec9 = function (n) {
+    if (!isFinite(n)) return 0;
+    return Math.floor(n * 0.9 + 1e-9);
+  };
+  // 소장 인지 — 4구간 (§2①)
+  CALC.stampFull = function (a) {
+    var v;
+    if (!(a > 0)) return 0;
+    if (a < 1e7) v = a * 50 / 1e4;
+    else if (a < 1e8) v = a * 45 / 1e4 + 5000;
+    else if (a < 1e9) v = a * 40 / 1e4 + 55000;
+    else v = a * 35 / 1e4 + 555000;
+    v = CALC.floor100(v);
+    return v < 1000 ? 1000 : v;
+  };
+  // 지급명령 인지 — 소장 인지의 1/10 (§7②), 단수는 §2② 준용(§7④)
+  CALC.stampPayment = function (a) {
+    var v = CALC.floor100(CALC.stampFull(a) / 10);
+    return v < 1000 ? 1000 : v;
+  };
+  // o = { amt, proc:'payment'|'small', elec:0|1, cert:0|4200|6270, rate:10~100, debtors:1|2 }
+  CALC.claimCost = function (o) {
+    var amt = o.amt || 0;
+    var stamp = CALC.stampFull(amt);
+    var pay = CALC.stampPayment(amt);
+    var feeP = o.proc === 'payment' ? pay : stamp;
+    var feeE = CALC.elec9(feeP);
+    var trips = o.proc === 'payment' ? 6 : 10;
+    // 송달료 1회 5,640원 (2026-07-01~), 당사자 (1 + 채무자 수)
+    var dely = 5640 * (1 + (o.debtors || 1)) * trips;
+    var fee = o.elec ? feeE : feeP;
+    var cert = o.cert || 0;
+    var total = fee + dely + cert;
+    var verdict = (amt > 0 && total * 10 <= amt) ? '권장'
+                : (amt > 0 && total * 5 <= amt) ? '조건부' : '비우선';
+    var extraFee = 0, extraDely = 0;
+    if (o.proc === 'payment') {
+      extraFee = (o.elec ? CALC.elec9(stamp) : stamp) - fee;
+      extraDely = 5640 * (1 + (o.debtors || 1)) * 4;
+    }
+    var rate = o.rate || 50;
+    return {
+      stamp: stamp, feePaper: feeP, feeElec: feeE, fee: fee, cert: cert,
+      dely: dely, trips: trips, total: total,
+      ratio: amt > 0 ? Math.round(total / amt * 1000) / 10 : 0,
+      verdict: verdict,
+      bep: amt > 0 ? Math.round(total / (rate / 100)) : 0,
+      extraFee: extraFee, extraDely: extraDely
+    };
+  };
+  // o = { role:'buyer'|'seller', kind:'goods'|'loan'|'impersonate'|'unknown',
+  //       time:'sent'|'not_sent'|'frozen', payer:boolean }
+  CALC.freezeJudge = function (o) {
+    var refund = { goods: 'EXCLUDED', loan: 'INCLUDED',
+                   impersonate: 'INCLUDED', unknown: 'UNKNOWN' }[o.kind];
+    var path;
+    if (o.role === 'seller' && o.time === 'frozen') path = 'SELLER_FROZEN';
+    else if (o.time === 'not_sent') path = 'PRE_TXN';
+    else if (o.kind === 'loan' || o.kind === 'impersonate') path = 'REFUND_ACT';
+    else if (o.time === 'sent') path = 'NEW_PHISHING_67';
+    else path = 'NONE';
+    return {
+      refund: refund, path: path,
+      days: path === 'NEW_PHISHING_67' ? 67 : 0,
+      warn: (o.payer && path === 'SELLER_FROZEN') ? 'PAYER_MISMATCH' : ''
+    };
+  };
+  // 플랫폼별 분쟁 기한 (앱 화면이 우선)
+  CALC.deadlineInfo = function () {
+    return [
+      ['당근마켓', '거래 확정 전까지 보류', '48시간 자동 확정 · 분쟁 15일', '앱 내 분쟁 신고 후 경찰 신고'],
+      ['번개장터', '구매확정 전까지 보류', '구매확정 전 이의 · 분쟁 조정 요청', '안전결제 정산 보류 안내'],
+      ['중고나라', '거래 전 상대 확인', '취소 2일 · 분쟁 7영업일', '운영진 신고 → 관할 경찰서'],
+      ['네이버·카카오페이', '결제 전 계좌 대조', '이체 후 취소 불가', '금융기관·112 신고']
+    ];
+  };
+
+  // ── 품목별 광고 문구 리스크 (식약처 4법·직업안정법) ──
+  // lv: 40 = L1(형사·고액 행정처분), 20 = L2(행정처분), 8 = L3(표시·주의)
+  CALC.AD_RULES = {
+    food: [
+      { c: 'F01', lv: 40, re: /(치료|완치|항암|당뇨|혈압|질환)/, basis: '식품표시광고법 §8①1', alt: '건강한 식생활의 일부로' },
+      { c: 'F02', lv: 40, re: /(약과 ?같은|처방 ?없이|먹는 ?약)/, basis: '식품표시광고법 §8①2', alt: '일상 식품으로' },
+      { c: 'F03', lv: 40, re: /(의사|약사|한의사|교수)[^.。!?\n]{0,8}(추천|보증|인정)/, basis: '식품표시광고법 §8①11', alt: '전문가 보증 문구 삭제' },
+      { c: 'F04', lv: 40, re: /(AI ?(의사|약사|전문가)|가상 ?(의사|약사|전문가))/, basis: '식품표시광고법 §8①11', alt: '제품 정보를 직접 안내' },
+      { c: 'F05', lv: 20, re: /(건강기능식품|기능성|면역력)/, basis: '식품표시광고법 §8①3', alt: '균형 잡힌 한 끼' },
+      { c: 'F06', lv: 20, re: /(100%|완벽|부작용 ?없|즉시|무조건|전혀 ?없)/, basis: '식품표시광고법 §8①4', alt: '개인에 따라 다를 수 있습니다' },
+      { c: 'F07', lv: 8, re: /(전후|비포|체험단|후기)/, basis: '식품표시광고법 §8①5', alt: '섭취 경험담(개인차 있음)' }
+    ],
+    cosmetic: [
+      { c: 'C01', lv: 40, re: /(여드름 ?치료|탈모 ?치료|재생|치료)/, basis: '화장품법 §13①', alt: '피부를 촉촉하게' },
+      { c: 'C02', lv: 40, re: /(피부과 ?전문의|의사|약사)[^.。!?\n]{0,8}(추천|보증)/, basis: '화장품법 §13①4', alt: '전문가 보증 문구 삭제' },
+      { c: 'C03', lv: 40, re: /AI ?(피부과|의사|전문가)/, basis: '화장품법 §13①4', alt: 'AI 인물 삭제' },
+      { c: 'C04', lv: 20, re: /(주름 ?개선|미백|자외선 ?차단)/, basis: '화장품법 §4·기능성고시', alt: '기능성 화장품 심사 여부 확인 후 표기' },
+      { c: 'C05', lv: 20, re: /(100%|무자극|부작용 ?없|독성 ?없)/, basis: '화장품법 §13①(과장)', alt: '순한 사용감' },
+      { c: 'C06', lv: 8, re: /(천연|유기농)/, basis: '화장품법 §13①(근거 필요)', alt: '천연 유래 성분(인증 번호 표기)' }
+    ],
+    device: [
+      { c: 'D01', lv: 40, re: /(암 ?치료|완치|치료 ?효과|질병 ?예방)/, basis: '의료기기법 §24①', alt: '허가된 사용 목적 범위 내에서' },
+      { c: 'D02', lv: 40, re: /(전문의|의사|교수)[^.。!?\n]{0,8}(추천|보증)/, basis: '의료기기법 §24②3', alt: '전문가 보증 문구 삭제' },
+      { c: 'D03', lv: 40, re: /AI ?(의사|전문의|전문가)/, basis: '의료기기법 §24②3', alt: 'AI 전문가 삭제' },
+      { c: 'D04', lv: 40, re: /(미허가|허가 ?받지|미인증)/, basis: '의료기기법 §24·§25', alt: '허가 번호 표기' },
+      { c: 'D05', lv: 20, re: /(인증|1위)/, basis: '의료기기법 §24①(과장)', alt: '인증 번호·평가 근거 표기' },
+      { c: 'D06', lv: 20, re: /(부작용 ?없|100% ?안전|무해)/, basis: '의료기기법 §24①(거짓)', alt: '사용 전 설명서 확인' },
+      { c: 'D07', lv: 8, re: /(누구나|어린이도|임산부도)/, basis: '의료기기법 §24①(대상 오인)', alt: '사용 대상·금기 확인' }
+    ],
+    drug: [
+      { c: 'M01', lv: 40, re: /(특효|만병통치|부작용 ?없|완치)/, basis: '약사법(과대광고)', alt: '허가된 효능·효과만 표기' },
+      { c: 'M02', lv: 40, re: /((약사|의사)[^.。!?\n]{0,8}(추천|보증)|AI ?약사)/, basis: '약사법(전문가 보증)', alt: '보증 문구 삭제' },
+      { c: 'M03', lv: 20, re: /(타사|경쟁)[^.。!?\n]{0,8}(보다|우수)/, basis: '약사법(비교·비방)', alt: '비교 표현 삭제' },
+      { c: 'M04', lv: 8, re: /(건강식품|영양제)/, basis: '약사법(일반식품 오인)', alt: '의약품입니다' },
+      { c: 'M05', lv: 20, re: /(처방전 ?없이|약국 ?없이)/, basis: '약사법(구입 경로 오인)', alt: '의사·약사와 상담' }
+    ],
+    job: [
+      { c: 'J01', lv: 40, re: /(월 ?[0-9,]+만 ?원 ?보장|억대 ?연봉|고수익 ?보장|누구나 ?가능)/, basis: '직업안정법 §34①', alt: '급여: 회사 내규에 따름(면접 시 안내)' },
+      { c: 'J02', lv: 40, re: /(부업 ?알선|수강생 ?모집|물품 ?판매 ?알선|투자 ?권유)/, basis: '직업안정법 시행령 §34', alt: '모집·알선 문구 삭제' },
+      { c: 'J03', lv: 20, re: /(익명|사서함|업체명 ?없|대표 ?없)/, basis: '직업안정법 시행령 §34', alt: '상호·대표자·사업자등록번호 표기' },
+      { c: 'J04', lv: 20, re: /(남성 ?만|여성 ?만|[0-9]{2}세 ?이상 ?만|나이 ?무관|주부 ?환영|학생 ?환영)/, basis: '직업안정법·남녀고용평등법', alt: '성별·연령 조건 삭제' },
+      { c: 'J05', lv: 8, re: /(4대보험 ?없|3\.3%|프리랜서|계약직 ?가능)/, basis: '직업안정법 §34(근로조건 명시)', alt: '고용형태·4대보험 가입 여부 명시' }
+    ]
+  };
+  CALC.scanCopy = function (cat, text) {
+    var all = CALC.AD_RULES;
+    var rules = (cat === 'all')
+      ? all.food.concat(all.cosmetic, all.device, all.drug, all.job)
+      : (all[cat] || []);
+    var hits = [], score = 0, top = 0, hard = false, l1 = 0, l2 = 0, l3 = 0;
+    for (var i = 0; i < rules.length; i++) {
+      var r = rules[i];
+      if (!r.re.test(text)) continue;
+      hits.push(r);
+      score += r.lv;
+      if (r.lv > top) top = r.lv;
+      if (r.lv === 40) l1++; else if (r.lv === 20) l2++; else l3++;
+      if (r.c === 'F04' || r.c === 'C03' || r.c === 'D03') hard = true;
+    }
+    score = Math.min(100, score);
+    var verdict = (top >= 40 || hard) ? '게시 중지'
+                : (top === 20) ? '보완 필요'
+                : (top === 8) ? '주의' : '통과';
+    return { hits: hits, score: score, verdict: verdict, hardBlock: hard,
+             count: { l1: l1, l2: l2, l3: l3, total: hits.length } };
+  };
+  // 검출 구간 강조 — HTML 이스케이프 후 규칙 정규식만 치환(사용자 정규식 실행 없음)
+  CALC.hl = function (text, hits) {
+    var esc = String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    for (var i = 0; i < hits.length; i++) {
+      var lv = hits[i].lv === 40 ? 'l3' : (hits[i].lv === 20 ? 'l2' : 'l1');
+      esc = esc.replace(new RegExp(hits[i].re.source, 'g'), function (m) {
+        return '<mark class="scan-hit ' + lv + '">' + m + '</mark>';
+      });
+    }
+    return esc;
+  };
+
   global.CALC = CALC;
 })(window);

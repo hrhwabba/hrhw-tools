@@ -263,11 +263,11 @@ div.table-wrap table.data th:first-child,div.table-wrap table.data td:first-chil
 #sent-rows td:nth-child(3){min-width:160px}
 #sent-rows td:nth-child(4){min-width:160px}
 
-/* 내비 19개 한 줄 유지 (데스크톱) */
+/* 내비 27개 한 줄 유지 (데스크톱) */
 @media (min-width:1040px){
-  .site-header .wrap{max-width:1360px}
+  .site-header .wrap{max-width:1400px}
   .nav{gap:0}
-  .nav a{font-size:12px;padding:6px 6px;letter-spacing:-.01em}
+  .nav a{font-size:10.5px;padding:6px 4px;letter-spacing:-.02em}
 }
 
 /* 그룹 라벨 (진단기 폼) */
@@ -322,7 +322,26 @@ div.table-wrap table.data th:first-child,div.table-wrap table.data td:first-chil
   background:var(--brand-soft);color:var(--brand-dark)}
 .pill.ok{background:#e7f5ee;color:#0b6b3a}
 .pill.warn{background:#fdf3e3;color:#8a5a00}
+.pill.bad{background:#fef2f2;color:#b42318}
 .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px}
 @media (min-width:1040px){
-  .nav a{font-size:11.5px;padding:6px 5px}
+  .nav a{font-size:10.5px;padding:6px 4px}
 }
+
+/* ---------------------------------------------------------------- 지급정지 경로 배지 (중고거래 도구) */
+.freeze-badge{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;
+  background:#eef2f3;color:#3d4c52;border:1px solid var(--line)}
+.freeze-badge.ok{background:#e7f5ee;color:#0b6b3a;border-color:#bfe3ce}
+.freeze-badge.warn{background:#fdf3e3;color:#8a5a00;border-color:#eddcb8}
+.freeze-badge.bad{background:#fef2f2;color:#b42318;border-color:#fbd5d5}
+
+/* ---------------------------------------------------------------- 광고 문구 붙여넣기·검출 강조 */
+.paste{width:100%;min-height:150px;padding:12px 14px;font-family:inherit;font-size:14px;line-height:1.65;
+  color:#24343a;border:1px solid var(--line-strong);border-radius:10px;background:#fcfdfd;resize:vertical}
+.paste:focus{outline:2px solid rgba(15,118,110,.28);outline-offset:1px;border-color:var(--brand)}
+.sent-hl{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;
+  font-size:14px;line-height:1.8;color:#24343a;white-space:pre-wrap;word-break:break-word}
+.scan-hit{background:#fde2e1;color:#7a1912;border-radius:3px;padding:0 2px;font-weight:700}
+.scan-hit.l3{background:#fbd0cd;color:#7a1912}
+.scan-hit.l2{background:#fcecc9;color:#6b4a00}
+.scan-hit.l1{background:#e6f4f1;color:#0b544e}
