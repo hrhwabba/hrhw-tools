@@ -1,0 +1,1082 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다채널 정산 CSV 통합 변환기 | 열 이름이 달라도 합치는 범용 정산 매핑 도구 (서버 전송 없음)</title>
+<meta name="description" content="플랫폼마다 열 이름·순서가 다른 정산 CSV·TSV를 브라우저 안에서만 통합합니다. 날짜·매출·수수료·실정산 열을 자동으로 추정하고 직접 고칠 수 있으며, 통화별·월별·플랫폼별 합계와 엑셀 호환 CSV를 바로 내려받습니다. 파일은 서버로 전송되지 않습니다.">
+<link rel="canonical" href="https://tools.hrhw-lv.com/calculators/settlement-csv-merge-2026.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-9571680296345219">
+<meta name="google-site-verification" content="rdKUUbniwfz6T7Qu24JqPL7slPKa-SV8PjS1WD-lwNM">
+<meta name="theme-color" content="#0f766e">
+<meta name="keywords" content="정산 CSV 합치기, CSV 컬럼 매핑, 정산서 통합, 엑셀 CSV 변환, 브라우저 로컬 변환, 서버 전송 없음, 스마트스토어 정산내역, 쿠팡 정산서, Stripe CSV">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="생활 계산기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="다채널 정산 CSV 통합 변환기 | 열 이름이 달라도 합치는 범용 정산 매핑 도구 (서버 전송 없음)">
+<meta property="og:description" content="플랫폼마다 열 이름·순서가 다른 정산 CSV·TSV를 브라우저 안에서만 통합합니다. 날짜·매출·수수료·실정산 열을 자동으로 추정하고 직접 고칠 수 있으며, 통화별·월별·플랫폼별 합계와 엑셀 호환 CSV를 바로 내려받습니다. 파일은 서버로 전송되지 않습니다.">
+<meta property="og:url" content="https://tools.hrhw-lv.com/calculators/settlement-csv-merge-2026.html">
+<meta property="og:image" content="https://tools.hrhw-lv.com/assets/og/settlement-csv-merge-2026.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="다채널 정산 CSV 통합 변환기 | 열 이름이 달라도 합치는 범용 정산 매핑 도구 (서버 전송 없음)">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="다채널 정산 CSV 통합 변환기 | 열 이름이 달라도 합치는 범용 정산 매핑 도구 (서버 전송 없음)">
+<meta name="twitter:description" content="플랫폼마다 열 이름·순서가 다른 정산 CSV·TSV를 브라우저 안에서만 통합합니다. 날짜·매출·수수료·실정산 열을 자동으로 추정하고 직접 고칠 수 있으며, 통화별·월별·플랫폼별 합계와 엑셀 호환 CSV를 바로 내려받습니다. 파일은 서버로 전송되지 않습니다.">
+<meta name="twitter:image" content="https://tools.hrhw-lv.com/assets/og/settlement-csv-merge-2026.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css?v=20261213d">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9571680296345219" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "다채널 정산 CSV 통합 변환기 (서버 전송 없음)",
+    "url": "https://tools.hrhw-lv.com/calculators/settlement-csv-merge-2026.html",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "모든 웹 브라우저",
+    "inLanguage": "ko",
+    "description": "플랫폼마다 열 이름이 달라도 되는 범용 정산 CSV·TSV 통합 도구입니다. 파일을 브라우저 안에서만 읽어 날짜·매출·수수료·실정산 열을 자동으로 추정하고 직접 고칠 수 있게 하며, 통화별·월별·플랫폼별 합계와 엑셀 호환 CSV를 만들어 줍니다. 파일은 서버로 전송되지 않습니다.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "KRW"
+    },
+    "featureList": [
+      "CSV·TSV 다중 파일 통합",
+      "UTF-8·CP949 자동 인식",
+      "날짜·매출·수수료·실정산 열 자동 추정 및 수동 매핑",
+      "통화별 합계 분리",
+      "엑셀 호환 UTF-8 CSV 내려받기",
+      "서버 전송 없음(브라우저 로컬 처리)"
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "생활 계산기",
+      "url": "https://tools.hrhw-lv.com/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "홈",
+        "item": "https://tools.hrhw-lv.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "정산 CSV 통합 변환기",
+        "item": "https://tools.hrhw-lv.com/calculators/settlement-csv-merge-2026.html"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "정말 서버로 보내지 않나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "이 페이지에는 파일을 전송하는 코드가 없습니다. 파일은 브라우저의 FileReader로 읽어 메모리에서만 처리하고, 결과 파일도 브라우저가 직접 만들어 내려받습니다. 확인하려면 개발자도구(F12)의 Network 탭을 연 상태에서 파일을 넣어 보세요. 정산 파일을 넣는 동안 새 요청이 생기지 않습니다. 페이지 하단의 광고 스크립트는 광고를 불러오는 별개 코드이며, 정산 파일과는 관계가 없습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "스마트스토어 정산 파일은 어디서 받나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "스마트스토어센터 → 정산관리 → 정산 내역(일별/건별) → 건별 정산내역에서 조회 기준(결제일·정산완료일·세금신고기준일 등)과 기간을 고른 뒤 엑셀 다운로드를 누릅니다. 조회 기간은 최대 1개월 단위로 안내되어 있습니다. 주문별 매출·수수료를 볼 때는 ‘수수료 상세내역’보다 ‘건별 정산내역’이 낫습니다. 수수료 상세는 한 주문이 결제수단·대상별로 여러 행으로 나뉘어 그대로 합산하면 중복될 수 있습니다. 다만 이 도구가 그 파일의 열 구조를 공식적으로 검증한 것은 아니므로, 넣은 뒤 열 매핑이 제대로 잡혔는지 확인하세요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "엑셀 파일(.xlsx)도 넣을 수 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "안 됩니다. CSV·TSV 같은 텍스트 파일만 읽습니다. 엑셀에서 ‘다른 이름으로 저장’ → 파일 형식 ‘CSV UTF-8(쉼표로 분리)’ 또는 ‘유니코드 텍스트’를 고르면 됩니다. 시트가 여러 개면 정산 내역이 있는 시트만 따로 저장하세요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "한글이 깨져서 나옵니다.",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "UTF-8과 CP949(EUC-KR)를 자동으로 구분해 읽습니다. 그래도 깨지면 엑셀에서 ‘CSV UTF-8’로 다시 저장하는 것이 가장 확실합니다. 머리글 행 번호를 잘못 잡아 생기는 문제와는 다르니, 아래 매핑 표의 열 이름이 제대로 보이는지 먼저 확인하세요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "열이 자동으로 잡히지 않습니다.",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "플랫폼이 열 이름이나 순서를 바꾸면 자동 인식이 빗나갈 수 있습니다. 매핑 표에서 날짜·매출·실정산·수수료 열을 직접 고르고, 위쪽 ‘머리글 행’ 번호를 조정하세요. 파일 위쪽에 제목·조회기간이 몇 줄 붙어 있으면 머리글이 2~4행에 있습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "수수료가 0원으로 나옵니다.",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "수수료 칸의 기본값은 ‘자동(매출 − 실정산)’입니다. 매출과 실정산이 모두 잡히면 그 차액을 차감액으로 계산합니다. 수수료 열을 따로 쓰고 싶으면 목록에서 그 열을 고르세요. 매출이나 실정산 중 하나가 비어 있으면 남은 값과 수수료로 역산합니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "환불·취소 건은 어떻게 처리되나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "음수 금액을 그대로 합산합니다. 그래서 월 합계는 환불이 반영된 순액입니다. 다만 플랫폼마다 취소·반품을 음수 행으로 주는 곳과 별도 정산 행으로 주는 곳이 달라, 결과 화면의 ‘음수 행’ 건수를 보고 원본과 대조하세요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "이 합계를 부가세 신고에 그대로 써도 되나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "참고용으로만 쓰세요. 부가세 신고의 과세표준은 정산 입금액이 아니라 수수료가 차감되기 전 판매금액(총매출)이고, 결제일·세금신고기준일 등 신고 기준일과 배송비·할인·쿠폰 부담 주체에 따라 매출과 수수료 처리가 갈립니다. 이 도구는 ‘플랫폼별로 흩어진 정산서를 한 표로 모아 대사하는’ 용도이며, 신고 금액은 홈택스 자료와 세무 전문가 확인으로 확정하세요."
+        }
+      }
+    ]
+  }
+]
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../">
+      <span class="brand-mark" aria-hidden="true">계</span>
+      <span class="brand-text">생활 계산기</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../">홈</a>
+      <a href="../calculators/salary.html">실수령액</a>
+      <a href="../calculators/weekly-holiday.html">주휴수당</a>
+      <a href="../calculators/year-end-tax.html">연말정산</a>
+      <a href="../calculators/year-end-tax-2026.html">놓친공제</a>
+      <a href="../calculators/labor-inspection-check-2026.html">노무점검</a>
+      <a href="../calculators/settlement-csv-merge-2026.html" aria-current="page">정산CSV</a>
+      <a href="../calculators/severance.html">퇴직금</a>
+      <a href="../calculators/unemployment.html">실업급여</a>
+      <a href="../calculators/withholding-33.html">3.3%</a>
+      <a href="../calculators/vat-margin.html">부가세</a>
+      <a href="../calculators/simplified-vat.html">간이과세</a>
+      <a href="../calculators/loan.html">대출이자</a>
+      <a href="../calculators/rent-conversion.html">전월세</a>
+      <a href="../calculators/voucher-25-2026.html">바우처</a>
+      <a href="../calculators/live-commerce-refund-2026.html">라방 환불</a>
+      <a href="../calculators/privacy-leak-emergency-2026.html">유출대응</a>
+      <a href="../calculators/condensation-mold-notice-2026.html">결로</a>
+      <a href="../calculators/pt-gifticon-refund-2026.html">PT환급</a>
+      <a href="../calculators/law-changes-dec-2026.html">법개정</a>
+      <a href="../calculators/mobile-id-forgery-check-2026.html">신분증</a>
+      <a href="../calculators/concert-view-refund-2026.html">공연</a>
+      <a href="../calculators/ai-ad-job-ad-check-2026.html">AI광고</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="calc-hero">
+  <div class="wrap">
+    <p class="crumb"><a href="../">홈</a> › 정산 CSV 통합 변환기</p>
+    <h1>CSV·TSV 정산서<br>통합 변환기 <span class="pill ok">서버 전송 0</span></h1>
+    <p>플랫폼마다 열 이름과 순서가 달라도 괜찮습니다. 정산 <strong>CSV·TSV 파일을 브라우저 안에서만</strong> 읽어 <strong>날짜·매출·수수료·실정산</strong> 열로 맞춰 주고, 합계·월별 요약·엑셀 호환 CSV를 만들어 줍니다. 특정 플랫폼의 공식 내보내기 형식을 보증하는 도구가 아니라, <strong>어떤 파일이든 열을 직접 골라 맞추는 범용 매핑 도구</strong>입니다.</p>
+    <p><strong>기준일 2026년 12월 13일</strong> · 플랫폼 화면과 열 이름은 바뀔 수 있어 자동 인식 결과를 직접 고칠 수 있게 만들었습니다.</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="calc-wrap">
+    <section class="panel" aria-labelledby="input-title">
+      <h2 id="input-title"><span class="dot" aria-hidden="true"></span>파일 넣기</h2>
+
+      <label class="dropzone" id="drop" for="file">
+        <input type="file" id="file" accept=".csv,.tsv,.txt,text/csv,text/tab-separated-values,text/plain" multiple>
+        <strong>정산 CSV·TSV 파일을 끌어다 놓거나 눌러서 선택</strong>
+        <span>여러 개를 한 번에 넣을 수 있습니다. 파일 내용은 이 브라우저 메모리에서만 처리되고 서버로 전송되지 않습니다.</span>
+      </label>
+
+      <div class="btnrow">
+        <button type="button" class="btn-primary" id="sample">샘플 3개 파일로 테스트</button>
+        <button type="button" class="btn-ghost" id="reset">초기화</button>
+      </div>
+      <p class="notice" style="margin-top:8px">샘플은 형식을 보여 주기 위한 <strong>가상 데이터</strong>입니다. 실제 플랫폼에서 내려받은 파일이 아닙니다.</p>
+
+      <ul class="filelist" id="files"></ul>
+      <p class="notice" id="file-note">아직 넣은 파일이 없습니다. 샘플로 먼저 확인해 보세요.</p>
+
+      <p class="err" id="err" role="alert"></p>
+      <p class="notice">주민등록번호·계좌번호처럼 민감한 열이 파일에 들어 있다면, 통합 파일을 남에게 보내기 전에 그 열을 지우세요. 이 도구는 지정한 열만 결과에 담습니다.</p>
+    </section>
+
+    <section aria-labelledby="result-title">
+      <div class="result">
+        <p class="label" id="result-title">통합 결과</p>
+        <p class="big" id="r-big">—</p>
+        <p class="sub" id="r-sub">파일을 넣으면 실정산 합계가 여기에 나옵니다.</p>
+        <div class="result-grid">
+          <div class="cell"><p class="k">행 수</p><p class="v" id="r-c1">0</p></div>
+          <div class="cell"><p class="k">매출(총매출)</p><p class="v" id="r-c2">—</p></div>
+          <div class="cell"><p class="k">차감(수수료 등)</p><p class="v" id="r-c3">—</p></div>
+          <div class="cell"><p class="k">평균 차감률</p><p class="v" id="r-c4">—</p></div>
+        </div>
+      </div>
+      <p class="notice" style="margin-top:10px"><strong>매출과 입금은 다릅니다.</strong> 카드의 ‘매출’은 수수료가 차감되기 전 <strong>총매출(판매금액)</strong>이고, ‘실정산’은 플랫폼이 실제로 지급한 <strong>입금액</strong>입니다. 부가세 신고의 과세표준은 정산 입금액이 아니라 수수료 포함 판매금액 쪽을 기준으로 잡아야 합니다(2027년 1월 25일 확정신고). 통장 대사는 ‘실정산’으로, 신고 매출 대사는 ‘매출’로 보세요.</p>
+      <div class="btnrow">
+        <button type="button" class="btn-primary" id="dl" disabled>통합 CSV 내려받기</button>
+        <button type="button" class="btn-ghost" id="dls" disabled>요약 CSV</button>
+      </div>
+      <p class="notice" id="dl-note">내려받는 파일은 UTF-8(BOM) CSV라 엑셀에서 한글이 깨지지 않습니다.</p>
+      <ul class="warnlist" id="warns"></ul>
+    </section>
+  </div>
+
+  <section class="section tight" aria-labelledby="map-title">
+    <div class="section-head">
+      <div>
+        <h2 id="map-title" style="font-size:19px;margin:0">열 매핑</h2>
+        <p>자동으로 추정한 결과입니다. 빗나간 칸만 직접 고르면 바로 다시 계산됩니다. 플랫폼 이름은 파일명·열 이름으로 추정한 값이며 공식 형식을 보증하지 않습니다.</p>
+      </div>
+    </div>
+    <div class="table-scroll">
+      <table class="data map-table">
+        <thead>
+          <tr><th scope="col">파일</th><th scope="col">플랫폼(추정)</th><th scope="col">머리글 행</th><th scope="col">날짜</th><th scope="col">매출</th><th scope="col">실정산</th><th scope="col">수수료</th><th scope="col">통화</th><th scope="col">상품/적요</th></tr>
+        </thead>
+        <tbody id="maps">
+          <tr><td colspan="9" style="text-align:left;color:#8a9aa0">파일을 넣으면 여기에 열이 나타납니다.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section tight" aria-labelledby="sum-title">
+    <div class="section-head">
+      <div>
+        <h2 id="sum-title" style="font-size:19px;margin:0">합계·월별 요약</h2>
+        <p>통화가 섞여 있으면 통화별로 따로 계산합니다.</p>
+      </div>
+    </div>
+    <div id="kpis" class="kpis"></div>
+    <div class="table-wrap" style="margin-top:14px">
+      <table class="data">
+        <thead>
+          <tr><th scope="col">월</th><th scope="col">통화</th><th scope="col">건수</th><th scope="col">매출(총매출)</th><th scope="col">차감</th><th scope="col">실정산(입금)</th></tr>
+        </thead>
+        <tbody id="months"><tr><td colspan="6" style="text-align:left;color:#8a9aa0">—</td></tr></tbody>
+      </table>
+    </div>
+    <div class="table-wrap" style="margin-top:14px">
+      <table class="data">
+        <thead>
+          <tr><th scope="col">플랫폼</th><th scope="col">통화</th><th scope="col">건수</th><th scope="col">매출(총매출)</th><th scope="col">차감</th><th scope="col">실정산(입금)</th></tr>
+        </thead>
+        <tbody id="plats"><tr><td colspan="6" style="text-align:left;color:#8a9aa0">—</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section tight" aria-labelledby="preview-title">
+    <div class="section-head">
+      <div>
+        <h2 id="preview-title" style="font-size:19px;margin:0">통합 표 미리보기 (앞 30행)</h2>
+        <p>내려받는 파일과 같은 내용입니다.</p>
+      </div>
+    </div>
+    <div class="table-scroll">
+      <table class="data">
+        <thead>
+          <tr><th scope="col">날짜</th><th scope="col">플랫폼</th><th scope="col">상품/적요</th><th scope="col">통화</th><th scope="col">매출(총매출)</th><th scope="col">차감</th><th scope="col">실정산(입금)</th></tr>
+        </thead>
+        <tbody id="preview"><tr><td colspan="7" style="text-align:left;color:#8a9aa0">—</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="why-title">
+    <div class="section-head">
+      <div>
+        <h2 id="why-title">왜 서버를 거치지 않나</h2>
+        <p>정산서에는 매출 구조와 거래처가 그대로 담깁니다.</p>
+      </div>
+    </div>
+
+    <p>정산 CSV에는 상품명, 주문번호, 판매가, 수수료, 정산 예정일이 들어 있습니다. 조합하면 월 매출과 마진 구조가 그대로 드러나는 자료입니다. 무료 변환 사이트에 올리면 그 파일이 어디에 저장되고 누가 보는지 알 수 없습니다. 이 도구는 <strong>업로드 자체를 하지 않습니다</strong>. 파일 선택 창에서 고른 파일은 브라우저가 직접 읽고, 계산·다운로드까지 브라우저 안에서 끝냅니다.</p>
+
+    <div class="table-wrap">
+      <table class="data">
+        <caption>일반적인 변환 사이트와 이 도구의 차이</caption>
+        <thead>
+          <tr><th scope="col">구분</th><th scope="col">업로드형 변환 사이트</th><th scope="col">이 도구</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>파일이 가는 곳</td><td>운영자 서버(보관 기간은 정책에 따름)</td><td>내 브라우저 메모리</td></tr>
+          <tr><td>회원가입</td><td>필요한 경우가 많음</td><td>없음</td></tr>
+          <tr><td>파일 크기 제한</td><td>서버 정책에 따라 제한</td><td>브라우저 메모리 범위(수만 행까지 무난)</td></tr>
+          <tr><td>페이지를 닫으면</td><td>서버에 남은 사본은 별개</td><td>메모리에서 사라짐</td></tr>
+          <tr><td>자동 인식이 틀릴 때</td><td>대응 불가</td><td>열 매핑을 직접 수정</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>이 도구가 하는 일과 하지 않는 일</h2>
+    <div class="table-wrap">
+      <table class="data">
+        <thead>
+          <tr><th scope="col">구분</th><th scope="col">내용</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>하는 일</td><td>CSV·TSV 파싱, 구분자·인코딩 자동 감지, 날짜·매출·수수료·실정산 열 매핑(자동 추정 + 직접 선택), 통화별·월별·플랫폼별 합계, 엑셀 호환 CSV 내려받기</td></tr>
+          <tr><td>보증하지 않는 것</td><td>특정 플랫폼의 공식 정산 파일 형식 지원. 열 이름·순서는 플랫폼이 예고 없이 바꾸며, 이 도구는 그 구조를 공식 검증한 것이 아닙니다. 넣은 뒤 매핑 표와 미리보기 30행으로 반드시 확인하세요.</td></tr>
+          <tr><td>지원하지 않는 형식</td><td>엑셀 통합 문서(.xlsx), PDF 정산서, 암호가 걸린 파일</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3단계 사용법</h2>
+    <ol>
+      <li><strong>파일 넣기</strong> — 플랫폼별 정산 CSV를 한 번에 끌어다 놓습니다. CSV·TSV·텍스트 파일이면 됩니다.</li>
+      <li><strong>매핑 확인</strong> — 자동으로 잡힌 날짜·매출·실정산·수수료 열을 보고, 빗나간 칸만 고칩니다. 미리보기 30행으로 숫자가 맞는지 확인하세요.</li>
+      <li><strong>내려받기</strong> — ‘통합 CSV’는 정리된 전표, ‘요약 CSV’는 월·플랫폼별 합계입니다. 엑셀에서 바로 열립니다.</li>
+    </ol>
+
+    <h2>매출과 입금은 다릅니다</h2>
+    <p>정산서에서 가장 많이 틀리는 부분입니다. 플랫폼이 정산하면서 수수료를 빼고 입금하면, 통장에 들어온 돈은 <strong>판매금액이 아니라 실정산액</strong>입니다. 부가세 신고의 과세표준은 이 입금액이 아니라 <strong>수수료가 차감되기 전 판매금액(총매출)</strong>입니다. 2027년 1월 25일 확정신고 때 입금액을 매출로 적으면 과세표준이 작아져 나중에 경정청구·수정신고 문제가 생깁니다.</p>
+    <div class="table-wrap">
+      <table class="data">
+        <caption>같은 한 달, 다른 숫자</caption>
+        <thead>
+          <tr><th scope="col">숫자</th><th scope="col">무엇을 보나</th><th scope="col">이 도구의 열</th><th scope="col">쓰는 곳</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>총매출</td><td>수수료·할인 차감 전 판매금액(부가세 포함)</td><td>매출(총매출)</td><td>부가세 신고 매출 대사, 플랫폼 간 매출 비교</td></tr>
+          <tr><td>차감</td><td>수수료·할인·반품 등으로 빠진 금액</td><td>차감</td><td>수수료율 점검, 비용 처리 확인</td></tr>
+          <tr><td>실정산</td><td>플랫폼이 실제로 지급한 금액</td><td>실정산(입금)</td><td>통장 입금 대사, 현금흐름 확인</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>내려받는 통합 CSV는 세 값을 모두 따로 담습니다. 엑셀에서 피벗을 돌릴 때 어느 열을 매출로 쓸지 헷갈리지 않도록 열 이름에 ‘총매출·수수료 포함’과 ‘실정산(입금)’을 함께 적었습니다.</p>
+
+    <h2>자주 틀리는 지점 다섯 가지</h2>
+    <ul>
+      <li><strong>정산 기준일을 섞습니다.</strong> 이번 달은 결제일, 다음 달은 정산완료일로 받으면 같은 주문이 다른 달에 들어갑니다. 월 비교를 할 때는 매번 같은 기준일을 쓰세요.</li>
+      <li><strong>수수료 상세 파일을 합산합니다.</strong> 한 주문이 결제수단별 여러 행으로 나뉘어 있으면 주문 수와 매출이 부풀려집니다. 건별 정산내역처럼 주문당 한 행인 파일을 쓰세요.</li>
+      <li><strong>환불을 빼먹습니다.</strong> 음수 행을 지우면 매출이 실제보다 커집니다. 이 도구는 음수를 그대로 더하고 건수를 따로 알려 줍니다.</li>
+      <li><strong>배송비 포함 여부를 무시합니다.</strong> 결제금액에 배송비가 포함된 파일과 아닌 파일을 섞으면 플랫폼 비교가 어긋납니다. 같은 성격의 열끼리 묶으세요.</li>
+      <li><strong>통화를 한 통에 담습니다.</strong> 원화와 달러 정산이 섞이면 합계가 무의미해집니다. 통화 열을 지정하면 통화별로 나눠 계산합니다.</li>
+    </ul>
+
+    <h2>월 마감 대사 순서</h2>
+    <ol>
+      <li>플랫폼별로 같은 기간·같은 기준일의 정산 파일을 내려받습니다.</li>
+      <li>이 도구에 모두 넣고 통화·건수를 확인합니다. 행 수가 주문 수와 맞는지 먼저 봅니다.</li>
+      <li>통합 CSV를 내려받아 통장 입금 내역과 날짜별로 맞춥니다(실정산 열). 신고 매출 대사는 총매출 열로 따로 합니다.</li>
+      <li>차액이 나오면 그 날짜의 원본 정산서를 열어 수수료·할인·반품 항목을 확인합니다.</li>
+      <li>마감 후에는 원본 파일을 월별 폴더에 그대로 보관합니다. 신고 기준일이 달라질 때 다시 계산해야 합니다.</li>
+    </ol>
+
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details><summary>정말 서버로 보내지 않나요?</summary><div class="a"><p>이 페이지에는 파일을 전송하는 코드가 없습니다. 파일은 브라우저의 FileReader로 읽어 메모리에서만 처리하고, 결과 파일도 브라우저가 직접 만들어 내려받습니다. 확인하려면 개발자도구(F12)의 Network 탭을 연 상태에서 파일을 넣어 보세요. 정산 파일을 넣는 동안 새 요청이 생기지 않습니다. 페이지 하단의 광고 스크립트는 광고를 불러오는 별개 코드이며, 정산 파일과는 관계가 없습니다.</p></div></details>
+      <details><summary>스마트스토어 정산 파일은 어디서 받나요?</summary><div class="a"><p>스마트스토어센터 → 정산관리 → 정산 내역(일별/건별) → 건별 정산내역에서 조회 기준(결제일·정산완료일·세금신고기준일 등)과 기간을 고른 뒤 엑셀 다운로드를 누릅니다. 조회 기간은 최대 1개월 단위로 안내되어 있습니다. 주문별 매출·수수료를 볼 때는 ‘수수료 상세내역’보다 ‘건별 정산내역’이 낫습니다. 수수료 상세는 한 주문이 결제수단·대상별로 여러 행으로 나뉘어 그대로 합산하면 중복될 수 있습니다. 다만 이 도구가 그 파일의 열 구조를 공식적으로 검증한 것은 아니므로, 넣은 뒤 열 매핑이 제대로 잡혔는지 확인하세요.</p></div></details>
+      <details><summary>엑셀 파일(.xlsx)도 넣을 수 있나요?</summary><div class="a"><p>안 됩니다. CSV·TSV 같은 텍스트 파일만 읽습니다. 엑셀에서 ‘다른 이름으로 저장’ → 파일 형식 ‘CSV UTF-8(쉼표로 분리)’ 또는 ‘유니코드 텍스트’를 고르면 됩니다. 시트가 여러 개면 정산 내역이 있는 시트만 따로 저장하세요.</p></div></details>
+      <details><summary>한글이 깨져서 나옵니다.</summary><div class="a"><p>UTF-8과 CP949(EUC-KR)를 자동으로 구분해 읽습니다. 그래도 깨지면 엑셀에서 ‘CSV UTF-8’로 다시 저장하는 것이 가장 확실합니다. 머리글 행 번호를 잘못 잡아 생기는 문제와는 다르니, 아래 매핑 표의 열 이름이 제대로 보이는지 먼저 확인하세요.</p></div></details>
+      <details><summary>열이 자동으로 잡히지 않습니다.</summary><div class="a"><p>플랫폼이 열 이름이나 순서를 바꾸면 자동 인식이 빗나갈 수 있습니다. 매핑 표에서 날짜·매출·실정산·수수료 열을 직접 고르고, 위쪽 ‘머리글 행’ 번호를 조정하세요. 파일 위쪽에 제목·조회기간이 몇 줄 붙어 있으면 머리글이 2~4행에 있습니다.</p></div></details>
+      <details><summary>수수료가 0원으로 나옵니다.</summary><div class="a"><p>수수료 칸의 기본값은 ‘자동(매출 − 실정산)’입니다. 매출과 실정산이 모두 잡히면 그 차액을 차감액으로 계산합니다. 수수료 열을 따로 쓰고 싶으면 목록에서 그 열을 고르세요. 매출이나 실정산 중 하나가 비어 있으면 남은 값과 수수료로 역산합니다.</p></div></details>
+      <details><summary>환불·취소 건은 어떻게 처리되나요?</summary><div class="a"><p>음수 금액을 그대로 합산합니다. 그래서 월 합계는 환불이 반영된 순액입니다. 다만 플랫폼마다 취소·반품을 음수 행으로 주는 곳과 별도 정산 행으로 주는 곳이 달라, 결과 화면의 ‘음수 행’ 건수를 보고 원본과 대조하세요.</p></div></details>
+      <details><summary>이 합계를 부가세 신고에 그대로 써도 되나요?</summary><div class="a"><p>참고용으로만 쓰세요. 부가세 신고의 과세표준은 정산 입금액이 아니라 수수료가 차감되기 전 판매금액(총매출)이고, 결제일·세금신고기준일 등 신고 기준일과 배송비·할인·쿠폰 부담 주체에 따라 매출과 수수료 처리가 갈립니다. 이 도구는 ‘플랫폼별로 흩어진 정산서를 한 표로 모아 대사하는’ 용도이며, 신고 금액은 홈택스 자료와 세무 전문가 확인으로 확정하세요.</p></div></details>
+    </div>
+
+    <h2>함께 보면 좋은 곳</h2>
+    <div class="related">
+      <a href="vat-margin.html"><strong>부가세·마진율 계산기</strong><span>공급가액·부가세 역산과 수수료 반영 마진</span></a>
+      <a href="simplified-vat.html"><strong>간이과세자 부가세 계산기</strong><span>연 매출·매입으로 납부세액 계산</span></a>
+      <a href="withholding-33.html"><strong>3.3% 원천징수 계산기</strong><span>플랫폼 외주 수입의 세후 금액</span></a>
+      <a href="https://biz.hrhw-lv.com/posts/multichannel-settlement-csv-reconciliation-2026.html"><strong>다채널 정산 대사 실무</strong><span>1인 창업 실무노트 — 월 마감 체크리스트</span></a>
+    </div>
+
+    <h2>확인한 자료</h2>
+    <p class="src">
+      스마트스토어 고객센터 「정산 내역(일별/건별)」 메뉴 활용 방법(조회 기준일·정산 상태, 조회 기간 최대 1개월) · 스마트스토어센터 건별 정산내역 엑셀 다운로드 안내(상품주문번호·결제금액·결제수수료·매출연동수수료·정산예정금액 열) · 판매자 커뮤니티의 수수료 상세내역 중복 행 주의 안내 · Stripe·Gumroad 정산 CSV의 amount·fee·net·currency 열 구성 — 2026년 12월 13일 확인. 플랫폼 화면과 열 이름은 예고 없이 바뀔 수 있어, 이 도구는 자동 인식 결과를 직접 수정할 수 있게 만들었습니다. 합계는 참고용이며 세무 신고 금액을 대신하지 않습니다.
+    </p>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand"><span class="brand-mark small" aria-hidden="true">계</span> 생활 계산기</p>
+        <p class="footer-desc">직장인·자영업자·세입자를 위한 무료 계산기 모음</p>
+      </div>
+      <div>
+        <p class="footer-title">계산기</p>
+        <ul class="footer-links">
+          <li><a href="../calculators/salary.html">연봉 실수령액 계산기</a></li>
+          <li><a href="../calculators/weekly-holiday.html">주휴수당 계산기</a></li>
+          <li><a href="../calculators/year-end-tax.html">연말정산 환급액 계산기</a></li>
+          <li><a href="../calculators/year-end-tax-2026.html">연말정산 놓친 공제 10초 진단기</a></li>
+          <li><a href="../calculators/labor-inspection-check-2026.html">30인 미만 노동감독 현장 점검 자가진단</a></li>
+          <li><a href="../calculators/settlement-csv-merge-2026.html">다채널 정산 CSV 통합 변환기</a></li>
+          <li><a href="../calculators/severance.html">퇴직급여 계산기</a></li>
+          <li><a href="../calculators/unemployment.html">실업급여 계산기 2026</a></li>
+          <li><a href="../calculators/withholding-33.html">3.3% 원천징수·실수령액 계산기</a></li>
+          <li><a href="../calculators/vat-margin.html">부가세·마진율 계산기</a></li>
+          <li><a href="../calculators/simplified-vat.html">간이과세자 부가세 계산기</a></li>
+          <li><a href="../calculators/loan.html">대출 이자 계산기</a></li>
+          <li><a href="../calculators/rent-conversion.html">전월세 전환율·복비 계산기</a></li>
+          <li><a href="../calculators/voucher-25-2026.html">소상공인 바우처 25만 원 진단기</a></li>
+          <li><a href="../calculators/live-commerce-refund-2026.html">SNS·라방 환불 1분 진단기</a></li>
+          <li><a href="../calculators/privacy-leak-emergency-2026.html">개인정보 유출 응급처치 진단기</a></li>
+          <li><a href="../calculators/condensation-mold-notice-2026.html">결로·곰팡이 책임 판별·통지 문자</a></li>
+          <li><a href="../calculators/pt-gifticon-refund-2026.html">PT 위약금·기프티콘 환급 계산기</a></li>
+          <li><a href="../calculators/law-changes-dec-2026.html">12월 달라지는 법·제도 체크기</a></li>
+          <li><a href="../calculators/mobile-id-forgery-check-2026.html">모바일 신분증 위조 판별 체크</a></li>
+          <li><a href="../calculators/concert-view-refund-2026.html">공연 시야제한 환불·배상 진단기</a></li>
+          <li><a href="../calculators/ai-ad-job-ad-check-2026.html">AI 광고·구인공고 위반 체크</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">사이트</p>
+        <ul class="footer-links">
+          <li><a href="../about.html">사이트 소개</a></li>
+          <li><a href="../privacy.html">개인정보처리방침</a></li>
+          <li><a href="../terms.html">이용약관</a></li>
+          <li><a href="../disclaimer.html">면책 고지</a></li>
+          <li><a href="../contact.html">문의</a></li>
+        </ul>
+        <p class="footer-title" style="margin-top:14px">함께 보는 블로그</p>
+        <ul class="footer-links">
+          <li><a href="https://law.hrhw-lv.com/">생활법률 체크노트</a></li>
+          <li><a href="https://biz.hrhw-lv.com/">1인 창업 실무노트</a></li>
+          <li><a href="https://ai.hrhw-lv.com/">일상 AI 연구소</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 생활 계산기. 계산 결과는 참고용 모의계산이며, 실제 금액은 각 기관의 고지서와 계약서를 기준으로 확인하세요.</p>
+      <p>이 사이트는 Google AdSense 광고를 게재하며, 광고 수익은 운영에 사용됩니다.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+
+  var PATTERNS = {
+    date: [['정산완료일',3],['정산기준일',3],['정산일',3],['정산예정일',2],['결제일',2],['거래일',2],['주문일',2],['판매일',2],['날짜',1],['일자',1],['일시',1],['created',2],['date',2],['time',1],['day',1]],
+    gross: [['결제금액',3],['판매금액',3],['상품금액',2],['매출금액',2],['판매가',2],['공급가액',2],['gross',3],['amount',2],['price',2],['total',2],['sales',2],['매출',1]],
+    net: [['정산금액',4],['정산예정금액',3],['실지급액',3],['입금액',3],['지급액',3],['정산액',3],['net',3],['payout',3],['balance',2]],
+    fee: [['결제수수료',3],['판매수수료',3],['매출연동수수료',3],['이용료',2],['수수료',2],['fee',3],['commission',2],['charges',2]],
+    currency: [['통화',3],['currency',3]],
+    title: [['상품명',3],['주문명',2],['적요',2],['설명',2],['description',3],['product',2],['item',2],['상품',1],['메모',1]],
+    order: [['상품주문번호',3],['주문번호',3],['거래번호',3],['sale id',2],['order',2],['id',1]]
+  };
+
+  var SOURCES = [];       // {name, text, rows, header, headerIndex, map, error}
+  var ROWS = [];          // 통합 행
+  var LAST = { csv: '', summary: '' };
+
+  function pad(n) { return ('0' + n).slice(-2); }
+
+  function num(v) {
+    if (v === null || v === undefined) return NaN;
+    var s = String(v).trim();
+    if (!s) return NaN;
+    if (s === '-' || s === '—' || s === '–' || s === 'N/A' || s.toLowerCase() === 'null' || s.toLowerCase() === 'nan') return NaN;
+    var neg = /^\(.*\)$/.test(s) || /-$/.test(s);
+    s = s.replace(/[()]/g, '').replace(/[₩$€¥]/g, '').replace(/[A-Za-z]/g, '')
+         .replace(/\s/g, '').replace(/,/g, '').replace(/-$/, '');
+    var n = parseFloat(s);
+    if (!isFinite(n)) return NaN;
+    return neg ? -n : n;
+  }
+
+  function parseDate(v) {
+    if (v === null || v === undefined) return '';
+    var s = String(v).trim();
+    if (!s) return '';
+    var m;
+    if ((m = s.match(/^(\d{4})[.\-\/년]\s*(\d{1,2})[.\-\/월]\s*(\d{1,2})/))) {
+      return m[1] + '-' + pad(m[2]) + '-' + pad(m[3]);
+    }
+    if ((m = s.match(/^(\d{2})[.\-\/](\d{1,2})[.\-\/](\d{1,2})$/))) {
+      return (2000 + parseInt(m[1], 10)) + '-' + pad(m[2]) + '-' + pad(m[3]);
+    }
+    if ((m = s.match(/^(\d{4})(\d{2})(\d{2})$/))) {
+      return m[1] + '-' + m[2] + '-' + m[3];
+    }
+    if ((m = s.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})/))) {
+      return m[3] + '-' + pad(m[1]) + '-' + pad(m[2]);
+    }
+    if (/^\d{5}$/.test(s)) {
+      var d = new Date(Date.UTC(1899, 11, 30) + parseInt(s, 10) * 86400000);
+      return d.getUTCFullYear() + '-' + pad(d.getUTCMonth() + 1) + '-' + pad(d.getUTCDate());
+    }
+    var dt = new Date(s);
+    if (!isNaN(dt.getTime())) {
+      return dt.getFullYear() + '-' + pad(dt.getMonth() + 1) + '-' + pad(dt.getDate());
+    }
+    return '';
+  }
+
+  function decode(buf) {
+    var u8 = new Uint8Array(buf);
+    if (u8.length >= 3 && u8[0] === 0xEF && u8[1] === 0xBB && u8[2] === 0xBF) {
+      return new TextDecoder('utf-8').decode(u8.subarray(3));
+    }
+    if (u8.length >= 2 && u8[0] === 0xFF && u8[1] === 0xFE) {
+      try { return new TextDecoder('utf-16le').decode(u8.subarray(2)); } catch (e) {}
+    }
+    var s = new TextDecoder('utf-8', { fatal: false }).decode(u8);
+    var bad = (s.match(/\uFFFD/g) || []).length;
+    if (bad > 1) {
+      try { return new TextDecoder('euc-kr').decode(u8); } catch (e2) {}
+    }
+    return s;
+  }
+
+  function detectDelim(text) {
+    var lines = text.split(/\r?\n/).filter(function (l) { return l.trim().length > 0; }).slice(0, 8);
+    if (!lines.length) return ',';
+    var cands = [',', '\t', ';', '|'];
+    var best = ',', bestScore = -1;
+    for (var i = 0; i < cands.length; i++) {
+      var counts = lines.map(function (l) { return l.split(cands[i]).length - 1; });
+      var min = Math.min.apply(null, counts);
+      var total = counts.reduce(function (a, b) { return a + b; }, 0);
+      var score = min > 0 ? min * 100 + total : -1;
+      if (score > bestScore) { bestScore = score; best = cands[i]; }
+    }
+    return best;
+  }
+
+  function parseDSV(text, delim) {
+    var rows = [], row = [], cell = '', inQ = false;
+    text = text.replace(/^\uFEFF/, '');
+    for (var i = 0; i < text.length; i++) {
+      var ch = text[i];
+      if (inQ) {
+        if (ch === '"') {
+          if (text[i + 1] === '"') { cell += '"'; i++; }
+          else inQ = false;
+        } else cell += ch;
+      } else if (ch === '"') {
+        inQ = true;
+      } else if (ch === delim) {
+        row.push(cell); cell = '';
+      } else if (ch === '\n') {
+        row.push(cell); rows.push(row); row = []; cell = '';
+      } else if (ch === '\r') {
+        /* skip */
+      } else {
+        cell += ch;
+      }
+    }
+    if (cell !== '' || row.length) { row.push(cell); rows.push(row); }
+    // 완전히 빈 행 제거
+    return rows.filter(function (r) {
+      return r.some(function (c) { return String(c).trim() !== ''; });
+    });
+  }
+
+  function norm(s) {
+    return String(s || '').toLowerCase().replace(/\s+/g, '').replace(/[()\[\]]/g, '');
+  }
+
+  function findHeader(rows) {
+    var limit = Math.min(rows.length, 15), best = 0, bestScore = -1;
+    for (var r = 0; r < limit; r++) {
+      var row = rows[r], score = 0, hits = 0;
+      for (var c = 0; c < row.length; c++) {
+        var h = norm(row[c]);
+        if (!h) continue;
+        var hit = false;
+        for (var f in PATTERNS) {
+          for (var p = 0; p < PATTERNS[f].length; p++) {
+            if (h.indexOf(norm(PATTERNS[f][p][0])) >= 0) { hit = true; break; }
+          }
+          if (hit) break;
+        }
+        if (hit) hits++;
+        if (/^[-+]?[\d,.]+$/.test(String(row[c]).trim())) score -= 0.4;
+      }
+      score += hits * 2;
+      if (score > bestScore) { bestScore = score; best = r; }
+    }
+    // 점수가 낮으면 첫 행을 머리글로
+    if (bestScore < 2) best = 0;
+    return best;
+  }
+
+  function autoMap(header) {
+    var map = { date: -1, gross: -1, net: -1, fee: -1, currency: -1, title: -1, order: -1 };
+    var used = {};
+    ['date', 'net', 'gross', 'fee', 'currency', 'title', 'order'].forEach(function (field) {
+      var best = -1, bestScore = 0;
+      for (var c = 0; c < header.length; c++) {
+        var h = norm(header[c]);
+        if (!h) continue;
+        for (var p = 0; p < PATTERNS[field].length; p++) {
+          var key = norm(PATTERNS[field][p][0]), w = PATTERNS[field][p][1];
+          if (h.indexOf(key) >= 0) {
+            var sc = w * 10 + key.length;
+            if (sc > bestScore && !used[c]) { bestScore = sc; best = c; }
+          }
+        }
+      }
+      if (best >= 0) { map[field] = best; used[best] = true; }
+    });
+    // 매출과 실정산이 모두 잡히면 차감액은 ‘매출 − 실정산’을 기본으로 쓴다.
+    // (수수료 열이 둘로 나뉜 플랫폼에서 한 열만 골라 합계가 작아지는 것을 막는다)
+    if (map.gross >= 0 && map.net >= 0) map.fee = -2;
+    return map;
+  }
+
+  function guessPlatform(src, header) {
+    var n = norm(src.name), all = norm(header.join(' '));
+    if (n.indexOf('스마트스토어') >= 0 || n.indexOf('smartstore') >= 0 || n.indexOf('naver') >= 0) return '네이버 스마트스토어';
+    if (n.indexOf('쿠팡') >= 0 || n.indexOf('coupang') >= 0) return '쿠팡';
+    if (n.indexOf('크몽') >= 0 || n.indexOf('kmong') >= 0) return '크몽';
+    if (n.indexOf('gumroad') >= 0) return 'Gumroad';
+    if (n.indexOf('stripe') >= 0) return 'Stripe';
+    if (all.indexOf('정산예정금액') >= 0 || all.indexOf('상품주문번호') >= 0) return '네이버 스마트스토어(추정)';
+    if (all.indexOf('판매수수료') >= 0) return '쿠팡(추정)';
+    if (all.indexOf('정산금액') >= 0 && all.indexOf('판매금액') >= 0) return '오픈마켓(추정)';
+    if (all.indexOf('amount') >= 0 && all.indexOf('fee') >= 0 && all.indexOf('net') >= 0) return '해외 PG·마켓(추정)';
+    return '직접 확인';
+  }
+
+  function prepare(src) {
+    src.error = '';
+    try {
+      var delim = detectDelim(src.text);
+      var rows = parseDSV(src.text, delim);
+      if (!rows.length) { src.error = '읽을 수 있는 행이 없습니다.'; src.rows = []; return; }
+      src.delim = delim === '\t' ? 'TAB' : delim;
+      src.rows = rows;
+      src.headerIndex = (src.headerIndex !== undefined && src.headerIndex !== null && src.headerIndex < rows.length)
+        ? src.headerIndex : findHeader(rows);
+      src.header = rows[src.headerIndex].map(function (h) { return String(h).trim(); });
+      if (!src.map) src.map = autoMap(src.header);
+    } catch (e) {
+      src.error = '파일을 읽는 중 문제가 생겼습니다.';
+      src.rows = [];
+    }
+  }
+
+  function fmt(n, cur) {
+    if (!isFinite(n)) return '—';
+    var s = Math.round(n).toLocaleString('ko-KR');
+    if (!cur || cur === 'KRW') return s + '원';
+    return s + ' ' + cur;
+  }
+
+  function fmtShort(n, cur) {
+    if (!isFinite(n)) return '—';
+    var sign = n < 0 ? '-' : '';
+    var a = Math.abs(n);
+    if (!cur || cur === 'KRW') {
+      if (a >= 100000000) return sign + (Math.round(a / 1000000) / 100).toLocaleString('ko-KR') + '억원';
+      if (a >= 10000) return sign + Math.round(a / 10000).toLocaleString('ko-KR') + '만원';
+      return sign + Math.round(a).toLocaleString('ko-KR') + '원';
+    }
+    return sign + Math.round(a).toLocaleString('ko-KR') + ' ' + cur;
+  }
+
+  function renderFiles() {
+    var ul = $('files');
+    ul.innerHTML = '';
+    SOURCES.forEach(function (s, i) {
+      var li = document.createElement('li');
+      var left = document.createElement('span');
+      left.className = 'fname';
+      left.textContent = s.name;
+      var right = document.createElement('span');
+      right.className = 'fmeta';
+      var count = s.rows ? Math.max(0, s.rows.length - (s.headerIndex || 0) - 1) : 0;
+      right.textContent = (s.error ? s.error : count + '행') + (s.delim ? ' · ' + s.delim : '');
+      var rm = document.createElement('button');
+      rm.type = 'button';
+      rm.textContent = '빼기';
+      rm.addEventListener('click', function () { SOURCES.splice(i, 1); renderFiles(); renderMapping(); recompute(); });
+      li.appendChild(left); li.appendChild(right); li.appendChild(rm);
+      ul.appendChild(li);
+    });
+    $('file-note').textContent = SOURCES.length
+      ? SOURCES.length + '개 파일을 읽었습니다. 아래 매핑과 결과를 확인하세요.'
+      : '아직 넣은 파일이 없습니다. 샘플로 먼저 확인해 보세요.';
+  }
+
+  function optionList(header, selected, allowAuto) {
+    var out = '<option value="-1"' + (selected === -1 ? ' selected' : '') + '>— 없음 —</option>';
+    if (allowAuto) {
+      out += '<option value="-2"' + (selected === -2 ? ' selected' : '') + '>자동(매출−실정산)</option>';
+    }
+    for (var c = 0; c < header.length; c++) {
+      var label = header[c] || ('열 ' + (c + 1));
+      out += '<option value="' + c + '"' + (selected === c ? ' selected' : '') + '>' + escapeHtml(label) + '</option>';
+    }
+    return out;
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function renderMapping() {
+    var tb = $('maps');
+    tb.innerHTML = '';
+    if (!SOURCES.length) {
+      tb.innerHTML = '<tr><td colspan="9" style="text-align:left;color:#8a9aa0">파일을 넣으면 여기에 열이 나타납니다.</td></tr>';
+      return;
+    }
+    SOURCES.forEach(function (s, i) {
+      var tr = document.createElement('tr');
+      var td0 = document.createElement('td');
+      td0.textContent = s.name;
+      td0.style.whiteSpace = 'nowrap';
+      td0.style.maxWidth = '180px';
+      tr.appendChild(td0);
+
+      var td1 = document.createElement('td');
+      td1.textContent = s.rows && s.rows.length ? guessPlatform(s, s.header || []) : '—';
+      td1.style.textAlign = 'left';
+      td1.style.fontSize = '12.5px';
+      tr.appendChild(td1);
+
+      var td2 = document.createElement('td');
+      var hi = document.createElement('input');
+      hi.type = 'text';
+      hi.inputMode = 'numeric';
+      hi.value = String((s.headerIndex || 0) + 1);
+      hi.style.width = '48px';
+      hi.style.padding = '6px';
+      hi.style.textAlign = 'center';
+      hi.addEventListener('change', function () {
+        var v = parseInt(hi.value.replace(/[^0-9]/g, ''), 10);
+        if (!isFinite(v) || v < 1) v = 1;
+        s.headerIndex = v - 1;
+        s.map = null;
+        s.header = (s.rows && s.rows[s.headerIndex]) ? s.rows[s.headerIndex].map(function (h) { return String(h).trim(); }) : [];
+        if (!s.header.length) { s.error = '머리글 행이 비어 있습니다.'; }
+        else { s.error = ''; s.map = autoMap(s.header); }
+        renderFiles(); renderMapping(); recompute();
+      });
+      td2.appendChild(hi);
+      tr.appendChild(td2);
+
+      ['date', 'gross', 'net', 'fee', 'currency', 'title'].forEach(function (field) {
+        var td = document.createElement('td');
+        var sel = document.createElement('select');
+        var cur = s.map ? s.map[field] : -1;
+        if (field === 'fee' && cur === -1 && s.map && s.map.gross >= 0 && s.map.net >= 0) cur = -2;
+        sel.innerHTML = optionList(s.header || [], cur, field === 'fee');
+        sel.addEventListener('change', function () {
+          s.map[field] = parseInt(sel.value, 10);
+          recompute();
+        });
+        td.appendChild(sel);
+        tr.appendChild(td);
+      });
+      tb.appendChild(tr);
+    });
+  }
+
+  function buildRows() {
+    ROWS = [];
+    var missingDate = 0, skipped = 0, noAmount = 0, neg = 0, dupOrder = 0;
+    SOURCES.forEach(function (s) {
+      if (!s.rows || !s.rows.length || !s.map) return;
+      var m = s.map, platform = guessPlatform(s, s.header || []);
+      var seen = {};
+      for (var r = (s.headerIndex || 0) + 1; r < s.rows.length; r++) {
+        var row = s.rows[r];
+        if (!row || !row.length) { skipped++; continue; }
+        var get = function (idx) { return idx >= 0 ? row[idx] : undefined; };
+        var g = num(get(m.gross)), n = num(get(m.net)), f = num(get(m.fee));
+        if (!isFinite(g) && !isFinite(n) && !isFinite(f)) { skipped++; continue; }
+        var fee;
+        if (m.fee === -2) fee = (isFinite(g) && isFinite(n)) ? g - n : f;
+        else fee = f;
+        if (!isFinite(g)) g = isFinite(n) ? n + (isFinite(fee) ? fee : 0) : NaN;
+        if (!isFinite(n)) n = isFinite(g) ? g - (isFinite(fee) ? fee : 0) : NaN;
+        if (!isFinite(fee) && isFinite(g) && isFinite(n)) fee = g - n;
+        if (!isFinite(g) && !isFinite(n)) { noAmount++; continue; }
+        var d = m.date >= 0 ? parseDate(row[m.date]) : '';
+        if (!d) missingDate++;
+        var cur = (m.currency >= 0 ? String(row[m.currency] || '').trim().toUpperCase() : '') || 'KRW';
+        if (cur === '원' || cur === 'KRW' || cur === 'WON') cur = 'KRW';
+        var title = m.title >= 0 ? String(row[m.title] || '').trim() : '';
+        var ord = m.order >= 0 ? String(row[m.order] || '').trim() : '';
+        if (ord) {
+          if (seen[ord]) dupOrder++; else seen[ord] = 1;
+        }
+        if (n < 0) neg++;
+        ROWS.push({
+          date: d, month: d ? d.slice(0, 7) : '날짜 미상', platform: platform,
+          file: s.name, title: title, order: ord, currency: cur,
+          gross: isFinite(g) ? g : 0, fee: isFinite(fee) ? fee : 0, net: isFinite(n) ? n : 0
+        });
+      }
+    });
+    return { missingDate: missingDate, skipped: skipped, noAmount: noAmount, neg: neg, dupOrder: dupOrder };
+  }
+
+  function groupSum(list, keyFn) {
+    var map = {};
+    list.forEach(function (r) {
+      var k = keyFn(r);
+      if (!map[k]) map[k] = { key: k, count: 0, gross: 0, fee: 0, net: 0, currency: r.currency };
+      var g = map[k];
+      g.count++; g.gross += r.gross; g.fee += r.fee; g.net += r.net;
+    });
+    return Object.keys(map).map(function (k) { return map[k]; });
+  }
+
+  function tableRows(tbody, items, labelKey) {
+    tbody.innerHTML = '';
+    if (!items.length) {
+      tbody.innerHTML = '<tr><td colspan="6" style="text-align:left;color:#8a9aa0">—</td></tr>';
+      return;
+    }
+    items.forEach(function (g) {
+      var tr = document.createElement('tr');
+      [String(g.key), g.currency, g.count.toLocaleString('ko-KR'),
+       fmt(g.gross, g.currency), fmt(g.fee, g.currency), fmt(g.net, g.currency)]
+        .forEach(function (v, i) {
+          var td = document.createElement('td');
+          td.textContent = v;
+          if (i >= 3) td.style.whiteSpace = 'nowrap';
+          if (i === 5 && g.net < 0) td.className = 'neg';
+          tr.appendChild(td);
+        });
+      tbody.appendChild(tr);
+    });
+  }
+
+  function recompute() {
+    var info = buildRows();
+    $('err').className = 'err';
+
+    // 통화별 합계
+    var byCur = groupSum(ROWS, function (r) { return r.currency; });
+    byCur.sort(function (a, b) { return b.gross - a.gross; });
+    var kp = $('kpis');
+    kp.innerHTML = '';
+    if (!ROWS.length) {
+      kp.innerHTML = '<p class="notice">합계를 낼 행이 없습니다. 파일과 열 매핑을 확인하세요.</p>';
+      $('r-big').textContent = '—';
+      $('r-sub').textContent = '파일을 넣으면 실정산 합계가 여기에 나옵니다.';
+      $('r-c1').textContent = '0';
+      $('r-c2').textContent = '—';
+      $('r-c3').textContent = '—';
+      $('r-c4').textContent = '—';
+      $('dl').disabled = true;
+      $('dls').disabled = true;
+      tableRows($('months'), [], 'k');
+      tableRows($('plats'), [], 'k');
+      $('preview').innerHTML = '<tr><td colspan="7" style="text-align:left;color:#8a9aa0">—</td></tr>';
+      return;
+    }
+    byCur.forEach(function (c) {
+      var rate = c.gross ? (c.fee / Math.abs(c.gross) * 100) : 0;
+      var box = document.createElement('div');
+      box.className = 'kpi';
+      box.innerHTML = '<p class="k">' + c.key + ' 실정산 · ' + c.count.toLocaleString('ko-KR') + '행</p>' +
+        '<p class="v">' + fmtShort(c.net, c.key) + '</p>' +
+        '<p class="s">총매출 ' + fmtShort(c.gross, c.key) + ' · 차감 ' + fmtShort(c.fee, c.key) + '</p>';
+      kp.appendChild(box);
+      c.rate = rate;
+    });
+
+    var main = byCur[0];
+    $('r-big').textContent = fmtShort(main.net, main.key);
+    $('r-sub').textContent = main.key + ' 기준 · ' + main.count.toLocaleString('ko-KR') + '행 · 총매출 ' +
+      fmtShort(main.gross, main.key) + (byCur.length > 1 ? ' (통화 ' + byCur.length + '종)' : '');
+    $('r-c1').textContent = ROWS.length.toLocaleString('ko-KR');
+    $('r-c2').textContent = fmtShort(main.gross, main.key);
+    $('r-c3').textContent = fmtShort(main.fee, main.key);
+    $('r-c4').textContent = (Math.round(main.rate * 10) / 10) + '%';
+
+    var months = groupSum(ROWS, function (r) { return r.month + '|' + r.currency; })
+      .map(function (g) { var p = g.key.split('|'); g.key = p[0] + ' ' + p[1]; g.currency = p[1]; return g; })
+      .sort(function (a, b) { return a.key < b.key ? 1 : -1; });
+    tableRows($('months'), months, 'month');
+    var plats = groupSum(ROWS, function (r) { return r.platform + '|' + r.currency; })
+      .map(function (g) { var p = g.key.split('|'); g.key = p[0]; g.currency = p[1]; return g; })
+      .sort(function (a, b) { return b.net - a.net; });
+    tableRows($('plats'), plats, 'platform');
+
+    var pv = $('preview');
+    pv.innerHTML = '';
+    ROWS.slice(0, 30).forEach(function (r) {
+      var tr = document.createElement('tr');
+      [r.date || '—', r.platform, r.title || '—', r.currency,
+       fmt(r.gross, r.currency), fmt(r.fee, r.currency), fmt(r.net, r.currency)].forEach(function (v, i) {
+        var td = document.createElement('td');
+        td.textContent = v;
+        if (i === 2) { td.style.whiteSpace = 'normal'; td.style.maxWidth = '260px'; td.style.textAlign = 'left'; }
+        if (i === 6 && r.net < 0) td.className = 'neg';
+        tr.appendChild(td);
+      });
+      pv.appendChild(tr);
+    });
+
+    // 경고
+    var wl = $('warns');
+    wl.innerHTML = '';
+    var warns = [];
+    if (info.missingDate) warns.push('날짜를 해석하지 못한 행이 ' + info.missingDate + '개 있습니다. 날짜 열을 확인하거나 원본 형식을 보세요.');
+    if (info.neg) warns.push('실정산이 음수인 행이 ' + info.neg + '개 있습니다(환불·취소 추정). 그대로 합산했습니다.');
+    if (info.noAmount) warns.push('금액을 읽지 못해 뺀 행이 ' + info.noAmount + '개 있습니다.');
+    if (info.dupOrder) warns.push('같은 주문번호가 여러 번 나옵니다(' + info.dupOrder + '건). 수수료 상세 파일을 넣었다면 주문이 중복될 수 있습니다.');
+    if (byCur.length > 1) warns.push('통화가 ' + byCur.length + '종입니다. 통화별로 따로 계산했고, 합계는 합치지 않았습니다.');
+    SOURCES.forEach(function (s) { if (s.error) warns.push(s.name + ': ' + s.error); });
+    warns.forEach(function (w) {
+      var li = document.createElement('li');
+      li.textContent = w;
+      wl.appendChild(li);
+    });
+
+    LAST.csv = makeCsv();
+    LAST.summary = makeSummary(months, plats);
+    $('dl').disabled = false;
+    $('dls').disabled = false;
+  }
+
+  function esc(v) {
+    var s = v === null || v === undefined ? '' : String(v);
+    if (/[",\n]/.test(s)) return '"' + s.replace(/"/g, '""') + '"';
+    return s;
+  }
+
+  function makeCsv() {
+    var head = ['날짜', '플랫폼', '파일', '상품/적요', '주문번호', '통화', '매출(총매출·수수료 포함)', '차감(수수료 등)', '실정산(입금)'];
+    var lines = [head.map(esc).join(',')];
+    ROWS.slice().sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; })
+      .forEach(function (r) {
+        lines.push([r.date, r.platform, r.file, r.title, r.order, r.currency,
+          Math.round(r.gross), Math.round(r.fee), Math.round(r.net)].map(esc).join(','));
+      });
+    return lines.join('\r\n');
+  }
+
+  function makeSummary(months, plats) {
+    var lines = ['구분,기간/플랫폼,통화,건수,매출(총매출),차감(수수료 등),실정산(입금)'];
+    months.slice().reverse().forEach(function (g) {
+      lines.push(['월별', g.key, g.currency, g.count, Math.round(g.gross), Math.round(g.fee), Math.round(g.net)].map(esc).join(','));
+    });
+    plats.forEach(function (g) {
+      lines.push(['플랫폼별', g.key, g.currency, g.count, Math.round(g.gross), Math.round(g.fee), Math.round(g.net)].map(esc).join(','));
+    });
+    return lines.join('\r\n');
+  }
+
+  function download(text, name) {
+    var blob = new Blob(['\uFEFF' + text], { type: 'text/csv;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+  }
+
+  function addTexts(list) {
+    list.forEach(function (item) {
+      var src = { name: item.name, text: item.text, headerIndex: null, map: null, rows: null };
+      SOURCES.push(src);
+      prepare(src);
+    });
+    renderFiles();
+    renderMapping();
+    recompute();
+  }
+
+  function addFiles(files) {
+    var arr = Array.prototype.slice.call(files);
+    if (!arr.length) return;
+    var pending = arr.length, got = [];
+    arr.forEach(function (f, idx) {
+      var fr = new FileReader();
+      fr.onload = function () {
+        got[idx] = { name: f.name, text: decode(fr.result) };
+        pending--;
+        if (pending === 0) addTexts(got.filter(Boolean));
+      };
+      fr.onerror = function () {
+        pending--;
+        $('err').textContent = '파일을 읽지 못했습니다: ' + f.name;
+        $('err').className = 'err show';
+        if (pending === 0) addTexts(got.filter(Boolean));
+      };
+      fr.readAsArrayBuffer(f);
+    });
+  }
+
+  // ---------------------------------------------------------------- 샘플 데이터
+  var SAMPLE = [
+    {
+      name: '스마트스토어_건별정산내역_2026-11.csv',
+      text: '스마트스토어센터 > 정산관리 > 건별 정산내역\n조회기간: 2026-11-01 ~ 2026-11-30 (결제일 기준)\n상품주문번호,정산완료일,상품명,결제금액,결제수수료,매출연동수수료,정산예정금액\n2026110100011,2026-11-05,"무선 청소기 PRO",129000,2580,2580,123840\n2026110100012,2026-11-06,"스테인리스 텀블러 2P",39800,796,796,38208\n2026110200013,2026-11-10,"캠핑 랜턴 세트",87000,1740,1740,83520\n2026111500014,2026-11-20,"무선 청소기 PRO",129000,2580,2580,123840\n2026112000015,2026-11-27,"헤어 드라이어",69000,1380,1380,66240\n2026112200016,2026-11-28,"반품 - 텀블러 2P",-39800,-796,-796,-38208\n'
+    },
+    {
+      name: '쿠팡_정산서_2026-11.tsv',
+      text: '정산일자\t주문번호\t상품명\t판매금액\t판매수수료\t정산금액\r\n2026-11-07\t1234567890\t주방 수납장 3단\t89000\t9790\t79210\r\n2026-11-07\t1234567891\t원목 도마 세트\t32000\t3520\t28480\r\n2026-11-14\t1234567892\t주방 수납장 3단\t89000\t9790\t79210\r\n2026-11-21\t1234567893\t실리콘 조리도구 5종\t24900\t2739\t22161\r\n2026-11-28\t1234567894\t원목 도마 세트\t32000\t3520\t28480\r\n'
+    },
+    {
+      name: 'stripe_payouts_2026-11.csv',
+      text: 'id,created (UTC),description,amount,fee,net,currency\nch_2026111,2026-11-09,"Pro template sale",2900,114,2786,USD\nch_2026112,2026-11-12,"Bundle sale",7900,309,7591,USD\nch_2026113,2026-11-21,"Refund - Pro template",-2900,-114,-2786,USD\nch_2026114,2026-11-25,"Pro template sale",2900,114,2786,USD\n'
+    }
+  ];
+
+  // ---------------------------------------------------------------- 이벤트
+  var drop = $('drop');
+  ['dragenter', 'dragover'].forEach(function (ev) {
+    drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.add('drag'); });
+  });
+  ['dragleave', 'drop'].forEach(function (ev) {
+    drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.remove('drag'); });
+  });
+  drop.addEventListener('drop', function (e) {
+    if (e.dataTransfer && e.dataTransfer.files) addFiles(e.dataTransfer.files);
+  });
+  $('file').addEventListener('change', function (e) {
+    addFiles(e.target.files);
+    e.target.value = '';
+  });
+  $('sample').addEventListener('click', function () { addTexts(SAMPLE); });
+  $('reset').addEventListener('click', function () {
+    SOURCES.length = 0; ROWS.length = 0;
+    LAST.csv = ''; LAST.summary = '';
+    renderFiles(); renderMapping(); recompute();
+  });
+  $('dl').addEventListener('click', function () {
+    if (!LAST.csv) return;
+    download(LAST.csv, '정산통합_' + new Date().toISOString().slice(0, 10) + '.csv');
+  });
+  $('dls').addEventListener('click', function () {
+    if (!LAST.summary) return;
+    download(LAST.summary, '정산요약_' + new Date().toISOString().slice(0, 10) + '.csv');
+  });
+
+  renderFiles();
+  renderMapping();
+  recompute();
+})();
+</script>

@@ -234,3 +234,56 @@ details.more-rows summary{cursor:pointer;font-size:13.5px;font-weight:600;color:
 /* 그룹 라벨 (진단기 폼) */
 .panel .grp{font-size:12.5px;font-weight:700;color:var(--brand);letter-spacing:.01em;margin:22px 0 2px;padding-top:14px;border-top:1px dashed var(--line)}
 .panel .grp:first-of-type{margin-top:6px;padding-top:0;border-top:0}
+
+/* ---------------------------------------------------------------- 자가진단 체크리스트 */
+.checklist{display:flex;flex-direction:column;gap:8px;margin:4px 0 6px}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:0;padding:10px 12px;border:1px solid var(--line);
+  border-radius:10px;background:#fcfdfd;cursor:pointer;font-weight:400}
+.chk:hover{border-color:#b8cdc9}
+.chk input{margin:3px 0 0;width:17px;height:17px;accent-color:var(--brand);flex:0 0 auto}
+.chk-body{display:flex;flex-direction:column;gap:3px;font-size:13.5px;margin:0}
+.chk-body strong{font-size:13.5px;font-weight:700}
+.chk-ask{color:#3a4a50;font-size:12.5px;line-height:1.5}
+.chk-basis{color:var(--muted);font-size:11.5px;line-height:1.45}
+.chk input:checked ~ .chk-body strong{color:var(--brand-dark)}
+.chk input:checked ~ .chk-body .chk-basis{color:#8aa9a4}
+
+/* ---------------------------------------------------------------- 정산 CSV 통합 변환기 */
+.dropzone{display:block;border:2px dashed #b6c9c6;border-radius:12px;background:#f7fbfa;
+  padding:22px 18px;text-align:center;cursor:pointer;transition:background .15s,border-color .15s}
+.dropzone:hover,.dropzone.drag{border-color:var(--brand);background:var(--brand-soft)}
+.dropzone input{position:absolute;opacity:0;width:1px;height:1px}
+.dropzone strong{display:block;font-size:15px;margin-bottom:4px}
+.dropzone span{display:block;font-size:12.5px;color:var(--muted);line-height:1.55}
+.filelist{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.filelist li{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  font-size:13px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.filelist .fname{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.filelist .fmeta{color:var(--muted);font-size:11.5px;white-space:nowrap}
+.filelist button{border:0;background:none;color:#b42318;font-family:inherit;font-size:12px;cursor:pointer;padding:2px 4px}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0;align-items:center}
+.btn-primary{background:var(--brand);color:#fff;border:1px solid var(--brand);padding:11px 16px;
+  border-radius:9px;font-weight:700;font-family:inherit;font-size:14px;cursor:pointer}
+.btn-primary:hover{background:var(--brand-dark);border-color:var(--brand-dark)}
+.btn-primary:disabled{opacity:.45;cursor:not-allowed}
+.btn-ghost{background:#fff;border:1px solid var(--line-strong);color:var(--ink);padding:10px 14px;
+  border-radius:9px;font-weight:700;font-family:inherit;font-size:13.5px;cursor:pointer}
+.btn-ghost:hover{background:#f1f4f5}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:10px;margin:16px 0 4px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .k{font-size:12px;color:var(--muted);margin:0 0 4px}
+.kpi .v{font-size:18px;font-weight:800;margin:0;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.kpi .s{font-size:11.5px;color:var(--muted);margin:3px 0 0}
+.map-table td{padding:6px 8px}
+.map-table td select{padding:6px 7px;font-size:12.5px;min-width:118px}
+.warnlist{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:5px;font-size:12.5px;color:#8a5a00}
+.warnlist li{padding-left:16px;position:relative;line-height:1.5}
+.warnlist li:before{content:"!";position:absolute;left:0;top:0;font-weight:800}
+.pill{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark)}
+.pill.ok{background:#e7f5ee;color:#0b6b3a}
+.pill.warn{background:#fdf3e3;color:#8a5a00}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px}
+@media (min-width:1040px){
+  .nav a{font-size:11.5px;padding:6px 5px}
+}
