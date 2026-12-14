@@ -1,6 +1,6 @@
 # 생활 계산기 (tools.hrhw-lv.com)
 
-직장인·자영업자·세입자를 위한 무료 계산기·진단기 37종을 정적 HTML로 제공하는 사이트입니다.
+직장인·자영업자·세입자를 위한 무료 계산기·진단기 39종을 정적 HTML로 제공하는 사이트입니다.
 
 ## 구성
 - `/` — 계산기 허브
@@ -29,6 +29,8 @@
 - `/calculators/commercial-keymoney-2027.html` — 상가 권리금 회수 6개월 타임라인·원상복구 감가 판독 (임대차보호법 제10조의4, 3년 시효)
 - `/calculators/family-loan-gift-tax-2027.html` — 가족 간 차용증 적정이자 4.6%·무이자 한도·증여세 판별 (원천징수 27.5%, 혼인·출산 공제 1.5억)
 - `/calculators/severance-irp-unemployment-2027.html` — 퇴직금 재계산(통상임금 vs 평균임금)·IRP 퇴직소득세·2027 구직급여 판별
+- `/calculators/seller-tax-audit-2027.html` — 셀러 적격증빙 2%·접대비 3만원/20만원·해명안내문 손익·업무용승용차 한도 판독 (소득세법 §81의6, 국기법 §48②)
+- `/calculators/traffic-industrial-claim-2027.html` — 교통사고 합의금·산재 휴업급여 유불리 판독 (자보 표준약관, 호프만 240, 산재급여 공제 순서)
 - `/contact.html`, `/terms.html`, `/disclaimer.html`, `/privacy.html`, `/about.html` — 문의·약관·면책·개인정보·소개
 - `/assets/og/` — 페이지별 1200×630 공유 이미지(og:image)
 - `/assets/style.css`, `/assets/calc.js` — 공용 스타일과 계산 도우미(주휴수당 `CALC.weeklyHoliday`, 연말정산 `CALC.yearEndTax` 포함)
