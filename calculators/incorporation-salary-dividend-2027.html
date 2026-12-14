@@ -1,0 +1,1339 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1인 사업자 vs 법인전환 세후 실수령 판독기 (2027) — 대표 급여·배당·건보료</title>
+<meta name="description" content="연 이익으로 개인사업자와 법인의 세후 총부담을 비교해 법인전환 손익분기(대표 급여 3,600만원 기준 3,700만원)를 계산합니다. 대표 급여는 법인 손금·근로소득·4대보험 세 곳에서 동시에 움직이고, 배당은 2,000만원 이하 15.4% 원천징수와 초과분 종합과세·배당가산 11%(2027-01-01 지급분)로 갈립니다. 직장가입자 보수외소득 2,000만원 초과분 건보료, 성실신고확인대상 법인의 2억 이하 20% 함정(법인세법 §55①2호), 업무용승용차 한도(2026년 800만원 → 2027년 예정 전기·수소 1,000만·그 밖 700만)를 함께 판정합니다.">
+<link rel="canonical" href="https://tools.hrhw-lv.com/calculators/incorporation-salary-dividend-2027.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-9571680296345219">
+<meta name="google-site-verification" content="rdKUUbniwfz6T7Qu24JqPL7slPKa-SV8PjS1WD-lwNM">
+<meta name="theme-color" content="#0f766e">
+<meta name="keywords" content="법인전환 손익분기, 1인 사업자 법인 전환, 대표자 급여 배당, 배당 2000만원 15.4%, 배당가산 11%, Gross-up 2027, 보수외소득 월액보험료, 성실신고확인대상 법인 20%, 법인세법 55조, 업무용승용차 800만원 700만원 1000만원, 건보 7.19% 장기요양 13.90%, 국민연금 10%">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="생활 계산기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="1인 사업자 vs 법인전환 — 이익 3,700만원이 분기점 (2027)">
+<meta property="og:description" content="이익 1억이면 법인이 797만원 유리하지만, 3,000만원이면 법인이 230만원 더 냅니다. 대표 급여 0원은 배당 전액에 건보료가 붙어 459만원 더 내는 선택입니다.">
+<meta property="og:url" content="https://tools.hrhw-lv.com/calculators/incorporation-salary-dividend-2027.html">
+<meta property="og:image" content="https://tools.hrhw-lv.com/assets/og/incorporation-salary-dividend-2027.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="1인 사업자 vs 법인전환 세후 실수령 판독기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="법인전환, 매출이 아니라 이익으로 보세요">
+<meta name="twitter:description" content="분기점 3,700만원. 배당 2,000만원 이하만 15.4%, 초과분은 종합과세에 11% 가산. 성실신고 법인은 2억 이하도 20%.">
+<meta name="twitter:image" content="https://tools.hrhw-lv.com/assets/og/incorporation-salary-dividend-2027.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css?v=20261214c">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9571680296345219" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "1인 사업자 vs 법인전환 세후 실수령 판독기",
+    "url": "https://tools.hrhw-lv.com/calculators/incorporation-salary-dividend-2027.html",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "모든 웹 브라우저",
+    "inLanguage": "ko",
+    "description": "연 이익으로 개인사업자와 법인의 세후 총부담을 비교해 법인전환 손익분기(대표 급여 3,600만원 기준 3,700만원)를 계산합니다. 대표 급여는 법인 손금·근로소득·4대보험 세 곳에서 동시에 움직이고, 배당은 2,000만원 이하 15.4% 원천징수와 초과분 종합과세·배당가산 11%(2027-01-01 지급분)로 갈립니다. 직장가입자 보수외소득 2,000만원 초과분 건보료, 성실신고확인대상 법인의 2억 이하 20% 함정(법인세법 §55①2호), 업무용승용차 한도(2026년 800만원 → 2027년 예정 전기·수소 1,000만·그 밖 700만)를 함께 판정합니다.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "KRW"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "생활 계산기",
+      "url": "https://tools.hrhw-lv.com/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "홈",
+        "item": "https://tools.hrhw-lv.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "1인 사업자 vs 법인전환 판독",
+        "item": "https://tools.hrhw-lv.com/calculators/incorporation-salary-dividend-2027.html"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Question",
+        "name": "매출이 얼마면 법인으로 바꿔야 하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "매출이 아니라 이익입니다. 대표 급여 3,600만원 기준으로 이익 3,700만원이 분기점이고, 6,000만원 이상이면 대체로 유리합니다. 매출 5억이라도 이익이 3,000만원이면 전환은 손해입니다."
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Question",
+        "name": "법인세가 9%라고 들었는데요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "2026-01-01 이후 개시 사업연도부터 2억원 이하 10%입니다(2025-12-23 개정, 법률 제21217호). 2027년에도 그대로이고, 2026-12-02 통과한 법인세법 개정안에도 세율 조문(§55) 개정은 없습니다."
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Question",
+        "name": "대표 급여는 얼마가 적당한가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "세금만 보면 2,400만~4,800만원 구간 차이가 27만원입니다. 월 300만원(연 3,600만원)을 기본값으로 두고 퇴직금·4대보험·신용을 함께 보세요. 7,000만원과 1억 2,000만원은 근로소득세액공제 한도가 크게 떨어지는 지점이라 그 근처는 피하는 편이 좋습니다."
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Question",
+        "name": "급여 0원으로 두고 배당만 받으면 안 되나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "대표가 지역가입자가 되어 배당 전액에 건보료가 붙습니다. 이익 2억 기준으로 급여 0원의 총부담은 71,286,980원으로, 2,400만원(66,694,147원)보다 연 459만원 더 냅니다. 근로소득공제·근로소득세액공제도 받지 못합니다."
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Question",
+        "name": "배당은 2,000만원까지 15.4%인가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "2,000만원 이하가 15.4%(지방세 포함)입니다. 초과분은 종합과세되고 2027-01-01 이후 지급분에는 배당가산 11%가 붙습니다. 가산액은 배당세액공제로 돌려받지만, 다른 소득이 많을수록 한계세율이 높아집니다."
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Question",
+        "name": "1인 법인도 고배당 분리과세를 쓸 수 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "아닙니다. 조특법 제104조의27은 주권상장법인(코넥스 제외) 요건입니다. 비상장 1인 법인의 배당은 15.4%(2,000만원 이하) 또는 종합과세입니다."
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Question",
+        "name": "건보료율이 2027년에 오르나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "7.19%로 동결입니다. 오르는 것은 장기요양보험료로, 건보료의 13.14%에서 13.90%가 됩니다. 국민연금은 9.5%에서 10.0%로 오르고, 지역가입자는 인상분을 전액 본인이 부담합니다."
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Question",
+        "name": "성실신고 대상이면 법인전환이 불리한가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "임대업 등으로 성실신고확인대상이었다면 전환 후 3년간 법인도 확인서 제출 의무를 지고, 2억 이하에도 20%가 적용됩니다. 이익 1억 6,000만원 과세표준 기준으로 법인세가 17,606,590원 늘고, 총부담은 10,507,819원 늘어납니다."
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Question",
+        "name": "배우자를 피부양자로 두려면 어떻게 해야 하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "모든 소득 합계 2,000만원 이하 + 사업소득 없음(사업자등록이 없으면 500만원까지 예외) + 재산세 과세표준 5.4억원 이하(또는 9억 이하이면서 소득 1,000만원 이하)입니다. 기혼자는 부부 모두 충족해야 하고, 주택임대소득은 예외가 없습니다."
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Question",
+        "name": "업무용승용차 한도는 2027년에 어떻게 바뀌나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "2026-12-02 국회를 통과한 개정안(의안 2223414·2223415)은 전기·수소를 1,000만원으로 올리고 그 밖의 차를 700만원으로 내립니다. 2026-12-14 현재 공포 전이라 2026년 귀속에는 800만원이 그대로 적용되고, 공포·시행되면 2027-01-01 이후 개시 과세기간부터 적용됩니다."
+        }
+      }
+    ]
+  }
+]
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../">
+      <span class="brand-mark" aria-hidden="true">계</span>
+      <span class="brand-text">생활 계산기</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      
+      
+      <a href="../">홈</a>
+      <a href="../calculators/salary.html">실수령액</a>
+      <a href="../calculators/weekly-holiday.html">주휴수당</a>
+      <a href="../calculators/year-end-tax.html">연말정산</a>
+      <a href="../calculators/year-end-tax-2026.html">놓친공제</a>
+      <a href="../calculators/labor-inspection-check-2026.html">노무점검</a>
+      <a href="../calculators/settlement-csv-merge-2026.html">정산CSV</a>
+      <a href="../calculators/severance.html">퇴직금</a>
+      <a href="../calculators/unemployment.html">실업급여</a>
+      <a href="../calculators/withholding-33.html">3.3%</a>
+      <a href="../calculators/vat-margin.html">부가세</a>
+      <a href="../calculators/simplified-vat.html">간이과세</a>
+      <a href="../calculators/loan.html">대출이자</a>
+      <a href="../calculators/rent-conversion.html">전월세</a>
+      <a href="../calculators/voucher-25-2026.html">바우처</a>
+      <a href="../calculators/live-commerce-refund-2026.html">라방 환불</a>
+      <a href="../calculators/privacy-leak-emergency-2026.html">유출대응</a>
+      <a href="../calculators/condensation-mold-notice-2026.html">결로</a>
+      <a href="../calculators/pt-gifticon-refund-2026.html">PT환급</a>
+      <a href="../calculators/law-changes-dec-2026.html">법개정</a>
+      <a href="../calculators/mobile-id-forgery-check-2026.html">신분증</a>
+      <a href="../calculators/concert-view-refund-2026.html">공연</a>
+      <a href="../calculators/ai-ad-job-ad-check-2026.html">AI광고</a>
+      <a href="../calculators/withholding-22.html">2.2%</a>
+      <a href="../calculators/seller-listing-check-2026.html">상품명</a>
+      <a href="../calculators/used-trade-claim-2026.html">중고거래</a>
+      <a href="../calculators/ad-copy-risk-2026.html">광고문구</a>
+      <a href="../calculators/leasehold-registration-order-2027.html">임차권등기</a>
+      <a href="../calculators/lease-dispute-check-2027.html">임대차분쟁</a>
+      <a href="../calculators/policy-fund-fit-2027.html">정책자금</a>
+      <a href="../calculators/card-refund-check-2026.html">카드환불</a>
+      <a href="../calculators/debt-relief-fit-2027.html">채무조정</a>
+      <a href="../calculators/flight-delay-claim-2026.html">항공보상</a>
+      <a href="../calculators/silson5-refinance-2027.html">실손전환</a>
+      <a href="../calculators/academy-refund-edu-tax-2027.html">학원환불</a>
+      <a href="../calculators/commercial-keymoney-2027.html">권리금</a>
+      <a href="../calculators/family-loan-gift-tax-2027.html">가족차용</a>
+      <a href="../calculators/severance-irp-unemployment-2027.html">퇴직IRP</a>
+    
+      <a href="../calculators/seller-tax-audit-2027.html">셀러증빙</a>
+      <a href="../calculators/traffic-industrial-claim-2027.html">교통산재</a>
+      <a href="../calculators/incorporation-salary-dividend-2027.html" aria-current="page">법인전환</a>
+      <a href="../calculators/freelance-receivables-claim-2027.html">외주미수</a>
+    
+    
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="calc-hero">
+  <div class="wrap">
+    <p class="crumb"><a href="../">홈</a> › 1인 사업자 vs 법인전환 판독</p>
+    <h1>같은 이익 2억,<br>법인이 1,519만원 남습니다</h1>
+    <p>1인 사업자가 법인으로 바꿀지 결정하는 숫자는 <strong>매출이 아니라 이익</strong>입니다. 2027년 기준으로 이익 3,700만원이 분기점이고, 6,000만원을 넘으면 대체로 법인이 유리합니다. 그런데 같은 돈을 <strong>배당으로 받느냐 급여로 받느냐</strong>에 따라 1,000만원 가까이 갈립니다. 급여는 법인 손금이 되고 대표 근로소득이 되며, 4대보험을 노사가 나눠 냅니다. 배당은 금융소득 합계 2,000만원 이하만 15.4%로 끝나고 초과분은 종합과세에 <strong>배당가산 11%</strong>가 붙습니다.</p>
+    <p>이 페이지는 세 가지를 숫자로 판정합니다. ① 이익 규모에서 전환이 남는지 ② 급여와 배당을 어떻게 섞을 때 총부담이 가장 낮은지(건보 <strong>보수외소득 2,000만원</strong> 초과분 포함) ③ 성실신고확인대상 법인이 되어 <strong>2억원 이하에도 20%</strong>가 붙는 함정에 걸리는지.</p>
+    <p style="overflow-wrap:anywhere"><strong>기준일 2026년 12월 14일</strong> · 법인세법 [법률 제21217호, 2026-01-01 이후 개시 사업연도] §55① · 소득세법 [법률 제21221호, 시행 2026-07-01] §17③·§47①·§50①·§55①·§59① · 법인세법 §27의2·§60조의2 · 소득세법 §33의2 · 국민건강보험법 시행령 §44① · 노인장기요양보험법 §9 · 국민연금법·보건복지부 고시(2026.7.1~2027.6.30) · 개정안 의안 2223414·2223415·2223413·2223419(2026-12-02 가결, 2026-12-11 정부 이송, 공포 전)</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="callout" style="background:#fffdf5;border:1px solid #eddcb8;border-left:3px solid #d97706;border-radius:8px;padding:14px 16px;margin:16px 0">
+    <p style="font-weight:700;margin:0 0 6px">2026-12-14 확인 — 숫자부터</p>
+    <p style="margin:0">① 법인세는 <strong>9%가 아니라 10%</strong>부터입니다(2억 이하). 2025-12-23 개정으로 2026-01-01 이후 개시 사업연도부터 1%p씩 올랐습니다. ② 배당은 <strong>금융소득 합계 2,000만원 이하만 15.4%</strong>로 끝나고, 초과분은 종합과세에 <strong>배당가산 11%</strong>가 붙습니다. ③ 대표 급여 <strong>0원</strong>은 지역가입자가 되어 배당 전액에 건보료가 붙습니다 — 이익 2억에서 2,400만원보다 <strong>459만원</strong> 더 냅니다.</p>
+  </div>
+
+  <div class="calc-wrap">
+    <section class="panel" aria-labelledby="pf-title">
+      <h2 id="pf-title"><span class="dot" aria-hidden="true"></span>① 개인 vs 법인 — 이익으로 보는 분기점</h2>
+
+      <p class="grp">법인은 대표 급여를 손금에 넣고, 남은 이익을 전액 배당한다고 가정합니다</p>
+
+      <div class="field">
+        <label for="pf-profit">연 이익(매출 − 경비)</label>
+        <div class="input-row">
+          <input type="text" id="pf-profit" inputmode="numeric" value="100,000,000" autocomplete="off">
+          <span class="suffix">원</span>
+        </div>
+        <span class="hint">매출이 아닙니다. 재고·원가·광고비·외주비를 뺀 <strong>영업이익</strong>을 넣으세요. 매출 5억이라도 이익이 3,000만원이면 전환은 손해입니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="pf-salary">법인 대표 급여(연)</label>
+        <div class="input-row">
+          <input type="text" id="pf-salary" inputmode="numeric" value="36,000,000" autocomplete="off">
+          <span class="suffix">원</span>
+        </div>
+        <span class="hint">기본값 월 300만원입니다. 급여가 <strong>0원</strong>이면 대표는 지역가입자가 되어 배당 전액에 건보료가 붙고, 급여를 올리면 4대보험이 노사 양쪽에 붙습니다. 어느 쪽도 공짜가 아닙니다.</span>
+      </div>
+
+      <p class="err" id="pf-err" role="alert"></p>
+      <p class="notice">입력값은 서버로 전송되지 않고 이 화면에서만 계산됩니다.</p>
+    </section>
+
+    <section aria-labelledby="pf-result-title">
+      <div class="result">
+        <p class="label" id="pf-result-title">유지비까지 넣은 차이</p>
+        <p class="big" id="pf-main">7,997,007원</p>
+        <p class="sub" id="pf-sub">법인이 7,997,007원 유리합니다. 유지비(개인 150만·법인 300만)를 넣은 금액이고, 세금·보험만 보면 9,497,007원 차이입니다.</p>
+        <div class="result-grid">
+          <div class="cell"><p class="k">개인 총부담</p><p class="v" id="pf-g1" style="font-size:15px">35,414,320원</p></div>
+          <div class="cell"><p class="k">법인 총부담</p><p class="v" id="pf-g2" style="font-size:15px">27,417,313원</p></div>
+          <div class="cell"><p class="k">세금·보험만</p><p class="v" id="pf-g3" style="font-size:15px">9,497,007원</p></div>
+          <div class="cell"><p class="k">분기점</p><p class="v" id="pf-g4" style="font-size:15px">3,700만원</p></div>
+        </div>
+      </div>
+      <p class="notice" id="pf-note">법인 쪽 숫자는 <strong>대표 급여를 손금에 넣고 남은 이익을 전액 배당</strong>한 경우입니다. 배당을 유보하면 법인세만 남아 차이가 더 벌어집니다.</p>
+      <ul class="warnlist" id="pf-warn"></ul>
+      <div class="panel" style="margin-top:14px">
+        <p style="font-weight:700;margin:0 0 6px">계산 근거</p>
+        <div class="table-scroll">
+          <table class="data" style="font-size:12.5px;white-space:normal;word-break:keep-all">
+            <tbody>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">세전 이익</td><td style="white-space:normal;text-align:left;vertical-align:top" id="pf-b1">100,000,000원 (매출−경비, 급여 36,000,000원 차감 전)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">개인 소득세</td><td style="white-space:normal;text-align:left;vertical-align:top" id="pf-b2">17,816,920원 (산출 16,267,200 − 공제, 지방 포함)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">개인 건보·연금</td><td style="white-space:normal;text-align:left;vertical-align:top" id="pf-b3">7,189,992 + 999,408 + 연금 7,908,000 = 16,097,400원</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">법인세</td><td style="white-space:normal;text-align:left;vertical-align:top" id="pf-b4">6,606,589원 (과표 60,059,907 × 10% + 지방)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">법인 보험료</td><td style="white-space:normal;text-align:left;vertical-align:top" id="pf-b5">5,687,816원 건보·요양 + 4대보험 4,590,000원</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">대표 세금</td><td style="white-space:normal;text-align:left;vertical-align:top" id="pf-b6">7,532,908원 (근로+배당 종합 4,452,908 + 원천 3,080,000)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">총부담</td><td style="white-space:normal;text-align:left;vertical-align:top" id="pf-b7">개인 35,414,320 · 법인 27,417,313 → 법인 +7,997,007원</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">분기점</td><td style="white-space:normal;text-align:left;vertical-align:top" id="pf-b8">분기점 3,700만원 — 3,690만원까지 개인 유리, 3,700만원부터 법인 유리</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="calc-wrap">
+    <section class="panel" aria-labelledby="mx-title">
+      <h2 id="mx-title"><span class="dot" aria-hidden="true"></span>② 급여 vs 배당 — 세 곳에서 동시에 움직입니다</h2>
+
+      <p class="grp">급여 1,000만원은 법인 손금·대표 소득·4대보험 세 곳을 함께 바꿉니다</p>
+
+      <div class="field">
+        <label for="mx-profit">연 이익(영업이익)</label>
+        <div class="input-row">
+          <input type="text" id="mx-profit" inputmode="numeric" value="200,000,000" autocomplete="off">
+          <span class="suffix">원</span>
+        </div>
+        <span class="hint">급여를 뺀 뒤 남은 이익을 전액 배당하는 구조입니다. 배당을 못 하는 해(이익잉여금 부족)에는 급여가 유일한 인출 통로가 됩니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="mx-salary">대표 급여(연)</label>
+        <div class="input-row">
+          <input type="text" id="mx-salary" inputmode="numeric" value="36,000,000" autocomplete="off">
+          <span class="suffix">원</span>
+        </div>
+        <span class="hint">이익 2억 기준으로 세금만 보면 2,400만원이 최저(66,694,147원)이고 3,600만원은 66,747,319원입니다. 차이가 5만원이라 <strong>퇴직금·4대보험·신용</strong>을 함께 보고 정하는 게 맞습니다.</span>
+      </div>
+
+      <p class="err" id="mx-err" role="alert"></p>
+      <p class="notice">입력값은 서버로 전송되지 않고 이 화면에서만 계산됩니다.</p>
+    </section>
+
+    <section aria-labelledby="mx-result-title">
+      <div class="result">
+        <p class="label" id="mx-result-title">법인 총부담(급여 + 배당)</p>
+        <p class="big" id="mx-main">66,747,319원</p>
+        <p class="sub" id="mx-sub">배당 20,000,000원은 15.4%로 종결되고, 초과 122,453,318원은 종합과세에 배당가산 13,469,864원이 붙습니다.</p>
+        <div class="result-grid">
+          <div class="cell"><p class="k">법인세+지방</p><p class="v" id="mx-g1" style="font-size:15px">17,606,589원</p></div>
+          <div class="cell"><p class="k">배당가능이익</p><p class="v" id="mx-g2" style="font-size:15px">142,453,318원</p></div>
+          <div class="cell"><p class="k">대표 세금</p><p class="v" id="mx-g3" style="font-size:15px">31,574,339원</p></div>
+          <div class="cell"><p class="k">건보+요양</p><p class="v" id="mx-g4" style="font-size:15px">12,976,391원</p></div>
+        </div>
+      </div>
+      <p class="notice" id="mx-note">배당 <strong>2,000만원 이하</strong>는 원천징수로 종결되지만, <strong>초과분</strong>은 다음해 5월 종합소득세로 합산됩니다. 가산 11%는 돌려받는 세액공제이지만, 다른 소득이 많으면 한계세율이 높아집니다.</p>
+      <ul class="warnlist" id="mx-warn"></ul>
+      <div class="panel" style="margin-top:14px">
+        <p style="font-weight:700;margin:0 0 6px">인출 구조</p>
+        <div class="table-scroll">
+          <table class="data" style="font-size:12.5px;white-space:normal;word-break:keep-all">
+            <tbody>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">근로소득금액</td><td style="white-space:normal;text-align:left;vertical-align:top" id="mx-b1">25,350,000원 (급여 36,000,000 − 근로소득공제 10,650,000)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">법인 과세표준</td><td style="white-space:normal;text-align:left;vertical-align:top" id="mx-b2">160,059,907원 (이익 200,000,000 − 급여 − 법인부담 보험료 3,940,093)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">법인세+지방</td><td style="white-space:normal;text-align:left;vertical-align:top" id="mx-b3">17,606,589원 (법인세 16,005,990 + 지방 1,600,599)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">배당 2,000만 이하</td><td style="white-space:normal;text-align:left;vertical-align:top" id="mx-b4">20,000,000 × 15.4% = 3,080,000원 (종결)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">2,000만 초과분</td><td style="white-space:normal;text-align:left;vertical-align:top" id="mx-b5">122,453,318원 + 가산 11% 13,469,864원 → 종합과세</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">보수외 건보</td><td style="white-space:normal;text-align:left;vertical-align:top" id="mx-b6">8,804,393원 (초과배당 122,453,318 × 7.19%, 본인부담)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">대표 세금</td><td style="white-space:normal;text-align:left;vertical-align:top" id="mx-b7">31,574,339원 (결정세액 25,903,945 + 지방 2,590,394 + 원천 3,080,000)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">총부담</td><td style="white-space:normal;text-align:left;vertical-align:top" id="mx-b8">66,747,319원 (4대보험 4,590,000 + 건보·요양 12,976,391 + 법인세 17,606,589 + 대표 세금 31,574,339)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="calc-wrap">
+    <section class="panel" aria-labelledby="sf-title">
+      <h2 id="sf-title"><span class="dot" aria-hidden="true"></span>③ 성실신고 함정 — 2억 이하도 20%</h2>
+
+      <p class="grp">법인세법 §55①2호는 성실신고확인대상 법인에 10% 구간을 주지 않습니다</p>
+
+      <div class="field">
+        <label for="sf-profit">연 이익(법인)</label>
+        <div class="input-row">
+          <input type="text" id="sf-profit" inputmode="numeric" value="200,000,000" autocomplete="off">
+          <span class="suffix">원</span>
+        </div>
+        <span class="hint">법인 과세표준은 이익에서 대표 급여와 <strong>법인부담 보험료(사업주분)</strong>를 뺀 금액입니다. 2억원을 넘으면 20% 구간이 원래 적용되므로, 함정은 <strong>2억 이하</strong>에서만 생깁니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="sf-salary">대표 급여(연)</label>
+        <div class="input-row">
+          <input type="text" id="sf-salary" inputmode="numeric" value="36,000,000" autocomplete="off">
+          <span class="suffix">원</span>
+        </div>
+        <span class="hint">급여가 클수록 과세표준이 작아져 2억 아래로 내려갑니다. 함정 구간을 벗어나는 가장 빠른 방법이 급여 인상입니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="sf-on">성실신고확인대상 법인인가</label>
+        <select id="sf-on">
+          <option value="n" selected>해당 없음 — 10% 구간 적용</option>
+          <option value="y">해당 — 200억 이하 20% 단일세율</option>
+        </select>
+        <span class="hint">① 부동산임대업이 주된 사업이거나 이자·배당·임대소득이 매출의 50% 이상 + 상시근로자 5인 미만 + 지배주주 지분 50% 초과 ② 성실신고확인대상 개인사업자가 전환한 법인(3년간) — 둘 중 하나면 해당합니다(법인세법 §60조의2①).</span>
+      </div>
+
+      <p class="err" id="sf-err" role="alert"></p>
+      <p class="notice">입력값은 서버로 전송되지 않고 이 화면에서만 계산됩니다.</p>
+    </section>
+
+    <section aria-labelledby="sf-result-title">
+      <div class="result">
+        <p class="label" id="sf-result-title">법인세+지방 (선택한 상태)</p>
+        <p class="big" id="sf-main">17,606,589원</p>
+        <p class="sub" id="sf-sub">성실신고 대상이 아니면 2억원 이하 구간에 10%가 적용되어 법인세+지방이 17,606,589원입니다. 대상이 되면 20%로 17,606,590원 늘어납니다.</p>
+        <div class="result-grid">
+          <div class="cell"><p class="k">일반 법인세+지방</p><p class="v" id="sf-g1" style="font-size:15px">17,606,589원</p></div>
+          <div class="cell"><p class="k">성실신고 법인세</p><p class="v" id="sf-g2" style="font-size:15px">35,213,179원</p></div>
+          <div class="cell"><p class="k">총부담 차이</p><p class="v" id="sf-g3" style="font-size:15px">10,507,819원</p></div>
+          <div class="cell"><p class="k">적용 세율</p><p class="v" id="sf-g4" style="font-size:15px">10%</p></div>
+        </div>
+      </div>
+      <p class="notice" id="sf-note">개인사업자였을 때 성실신고 대상이었다면 전환 후 <strong>3년간</strong> 법인도 확인서 제출 의무를 집니다. 3년 뒤 10%로 돌아오지만, 그 3년의 차액이 전환 1회성 비용과 견줘야 합니다.</p>
+      <ul class="warnlist" id="sf-warn"></ul>
+      <div class="panel" style="margin-top:14px">
+        <p style="font-weight:700;margin:0 0 6px">비교</p>
+        <div class="table-scroll">
+          <table class="data" style="font-size:12.5px;white-space:normal;word-break:keep-all">
+            <tbody>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">법인 과세표준</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sf-b1">160,059,907원 (급여 36,000,000 + 법인부담 보험료 차감)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">일반 법인</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sf-b2">16,005,990 + 1,600,599 = 17,606,589원 (10%)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">성실신고 법인</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sf-b3">32,011,981 + 3,201,198 = 35,213,179원 (20%)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">차액</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sf-b4">17,606,590원 (법인세+지방 차액)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">총부담</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sf-b5">일반 66,747,319 · 성실신고 77,255,138원</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">3년 누적</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sf-b6">31,523,457원 (3년 누적, 요율·이익이 같다는 가정)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">과세표준 위치</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sf-b7">200,000,000원 이익 — 과세표준 160,059,907원은 2억 미만입니다</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">판정</td><td style="white-space:normal;text-align:left;vertical-align:top" id="sf-b8">전환 후 3년간 확인서 제출 의무 + 20% 세율 — 업종 기준(15억/7.5억/5억)부터 확인</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="calc-wrap">
+    <section class="panel" aria-labelledby="cr-title">
+      <h2 id="cr-title"><span class="dot" aria-hidden="true"></span>④ 업무용승용차 — 800만원이 700만원이 되는 날</h2>
+
+      <div class="field">
+        <label for="cr-kind">차량 구분</label>
+        <select id="cr-kind">
+          <option value="normal" selected>그 밖의 승용차(휘발유·경유·하이브리드)</option>
+          <option value="ev">전기·수소 승용차</option>
+        </select>
+        <span class="hint">2026년에는 차종 구분 없이 800만원입니다. 2027년 예정안은 전기·수소를 <strong>1,000만원</strong>으로 올리고 그 밖의 차를 <strong>700만원</strong>으로 내립니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="cr-year">과세기간</label>
+        <select id="cr-year">
+          <option value="2026" selected>2026년 — 800만원(시행 중)</option>
+          <option value="2027">2027년 — 전기·수소 1,000만원 / 그 밖의 차 700만원(공포 전)</option>
+        </select>
+        <span class="hint">2027년 값은 2026-12-02 국회를 통과한 개정안(의안 2223414 소득세법 §33의2, 의안 2223415 법인세법 §27의2)입니다. 2026-12-14 현재 <strong>공포 전</strong>이라 법률 호수와 부칙 시행일이 확정되지 않았습니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="cr-dep">감가상각비 또는 임차료 중 감가상각비 상당액</label>
+        <div class="input-row">
+          <input type="text" id="cr-dep" inputmode="numeric" value="12,000,000" autocomplete="off">
+          <span class="suffix">원</span>
+        </div>
+        <span class="hint">취득 차량은 5년 정액법 감가상각비(영 §78의3③), 리스·렌트는 임차료 중 감가상각비 상당액입니다. 한도를 넘는 금액은 <strong>다음 과세기간으로 이월</strong>됩니다(영 §78의3⑧).</span>
+      </div>
+
+      <div class="field">
+        <label for="cr-other">그 밖의 관련비용 — 유류비·보험료·수선비·자동차세·통행료</label>
+        <div class="input-row">
+          <input type="text" id="cr-other" inputmode="numeric" value="6,000,000" autocomplete="off">
+          <span class="suffix">원</span>
+        </div>
+        <span class="hint">업무사용비율만큼만 필요경비가 됩니다. 감가상각비 한도(800만원)에 걸리지 않습니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="cr-ratio">업무사용비율(%)</label>
+        <div class="input-row">
+          <input type="text" id="cr-ratio" inputmode="decimal" value="70" autocomplete="off">
+          <span class="suffix">%</span>
+        </div>
+        <span class="hint">운행기록부의 총 주행거리 중 업무용 거리 비율입니다(영 §78의3④). 출·퇴근 거리도 업무용에 들어갑니다.</span>
+      </div>
+
+      <div class="field">
+        <label for="cr-log">운행기록부 작성·보관</label>
+        <select id="cr-log">
+          <option value="y" selected>작성·보관함</option>
+          <option value="n">작성하지 않음</option>
+        </select>
+        <span class="hint">작성하지 않으면 관련비용 1,500만원 이하일 때 100%, 넘으면 <strong>1,500만원 ÷ 관련비용</strong>으로 보정됩니다(영 §78의3⑦). 비율을 다투는 것이 아니라 <strong>총액이 잘립니다</strong>.</span>
+      </div>
+
+      <p class="err" id="cr-err" role="alert"></p>
+      <p class="notice">입력값은 서버로 전송되지 않고 이 화면에서만 계산됩니다.</p>
+    </section>
+
+    <section aria-labelledby="cr-result-title">
+      <div class="result">
+        <p class="label" id="cr-result-title">필요경비 인정액</p>
+        <p class="big" id="cr-main">12,200,000원</p>
+        <p class="sub" id="cr-sub">감가상각 8,000,000원(한도) + 유류비 등 4,200,000원입니다. 한도를 넘은 400,000원은 다음 해로 이월됩니다.</p>
+        <div class="result-grid">
+          <div class="cell"><p class="k">적용 한도</p><p class="v" id="cr-g1" style="font-size:15px">8,000,000원</p></div>
+          <div class="cell"><p class="k">업무사용비율</p><p class="v" id="cr-g2" style="font-size:15px">70%</p></div>
+          <div class="cell"><p class="k">이월액</p><p class="v" id="cr-g3" style="font-size:15px">400,000원</p></div>
+          <div class="cell"><p class="k">영구 불산입</p><p class="v" id="cr-g4" style="font-size:15px">5,400,000원</p></div>
+        </div>
+      </div>
+      <p class="notice" id="cr-note">이월액과 영구 불산입은 다릅니다. <strong>한도 초과</strong>는 내년으로 넘어가지만, <strong>업무와 무관한 부분</strong>은 영원히 경비가 아닙니다.</p>
+      <ul class="warnlist" id="cr-warn"></ul>
+      <div class="panel" style="margin-top:14px">
+        <p style="font-weight:700;margin:0 0 6px">계산 근거</p>
+        <div class="table-scroll">
+          <table class="data" style="font-size:12.5px;white-space:normal;word-break:keep-all">
+            <tbody>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">적용 한도</td><td style="white-space:normal;text-align:left;vertical-align:top" id="cr-b1">8,000,000원 (2026년 시행 중 · 그 밖의 승용차)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">업무사용비율</td><td style="white-space:normal;text-align:left;vertical-align:top" id="cr-b2">70% — 운행기록부 기준</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">감가상각 업무분</td><td style="white-space:normal;text-align:left;vertical-align:top" id="cr-b3">8,400,000원 (12,000,000 × 70%)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">한도 적용</td><td style="white-space:normal;text-align:left;vertical-align:top" id="cr-b4">8,000,000원 인정 · 400,000원 이월</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">그 밖의 비용</td><td style="white-space:normal;text-align:left;vertical-align:top" id="cr-b5">4,200,000원 (6,000,000 × 70%)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">필요경비 인정</td><td style="white-space:normal;text-align:left;vertical-align:top" id="cr-b6">12,200,000원 (감가상각 8,000,000 + 그 밖 4,200,000)</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">총 관련비용</td><td style="white-space:normal;text-align:left;vertical-align:top" id="cr-b7">18,000,000원</td></tr>
+              <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">불산입</td><td style="white-space:normal;text-align:left;vertical-align:top" id="cr-b8">5,800,000원 (이월 400,000 + 영구 5,400,000)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="section tight" aria-labelledby="due-title">
+    <div class="section-head">
+      <div>
+        <h2 id="due-title" style="font-size:19px;margin:0">⑤ 시점 — 다섯 개의 시계가 따로 움직입니다</h2>
+        <p>세율은 사업연도, 요율은 급여 지급월, 배당가산은 지급일 기준입니다</p>
+      </div>
+    </div>
+    <div class="table-scroll">
+      <table class="data" style="font-size:12.5px;white-space:normal;word-break:keep-all">
+        <tbody>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px"><strong>사업연도 개시일</strong></td><td style="white-space:normal;text-align:left;vertical-align:top">법인세율을 정하는 날입니다. 12월 결산이면 <strong>1월 1일</strong>이고, 2026-01-01 이후 개시 사업연도부터 10~25%가 적용됩니다 · 법인세법 §55 부칙</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px"><strong>2027-01-01</strong></td><td style="white-space:normal;text-align:left;vertical-align:top">배당가산이 10%에서 <strong>11%</strong>로 올라가는 지급일 기준입니다. 2026-12-31까지 지급분은 10% · 소득세법 §17③(법률 제21221호)</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px"><strong>2027년 1월 급여</strong></td><td style="white-space:normal;text-align:left;vertical-align:top">4대보험 요율이 바뀌는 월입니다. 국민연금 10.0%, 건강보험 7.19%(동결), 장기요양 건보료의 13.90% · 보수 지급월 기준</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px"><strong>2027-06-30</strong></td><td style="white-space:normal;text-align:left;vertical-align:top">국민연금 기준소득월액 상한(659만원) 고시가 끝나는 날입니다. 2027년 7월에 다시 고시되면 상한과 보험료가 달라집니다 · 보건복지부 고시</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px"><strong>3월 31일</strong></td><td style="white-space:normal;text-align:left;vertical-align:top">12월 결산법인의 법인세 신고기한입니다. 2027년 3월 신고는 <strong>2026 사업연도</strong>이므로 이미 10%가 적용됩니다. 9%가 적용된 마지막 신고는 2026년 3월이었습니다</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px"><strong>6월 30일</strong></td><td style="white-space:normal;text-align:left;vertical-align:top">성실신고확인대상 개인사업자의 신고기한입니다(그 외는 5월 31일). 업종별 수입금액 기준은 15억·7.5억·5억입니다 · 소득세법 §70의2</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px"><strong>12월 31일</strong></td><td style="white-space:normal;text-align:left;vertical-align:top">가지급금 잔액이 인정이자 대상이 되는 날입니다. 연말 전에 갚거나 차입 약정서와 월 이자 이체를 갖추세요 · 법인세법 §52, 영 §88①6호</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="notice">가장 많이 틀리는 것이 <strong>신고 연도와 사업연도</strong>입니다. 2027년 3월에 내는 법인세는 2026년 사업연도 것이고, 2027년 사업연도 법인세는 2028년 3월에 냅니다.</p>
+  </section>
+
+  <section class="section tight">
+    <div class="ad">
+      <p class="ad-label">광고</p>
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9571680296345219" data-ad-slot="8635777028" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+  </section>
+
+  <aside class="kit-cta" data-kit-url="" hidden>
+    <p class="kit-cta-kicker">운영자가 만든 유료 자료</p>
+    <p class="kit-cta-title">2027 법인전환 손익계산 + 대표자 급여·배당 최적믹스 키트 — 엑셀 9시트 + 문안 6종</p>
+    <p class="kit-cta-desc">이익별 손익분기, 급여 9단 비교, 피부양자 4관문, 전환방식 3종, 가지급금 인정이자, 90일 체크리스트 60항목까지.</p>
+    <p class="kit-cta-actions"><a class="btn sm" href="#" rel="noopener">키트 구성 보기</a><span class="kit-cta-price">19,000원부터</span></p>
+  </aside>
+
+  <article class="article">
+    <h2>법인세는 9%가 아니라 10%입니다</h2>
+    <p>인터넷에 가장 많이 도는 문장이 2027년에는 틀립니다. 2025-12-23 개정(법률 제21217호)으로 법인세율이 구간별로 1%p 올라 <strong>2억원 이하 10%, 2억~200억 20%, 200억~3,000억 22%, 3,000억 초과 25%</strong>가 되었고, <strong>2026-01-01 이후 개시하는 사업연도</strong>부터 적용됩니다. 2027년에도 이 세율이 그대로입니다 — 2026-12-02 통과한 법인세법 개정안(의안 2223415)이 고치는 조문 9개(§16·§17·§18의4·§20·§24·§27의2·§53·§55의2·§98의8)에 <strong>§55(세율)는 없습니다</strong>.</p>
+    <div class="table-scroll">
+      <table class="data" style="font-size:12.5px;white-space:normal;word-break:keep-all">
+        <tbody>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">2억원 이하</td><td style="white-space:normal;text-align:left;vertical-align:top">10% — 과세표준 × 10%. <strong>성실신고확인대상 법인은 이 구간이 없다</strong>(§55①2호, 200억 이하 20%)</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">2억~200억</td><td style="white-space:normal;text-align:left;vertical-align:top">20% — 2,000만원 + 초과분 × 20%. <strong>초과누진</strong>이므로 2억 1,000만원이어도 전체에 20%가 적용되지 않습니다</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">200억~3,000억</td><td style="white-space:normal;text-align:left;vertical-align:top">22% — 39억 8,000만원 + 초과분 × 22%</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">3,000억 초과</td><td style="white-space:normal;text-align:left;vertical-align:top">25% — 655억 8,000만원 + 초과분 × 25%</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">지방소득세</td><td style="white-space:normal;text-align:left;vertical-align:top">법인세액의 10% — 표준세율(지방세법 §103의20). 2억 이하에서 실효 11%, 200억 이하 22%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>"2억을 넘으면 세금이 두 배"도 틀립니다. 초과누진이라 2억까지는 10%, 넘는 부분만 20%입니다. 반대로 <strong>성실신고확인대상 법인</strong>은 2억 이하에서도 20% 단일세율이라, 같은 1억 6,000만원 과세표준에 법인세가 정확히 두 배가 됩니다(17,606,589원 → 35,213,179원).</p>
+
+    <h2>매출 5억이 아니라 이익 3,700만원입니다</h2>
+    <p>법인전환 손익은 <strong>두 층의 세금</strong>을 합쳐야 보입니다. 법인 이익에 법인세를 내고, 대표가 꺼낼 때 배당세를 한 번 더 냅니다. 그래서 이익이 작으면 법인 유지비(기장·결산·신고 200만~400만원)가 절감액을 먹습니다. 대표 급여 3,600만원, 잔여 이익 전액 배당, 유지비(개인 150만·법인 300만) 기준으로 계산하면 이렇게 갈립니다.</p>
+    <div class="table-scroll">
+      <table class="data" style="font-size:12.5px;white-space:normal;word-break:keep-all">
+        <tbody>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">3,000만원</td><td style="white-space:normal;text-align:left;vertical-align:top">개인 9,701,323 · 법인 12,002,837 → <strong>개인 +2,301,514원</strong></td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">4,000만원</td><td style="white-space:normal;text-align:left;vertical-align:top">개인 13,004,920 · 법인 12,017,636 → 법인 +987,284원</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">6,000만원</td><td style="white-space:normal;text-align:left;vertical-align:top">개인 19,860,646 · 법인 16,958,836 → 법인 +2,901,810원</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">1억원</td><td style="white-space:normal;text-align:left;vertical-align:top">개인 35,414,320 · 법인 27,417,313 → 법인 +7,997,007원</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">2억원</td><td style="white-space:normal;text-align:left;vertical-align:top">개인 83,443,271 · 법인 69,747,319 → <strong>법인 +13,695,952원</strong> (격차 최대)</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">3억원</td><td style="white-space:normal;text-align:left;vertical-align:top">개인 133,432,686 · 법인 122,360,733 → 법인 +11,071,953원</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">5억원</td><td style="white-space:normal;text-align:left;vertical-align:top">개인 237,604,525 · 법인 235,338,070 → 법인 +2,266,455원 (거의 사라짐)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>읽는 법은 세 가지입니다. ① 분기점은 이익 <strong>3,700만원</strong> 부근(급여 3,600만원 기준)이고, 급여를 2,400만원으로 낮추면 2,580만원, 5,000만원으로 올리면 5,190만원으로 올라갑니다. ② 이익 2억원에서 격차가 최대(1,370만원)입니다. ③ 3억원을 넘으면 격차가 줄고 5억원에서는 거의 사라집니다 — 이 구간의 답은 전환이 아니라 <strong>배당을 유보하고 법인 안에서 재투자</strong>하는 것입니다.</p>
+
+    <h2>급여는 세 곳에서 동시에 움직입니다</h2>
+    <p>대표에게 급여 1,000만원을 주면 ① 법인 손금이 되어 법인세를 줄이고(11~22%), ② 대표 근로소득이 되어 소득세를 늘리며(6.6~49.5%), ③ 4대보험이 노사 양쪽에 붙습니다(보수의 약 <strong>20.9%</strong> — 연금 10 + 건보 7.19 + 요양 0.9994 + 고용 1.9 + 산재 0.7). 배당에는 이 20.9%가 없지만, 대신 <strong>보수외소득 2,000만원 초과분</strong>에 건보료 7.19%가 붙습니다.</p>
+    <p>이익 2억원, 잔여 이익 전액 배당 기준으로 급여를 0원부터 국민연금 상한(연 9,828만원)까지 움직이면 이렇게 됩니다.</p>
+    <div class="table-scroll">
+      <table class="data" style="font-size:12.5px;white-space:normal;word-break:keep-all">
+        <tbody>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">0원 (지역가입자)</td><td style="white-space:normal;text-align:left;vertical-align:top">4대보험 0 · 건보+요양 14,577,140 · 법인세+지방 22,000,000 · 대표 세금 34,709,840 → 총 <strong>71,286,980원</strong></td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">1,200만원</td><td style="white-space:normal;text-align:left;vertical-align:top">4대보험 1,530,000 · 건보+요양 12,951,641 · 법인세 20,535,529 · 대표 세금 31,963,706 → 66,980,876원</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px"><strong>2,400만원</strong></td><td style="white-space:normal;text-align:left;vertical-align:top">4대보험 3,060,000 · 건보+요양 12,964,017 · 법인세 19,071,059 · 대표 세금 31,599,071 → <strong>66,694,147원 (최저)</strong></td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">3,600만원</td><td style="white-space:normal;text-align:left;vertical-align:top">4대보험 4,590,000 · 건보+요양 12,976,391 · 법인세 17,606,589 · 대표 세금 31,574,339 → 66,747,319원</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">6,000만원</td><td style="white-space:normal;text-align:left;vertical-align:top">4대보험 7,650,000 · 건보+요양 13,001,140 · 법인세 14,677,648 · 대표 세금 32,160,671 → 67,489,459원</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">9,828만원</td><td style="white-space:normal;text-align:left;vertical-align:top">4대보험 10,610,700 · 건보+요양 13,110,585 · 법인세 10,111,589 · 대표 세금 34,574,461 → 68,407,335원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>급여 0원이 최악입니다. 대표가 지역가입자가 되면서 배당 1억 7,800만원 전액에 건보료가 붙어, 건보·요양 <strong>1,457만원</strong>이 붙습니다. 4대보험을 아낀 306만원보다 큰 금액이라, 급여 0원은 2,400만원보다 <strong>459만원 더 내는</strong> 선택입니다. 반대로 2,400만~4,800만원 구간은 차이가 27만원 수준이라 사실상 평평합니다 — 세금만 보고 억지로 최적점을 맞출 이유가 없고, 퇴직금·실업급여·신용평가를 함께 보세요.</p>
+
+    <h2>배당 2,000만원의 경계와 11% 가산</h2>
+    <p>배당은 두 갈래로 갈립니다. 금융소득(이자+배당) <strong>2,000만원 이하</strong>는 14%+지방 1.4% = <strong>15.4% 원천징수로 종결</strong>되고, <strong>초과분</strong>은 종합과세됩니다. 여기에 <strong>배당가산(Gross-up)</strong>이 붙습니다 — 종합과세되는 배당에 11%(2027-01-01 이후 지급분)를 더해 소득에 넣고, 같은 금액을 <strong>배당세액공제</strong>로 돌려받습니다. 법인세를 이미 낸 소득이라는 점을 보정하는 장치입니다.</p>
+    <div class="table-scroll">
+      <table class="data" style="font-size:12.5px;white-space:normal;word-break:keep-all">
+        <tbody>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">① 근로소득금액</td><td style="white-space:normal;text-align:left;vertical-align:top">급여 3,600만 − 근로소득공제 1,065만 = 25,350,000원</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">② 2,000만 이하 배당</td><td style="white-space:normal;text-align:left;vertical-align:top">2,000만 × 15.4% = 3,080,000원 (원천징수로 종결, 종합신고 제외)</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">③ 종합과세 배당</td><td style="white-space:normal;text-align:left;vertical-align:top">5,000만 − 2,000만 = 30,000,000원</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">④ 배당가산 11%</td><td style="white-space:normal;text-align:left;vertical-align:top">3,000만 × 11% = 3,300,000원</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">⑤ 과세표준</td><td style="white-space:normal;text-align:left;vertical-align:top">25,350,000 + 30,000,000 + 3,300,000 − 기본공제 150만 − 연금보험료공제 180만 = 55,350,000원</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">⑥ 결정세액</td><td style="white-space:normal;text-align:left;vertical-align:top">산출 7,524,000 − 근로소득세액공제 716,000 − 배당세액공제 3,300,000 = 3,508,000원</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">⑦ 총부담</td><td style="white-space:normal;text-align:left;vertical-align:top">3,508,000 + 지방 350,800 + 원천 3,080,000 = <strong>6,938,800원</strong> (배당 5,000만 기준)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>같은 5,000만원을 급여로 받으면 근로소득세와 4대보험(노사 합계 약 1,000만원)이 붙어 총부담이 1,000만원 이상 커집니다. <strong>배당이 급여보다 유리한 이유</strong>가 여기 있습니다. 다만 배당세액공제 후 세액이 분리과세로 계산한 세액보다 적으면 분리과세 세액이 적용됩니다(소득세법 §62).</p>
+
+    <h2>성실신고확인대상 법인은 2억 이하도 20%입니다</h2>
+    <p>법인세법 §55①2호는 §60조의2①1호 법인에 <strong>200억원 이하 20% 단일세율</strong>을 적용합니다. 1인 임대법인이 여기 걸리면 2억 이하 구간에서 세율이 두 배가 됩니다. 해당 여부는 두 갈래입니다.</p>
+    <div class="table-scroll">
+      <table class="data" style="font-size:12.5px;white-space:normal;word-break:keep-all">
+        <tbody>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">① 소규모 법인</td><td style="white-space:normal;text-align:left;vertical-align:top">부동산임대업이 주된 사업 <strong>또는</strong> 이자·배당·임대소득이 매출의 50% 이상 + 상시근로자 5인 미만 + 지배주주 지분 50% 초과</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">② 전환 법인</td><td style="white-space:normal;text-align:left;vertical-align:top">성실신고확인대상 개인사업자가 전환한 법인 — 사업연도 종료일 현재 <strong>전환 후 3년 이내</strong>(시행령 §97의4④)</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">③ 인수 법인</td><td style="white-space:normal;text-align:left;vertical-align:top">②의 법인이 사업을 인수한 다른 법인 — 드묾</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">빠져나가는 길</td><td style="white-space:normal;text-align:left;vertical-align:top">매출이 업종별 기준(부동산임대·전문서비스 5억, 제조·정보통신 7.5억, 도소매 15억) <strong>미만</strong>이면 ②에 해당하지 않습니다. 온라인 지식사업이 유리한 이유입니다</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>케이스로 보면 분명합니다. 연 이익 3억 8,000만원의 상가임대 주된 사업은 개인 총부담 173,477,233원, 법인 176,125,646원으로 <strong>법인이 265만원 더 냅니다</strong>. 3년 뒤 20%가 10%로 돌아오면 유리해지지만, 그 3년 손실(약 265만×3)을 회수하는 구조라 처음부터 개인 유지가 낫습니다. 반대로 강의·전자책(지식사업)은 매출 5억 미만이면 성실신고 대상이 아니어서 10%가 그대로 적용됩니다.</p>
+
+    <h2>업무용승용차 — 800만원이 700만원이 되는 날</h2>
+    <p>한도는 <strong>감가상각비</strong>와 <strong>임차료 중 감가상각비 상당액</strong>에 각각 적용됩니다(법 §33의2②, 법인은 §27의2). 유류비·보험료·수선비·자동차세·통행료는 이 한도에 걸리지 않고 <strong>업무사용비율</strong>로만 잘립니다. 운행기록부를 쓰지 않으면 비율을 다투는 것이 아니라 <strong>총액이 1,500만원에서 잘립니다</strong>(영 §78의3⑦).</p>
+    <div class="table-scroll">
+      <table class="data" style="font-size:12.5px;white-space:normal;word-break:keep-all">
+        <tbody>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">2026년 (시행 중)</td><td style="white-space:normal;text-align:left;vertical-align:top">전기·수소 800만원 / 그 밖의 차 800만원 — 차종 구분 없음</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">2027년 (공포 전)</td><td style="white-space:normal;text-align:left;vertical-align:top">전기·수소 <strong>1,000만원</strong> / 그 밖의 차 <strong>700만원</strong> — 의안 2223414·2223415, 2027-01-01 이후 개시 과세기간</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">운행기록 없음</td><td style="white-space:normal;text-align:left;vertical-align:top">관련비용 1,500만원 이하 100%, 초과 시 1,500만원 ÷ 관련비용 (영 §78의3⑦)</td></tr>
+          <tr><td style="white-space:normal;text-align:left;vertical-align:top;min-width:96px">이월</td><td style="white-space:normal;text-align:left;vertical-align:top">한도 초과분은 다음 과세기간으로 이월(영 §78의3⑧). 업무 무관 부분은 이월되지 않고 영구 불산입</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>2027년 값은 <strong>아직 법이 아닙니다</strong>. 2026-12-02 본회의를 통과해 2026-12-11 정부로 이송됐지만 2026-12-14 현재 공포 전이고, 법률 호수와 부칙 시행일이 확정되지 않았습니다. 2026년 귀속 신고에는 800만원이 그대로 적용됩니다.</p>
+
+    <h2>자주 틀리는 여섯 가지</h2>
+    <ol>
+      <li><strong>"법인세는 9%부터"</strong> — 2026-01-01 이후 개시 사업연도부터 <strong>10%</strong>입니다. 2027년도 그대로입니다.</li>
+      <li><strong>"2억 넘으면 법인세 두 배"</strong> — 초과누진입니다. 2억까지 10%, 넘는 부분만 20%입니다.</li>
+      <li><strong>"배당 2,000만원까지 분리과세"</strong> — <strong>이하</strong>만 15.4%이고 초과분은 종합과세 + 11% 가산입니다.</li>
+      <li><strong>"1인 법인도 고배당 분리과세(14~30%)"</strong> — 조특법 §104의27은 <strong>주권상장법인</strong> 요건입니다. 비상장 1인 법인은 해당 없습니다.</li>
+      <li><strong>"사업자등록만 하면 피부양자 탈락"</strong> — 기준은 <strong>사업소득</strong>입니다. 등록이 있으면 사업소득이 0원이어야 하고, 등록이 없으면 500만원까지 예외입니다.</li>
+      <li><strong>"법인전환하면 양도세 감면"</strong> — 감면이 아니라 <strong>이월</strong>입니다. 5년 안에 사업을 폐지하거나 주식 50% 이상을 팔면 개인에게 즉시 추징됩니다(조특법 §32⑤).</li>
+    </ol>
+
+    <h2>계산에 반영되지 않은 것</h2>
+    <ul>
+      <li>노란우산공제(연 500만원 소득공제)·연금저축(연 600만원 세액공제) — 개인 쪽 부담이 100만~200만원 낮아져 분기점이 올라갑니다.</li>
+      <li>부양가족·배우자 급여 분산 — 배우자를 직원으로 등재하면 소득 분산 효과가 있지만, 이 화면은 1인 단독을 가정합니다.</li>
+      <li>전환 1회성 비용(설립 등기·평가·법무사 50만~400만원) — 첫해 손익에서 빼야 합니다.</li>
+      <li>산재보험료율 — 사무직 0.7%로 가정했습니다. 업종별 고시 요율에 따라 달라집니다.</li>
+      <li>장기요양보험료 — 건보료(보수분+보수외분)의 13.90%로 계산했습니다. 고지서는 보수월액 기준이라 몇만원 차이가 날 수 있습니다.</li>
+      <li>지역가입자 재산점수 — 재산 과세표준에 따른 점수(점당 211.5원)를 0으로 두었습니다. 재산이 있으면 건보료가 더 나옵니다.</li>
+      <li>2027년 지역보험료 월 상·하한 — 아직 고시 전이라 2026년 값(20,160원·4,591,740원)을 썼습니다.</li>
+    </ul>
+
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details><summary>매출이 얼마면 법인으로 바꿔야 하나요?</summary><div class="a"><p>매출이 아니라 이익입니다. 대표 급여 3,600만원 기준으로 이익 3,700만원이 분기점이고, 6,000만원 이상이면 대체로 유리합니다. 매출 5억이라도 이익이 3,000만원이면 전환은 손해입니다.</p></div></details>
+      <details><summary>법인세가 9%라고 들었는데요?</summary><div class="a"><p>2026-01-01 이후 개시 사업연도부터 2억원 이하 10%입니다(2025-12-23 개정, 법률 제21217호). 2027년에도 그대로이고, 2026-12-02 통과한 법인세법 개정안에도 세율 조문(§55) 개정은 없습니다.</p></div></details>
+      <details><summary>대표 급여는 얼마가 적당한가요?</summary><div class="a"><p>세금만 보면 2,400만~4,800만원 구간 차이가 27만원입니다. 월 300만원(연 3,600만원)을 기본값으로 두고 퇴직금·4대보험·신용을 함께 보세요. 7,000만원과 1억 2,000만원은 근로소득세액공제 한도가 크게 떨어지는 지점이라 그 근처는 피하는 편이 좋습니다.</p></div></details>
+      <details><summary>급여 0원으로 두고 배당만 받으면 안 되나요?</summary><div class="a"><p>대표가 지역가입자가 되어 배당 전액에 건보료가 붙습니다. 이익 2억 기준으로 급여 0원의 총부담은 71,286,980원으로, 2,400만원(66,694,147원)보다 연 459만원 더 냅니다. 근로소득공제·근로소득세액공제도 받지 못합니다.</p></div></details>
+      <details><summary>배당은 2,000만원까지 15.4%인가요?</summary><div class="a"><p>2,000만원 이하가 15.4%(지방세 포함)입니다. 초과분은 종합과세되고 2027-01-01 이후 지급분에는 배당가산 11%가 붙습니다. 가산액은 배당세액공제로 돌려받지만, 다른 소득이 많을수록 한계세율이 높아집니다.</p></div></details>
+      <details><summary>1인 법인도 고배당 분리과세를 쓸 수 있나요?</summary><div class="a"><p>아닙니다. 조특법 제104조의27은 주권상장법인(코넥스 제외) 요건입니다. 비상장 1인 법인의 배당은 15.4%(2,000만원 이하) 또는 종합과세입니다.</p></div></details>
+      <details><summary>건보료율이 2027년에 오르나요?</summary><div class="a"><p>7.19%로 동결입니다. 오르는 것은 장기요양보험료로, 건보료의 13.14%에서 13.90%가 됩니다. 국민연금은 9.5%에서 10.0%로 오르고, 지역가입자는 인상분을 전액 본인이 부담합니다.</p></div></details>
+      <details><summary>성실신고 대상이면 법인전환이 불리한가요?</summary><div class="a"><p>임대업 등으로 성실신고확인대상이었다면 전환 후 3년간 법인도 확인서 제출 의무를 지고, 2억 이하에도 20%가 적용됩니다. 이익 1억 6,000만원 과세표준 기준으로 법인세가 17,606,590원 늘고, 총부담은 10,507,819원 늘어납니다.</p></div></details>
+      <details><summary>배우자를 피부양자로 두려면 어떻게 해야 하나요?</summary><div class="a"><p>모든 소득 합계 2,000만원 이하 + 사업소득 없음(사업자등록이 없으면 500만원까지 예외) + 재산세 과세표준 5.4억원 이하(또는 9억 이하이면서 소득 1,000만원 이하)입니다. 기혼자는 부부 모두 충족해야 하고, 주택임대소득은 예외가 없습니다.</p></div></details>
+      <details><summary>업무용승용차 한도는 2027년에 어떻게 바뀌나요?</summary><div class="a"><p>2026-12-02 국회를 통과한 개정안(의안 2223414·2223415)은 전기·수소를 1,000만원으로 올리고 그 밖의 차를 700만원으로 내립니다. 2026-12-14 현재 공포 전이라 2026년 귀속에는 800만원이 그대로 적용되고, 공포·시행되면 2027-01-01 이후 개시 과세기간부터 적용됩니다.</p></div></details>
+    </div>
+
+    <h2>함께 보면 좋은 곳</h2>
+    <div class="related">
+      <a href="freelance-receivables-claim-2027.html"><strong>외주 미수금 지급명령·독소조항 점검기</strong><span>프리랜서로 일할 때</span></a>
+      <a href="seller-tax-audit-2027.html"><strong>셀러 적격증빙·접대비·해명 손익 판독기</strong><span>경비와 증빙을 정리할 때</span></a>
+      <a href="family-loan-gift-tax-2027.html"><strong>가족 간 차용증 적정이자·증여세 판별기</strong><span>사업자금을 가족에게 빌릴 때</span></a>
+      <a href="severance-irp-unemployment-2027.html"><strong>퇴직금 재계산·IRP 퇴직소득세 판별기</strong><span>대표 퇴직금을 정할 때</span></a>
+      <a href="https://biz.hrhw-lv.com/"><strong>1인 창업 실무노트</strong><span>법인 설립 절차</span></a>
+    </div>
+
+    <h2>근거 자료</h2>
+    <p class="src">
+      기준일 2026년 12월 14일. 「법인세법」 법률 제21217호(2026-01-01 이후 개시 사업연도 시행) 제27조의2·제52조·제55조제1항·제60조의2 · 「법인세법 시행령」 제89조·제97조의4 · 「법인세법 시행규칙」 제43조 · 「소득세법」 법률 제21221호(2026-07-01 시행) 제17조제3항·제33조의2·제47조제1항·제50조제1항·제55조제1항·제56조·제59조·제62조·제70조의2 · 「소득세법 시행령」 제78조의3 · 「국민건강보험법 시행령」 제44조제1항 · 「노인장기요양보험법」 제9조 및 장기요양위원회 의결(2026-10-30) · 건강보험정책심의위원회 의결(2026-09-08, 2027년 7.19%) · 「국민연금법」 및 보건복지부 고시(기준소득월액 상한 659만원·하한 41만원, 2026.7.1~2027.6.30) · 「조세특례제한법」 제7조제2항·제32조·제104조의27 · 「지방세법」 제103조의20 · 법인세법 일부개정법률안(대안) 의안번호 2223415, 소득세법 일부개정법률안(대안) 의안번호 2223414, 국세기본법 일부개정법률안(대안) 의안번호 2223413, 조세특례제한법 일부개정법률안(대안) 의안번호 2223419 — 2026-12-02 본회의 원안가결, 2026-12-11 정부 이송, 2026-12-14 공포 전. 값이 바뀌면 이 페이지의 계산식과 표를 함께 고칩니다. 이 페이지는 참고 도구이며 세무·법률 자문이 아닙니다.
+    </p>
+  </article>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+
+
+      <div>
+        <p class="footer-brand"><span class="brand-mark small" aria-hidden="true">계</span> 생활 계산기</p>
+        <p class="footer-desc">직장인·자영업자·세입자를 위한 무료 계산기 모음</p>
+      </div>
+      <div>
+        <p class="footer-title">계산기</p>
+        <ul class="footer-links">
+          <li><a href="../calculators/salary.html">연봉 실수령액 계산기</a></li>
+          <li><a href="../calculators/weekly-holiday.html">주휴수당 계산기</a></li>
+          <li><a href="../calculators/year-end-tax.html">연말정산 환급액 계산기</a></li>
+          <li><a href="../calculators/year-end-tax-2026.html">연말정산 놓친 공제 10초 진단기</a></li>
+          <li><a href="../calculators/labor-inspection-check-2026.html">30인 미만 노동감독 현장 점검 자가진단</a></li>
+          <li><a href="../calculators/settlement-csv-merge-2026.html">다채널 정산 CSV 통합 변환기</a></li>
+          <li><a href="../calculators/severance.html">퇴직급여 계산기</a></li>
+          <li><a href="../calculators/unemployment.html">실업급여 계산기 2026</a></li>
+          <li><a href="../calculators/withholding-33.html">3.3% 원천징수·실수령액 계산기</a></li>
+          <li><a href="../calculators/withholding-22.html">원천징수 2.2% 판별·실지급액 계산기</a></li>
+          <li><a href="../calculators/vat-margin.html">부가세·마진율 계산기</a></li>
+          <li><a href="../calculators/simplified-vat.html">간이과세자 부가세 계산기</a></li>
+          <li><a href="../calculators/loan.html">대출 이자 계산기</a></li>
+          <li><a href="../calculators/rent-conversion.html">전월세 전환율·복비 계산기</a></li>
+          <li><a href="../calculators/voucher-25-2026.html">소상공인 바우처 25만 원 진단기</a></li>
+          <li><a href="../calculators/live-commerce-refund-2026.html">SNS·라방 환불 1분 진단기</a></li>
+          <li><a href="../calculators/privacy-leak-emergency-2026.html">개인정보 유출 응급처치 진단기</a></li>
+          <li><a href="../calculators/condensation-mold-notice-2026.html">결로·곰팡이 책임 판별·통지 문자</a></li>
+          <li><a href="../calculators/pt-gifticon-refund-2026.html">PT 위약금·기프티콘 환급 계산기</a></li>
+          <li><a href="../calculators/law-changes-dec-2026.html">12월 달라지는 법·제도 체크기</a></li>
+          <li><a href="../calculators/mobile-id-forgery-check-2026.html">모바일 신분증 위조 판별 체크</a></li>
+          <li><a href="../calculators/concert-view-refund-2026.html">공연 시야제한 환불·배상 진단기</a></li>
+          <li><a href="../calculators/ai-ad-job-ad-check-2026.html">AI 광고·구인공고 위반 체크</a></li>
+          <li><a href="../calculators/seller-listing-check-2026.html">상품명·금지어·마진 10초 계산기</a></li>
+          <li><a href="../calculators/used-trade-claim-2026.html">중고거래 회수비용 계산기</a></li>
+          <li><a href="../calculators/ad-copy-risk-2026.html">광고 문구 리스크 진단기</a></li>
+          <li><a href="../calculators/leasehold-registration-order-2027.html">임차권등기명령 비용 계산기</a></li>
+          <li><a href="../calculators/lease-dispute-check-2027.html">임대차 연체·갱신·원상복구 판별기</a></li>
+          <li><a href="../calculators/policy-fund-fit-2027.html">소상공인 정책자금 자격 진단기</a></li>
+          <li><a href="../calculators/card-refund-check-2026.html">카드 연회비 환불·약관 30선 판별기</a></li>
+          <li><a href="../calculators/debt-relief-fit-2027.html">채무조정·새출발기금 자격 진단기</a></li>
+          <li><a href="../calculators/flight-delay-claim-2026.html">항공 지연·결항 보상금 청구 판별기</a></li>
+          <li><a href="../calculators/silson5-refinance-2027.html">실손 5세대 전환·대환대출 손익 판독기</a></li>
+          <li><a href="../calculators/academy-refund-edu-tax-2027.html">학원비 반환·교육비 세액공제 판별기</a></li>
+          <li><a href="../calculators/commercial-keymoney-2027.html">상가 권리금 회수·원상복구 판정기</a></li>
+          <li><a href="../calculators/family-loan-gift-tax-2027.html">가족 간 차용증 적정이자·증여세 판별기</a></li>
+          <li><a href="../calculators/severance-irp-unemployment-2027.html">퇴직금 재계산·IRP 퇴직소득세 판별기</a></li>
+          <li><a href="../calculators/seller-tax-audit-2027.html">셀러 적격증빙·접대비·해명 손익 판독기</a></li>
+          <li><a href="../calculators/traffic-industrial-claim-2027.html">교통사고 합의금·산재 휴업급여 판독기</a></li>
+          <li><a href="../calculators/incorporation-salary-dividend-2027.html">법인전환 손익·대표자 급여배당 판독기</a></li>
+          <li><a href="../calculators/freelance-receivables-claim-2027.html">외주 미수금 지급명령·독소조항 판독기</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">사이트</p>
+        <ul class="footer-links">
+          <li><a href="../about.html">사이트 소개</a></li>
+          <li><a href="../privacy.html">개인정보처리방침</a></li>
+          <li><a href="../terms.html">이용약관</a></li>
+          <li><a href="../disclaimer.html">면책 고지</a></li>
+          <li><a href="../contact.html">문의</a></li>
+        </ul>
+        <p class="footer-title" style="margin-top:14px">함께 보는 블로그</p>
+        <ul class="footer-links">
+          <li><a href="https://law.hrhw-lv.com/">생활법률 체크노트</a></li>
+          <li><a href="https://biz.hrhw-lv.com/">1인 창업 실무노트</a></li>
+          <li><a href="https://ai.hrhw-lv.com/">일상 AI 연구소</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 생활 계산기. 계산 결과는 참고용 모의계산이며, 실제 금액은 각 기관의 고지서와 계약서를 기준으로 확인하세요.</p>
+      <p>이 사이트는 Google AdSense 광고를 게재하며, 광고 수익은 운영에 사용됩니다.</p>
+    </div>
+  </div>
+</footer>
+<script src="../assets/calc.js?v=20261214c"></script>
+<script>
+/* __CORE_START__ */
+  (function (g) {
+  'use strict';
+  var C = {};
+
+  /* 2027년 요율 — 기준일 2026-12-14 */
+  C.HI_RATE = 0.0719;        /* 건강보험 7.19% (2026-09-08 건정심 의결, 동결) */
+  C.LTC_RATE = 0.139;        /* 장기요양 = 건보료의 13.90% (2026-10-30 의결) */
+  C.PEN_RATE = 0.10;         /* 국민연금 10.0% (2026년 9.5% → 2027년 10.0%) */
+  C.PEN_MIN = 410000;        /* 기준소득월액 하한 */
+  C.PEN_MAX = 6590000;       /* 기준소득월액 상한 (2026.7.1~2027.6.30 고시) */
+  C.EMP_RATE = 0.0205;       /* 고용 0.9 + 0.9 + 고용안정·직능 0.25% */
+  C.IND_RATE = 0.007;        /* 산재 사무직 가정 */
+  C.BASIC_DED = 1500000;     /* 기본공제 150만원 */
+  C.STD_CREDIT = 70000;      /* 표준세액공제 */
+  C.LOCAL_RATE = 0.10;       /* 개인지방소득세 */
+  C.DIV_CUT = 20000000;      /* 금융소득 종합과세 기준 */
+  C.DIV_WH = 0.154;          /* 2,000만원 이하 원천징수 15.4% */
+  C.GROSS_RATE = 0.11;       /* 배당가산 2027-01-01 이후 지급분 11% */
+  C.REG_MIN = 20160;         /* 지역가입자 월 하한(2026 고시값) */
+  C.KEEP_IND = 1500000;      /* 개인 기장료 가정 */
+  C.KEEP_CORP = 3000000;     /* 법인 기장·결산·신고 가정 */
+  C.CAR_BASE = 8000000;      /* 법 §33의2② */
+  C.CAR_EV_2027 = 10000000;  /* 의안 2223414 — 공포 전 */
+  C.CAR_2027 = 7000000;
+  C.CAR_LOG_CAP = 15000000;  /* 영 §78의3⑦ */
+
+  /* (상한, 세율%, 누진공제) — 곱셈을 먼저 해 정수 오차를 없앤다 */
+  C.PIT = [[14000000, 6, 0], [50000000, 15, 1260000], [88000000, 24, 5760000],
+           [150000000, 35, 15440000], [300000000, 38, 19940000],
+           [500000000, 40, 25940000], [1000000000, 42, 35940000],
+           [Infinity, 45, 65940000]];
+  C.CIT = [[200000000, 10, 0], [200000000000, 20, 20000000],
+           [3000000000000, 22, 39800000000], [Infinity, 25, 655800000000]];
+
+  C.rd = function (x) {
+    if (!isFinite(x)) return 0;
+    return Math.floor(x + 1e-6);
+  };
+
+  C.num = function (n) {
+    var s = String(Math.round(n || 0));
+    var neg = s.charAt(0) === '-';
+    if (neg) s = s.slice(1);
+    var out = s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return neg ? '-' + out : out;
+  };
+
+  /* 종합소득세 산출세액 — 소득세법 §55① 8구간 */
+  C.pit = function (taxable) {
+    if (!(taxable > 0)) return 0;
+    for (var i = 0; i < C.PIT.length; i++) {
+      if (taxable <= C.PIT[i][0]) return taxable * C.PIT[i][1] / 100 - C.PIT[i][2];
+    }
+    return 0;
+  };
+
+  /* 법인세 — 법인세법 §55①. faithful이면 §55①2호(200억 이하 20%) */
+  C.cit = function (taxable, faithful) {
+    if (!(taxable > 0)) return 0;
+    if (faithful) {
+      if (taxable <= 20000000000) return taxable * 20 / 100;
+      return 2000000000 + (taxable - 20000000000) * 22 / 100;
+    }
+    for (var i = 0; i < C.CIT.length; i++) {
+      if (taxable <= C.CIT[i][0]) return taxable * C.CIT[i][1] / 100 - C.CIT[i][2];
+    }
+    return 0;
+  };
+
+  /* 근로소득공제 — 소득세법 §47①, 한도 2,000만원 */
+  C.workDed = function (salary) {
+    var d;
+    if (salary <= 5000000) d = salary * 70 / 100;
+    else if (salary <= 15000000) d = 3500000 + (salary - 5000000) * 40 / 100;
+    else if (salary <= 45000000) d = 7500000 + (salary - 15000000) * 15 / 100;
+    else if (salary <= 100000000) d = 12000000 + (salary - 45000000) * 5 / 100;
+    else d = 14750000 + (salary - 100000000) * 2 / 100;
+    return Math.min(C.rd(d), 20000000);
+  };
+
+  /* 근로소득세액공제 한도 — 소득세법 §59①② */
+  C.creditCap = function (salary) {
+    if (salary <= 33000000) return 740000;
+    if (salary <= 70000000) return Math.max(740000 - (salary - 33000000) * 0.008, 660000);
+    if (salary <= 120000000) return Math.max(660000 - (salary - 70000000) * 0.5, 500000);
+    return Math.max(500000 - (salary - 120000000) * 0.5, 200000);
+  };
+
+  /* 국민연금 기준소득월액(천원 단위 절사) — 410만~659만 */
+  C.penBase = function (yearly) {
+    var b = C.rd(yearly / 12 / 1000) * 1000;
+    if (b < C.PEN_MIN) b = C.PEN_MIN;
+    if (b > C.PEN_MAX) b = C.PEN_MAX;
+    return b;
+  };
+
+  /* ① 개인사업자(지역가입자) 총부담 */
+  C.indiv = function (profit) {
+    profit = profit || 0;
+    var base = C.penBase(profit);
+    var pension = C.rd(base * 10 / 100) * 12;
+    var taxable = Math.max(0, profit - C.BASIC_DED - pension);
+    var t = C.rd(C.pit(taxable));
+    var decided = Math.max(0, t - C.STD_CREDIT);
+    var local = C.rd(decided * 10 / 100);
+    var hi = Math.max(C.rd(profit * 719 / 120000) * 12, C.REG_MIN * 12);
+    var ltc = C.rd(hi * 1390 / 10000);
+    var total = decided + local + hi + ltc + pension;
+    return {
+      profit: profit, pension: pension, taxable: taxable, pit: t,
+      decided: decided, local: local, hi: hi, ltc: ltc,
+      ins: hi + ltc + pension, total: total,
+      keep: C.KEEP_IND, totalKeep: total + C.KEEP_IND
+    };
+  };
+
+  /* ② 법인 — 대표 급여 + 잔여 이익 전액 배당. 급여 0원이면 대표는 지역가입자 */
+  C.corp = function (o) {
+    var profit = Math.max(0, o.profit || 0);
+    var salary = Math.max(0, o.salary || 0);
+    var faithful = !!o.faithful;
+    var regional = salary <= 0;
+    var base = C.penBase(salary);
+    var pension = regional ? 0 : C.rd(base * 10 / 100) * 12;
+    var emp = regional ? 0 : C.rd(salary * 205 / 10000);
+    var ind = regional ? 0 : C.rd(salary * 7 / 1000);
+    var hiWage = C.rd(salary * 719 / 10000);
+    var ltcWage = C.rd(hiWage * 1390 / 10000);
+    var erP = pension - C.rd(pension / 2);
+    var erE = emp - C.rd(salary * 9 / 1000);
+    var erHi = C.rd(hiWage / 2);
+    var erLtc = C.rd(ltcWage / 2);
+    var taxable = Math.max(0, profit - salary - erP - erE - ind - erHi - erLtc);
+    var ct = C.rd(C.cit(taxable, faithful));
+    var cl = C.rd(ct * 10 / 100);
+    var div = Math.max(0, taxable - ct - cl);
+    var div20 = Math.min(div, C.DIV_CUT);
+    var divEx = Math.max(div - C.DIV_CUT, 0);
+    var gross = C.rd(divEx * 11 / 100);
+    var wh = C.rd(div20 * 154 / 1000);
+    var wageInc = Math.max(0, salary - C.workDed(salary));
+    var indTaxable = Math.max(0, wageInc + gross + divEx - C.BASIC_DED - C.rd(pension / 2));
+    var t = C.rd(C.pit(indTaxable));
+    var share = indTaxable > 0 ? C.rd(t * wageInc / indTaxable) : 0;
+    var rawCredit = share <= 1300000 ? C.rd(share * 55 / 100)
+                                     : C.rd(715000 + (share - 1300000) * 30 / 100);
+    var credit = Math.min(rawCredit, C.rd(C.creditCap(salary)));
+    var decided = Math.max(0, t - Math.min(credit + gross, t));
+    var local = C.rd(decided * 10 / 100);
+    var repTax = decided + local + wh;
+    var hiExt, hiTotal, ltcTotal;
+    if (regional) {
+      hiExt = Math.max(C.rd(div * 719 / 120000) * 12, C.REG_MIN * 12);
+      hiTotal = hiExt;
+      ltcTotal = C.rd(hiExt * 1390 / 10000);
+    } else {
+      hiExt = C.rd(divEx * 719 / 10000);
+      hiTotal = hiWage + hiExt;
+      ltcTotal = C.rd(hiTotal * 1390 / 10000);
+    }
+    var social = pension + emp + ind;
+    var total = social + hiTotal + ltcTotal + ct + cl + repTax;
+    return {
+      profit: profit, salary: salary, faithful: faithful, regional: regional,
+      pension: pension, emp: emp, ind: ind, erPension: erP, erEmp: erE, erHi: erHi, erLtc: erLtc,
+      social: social, taxable: taxable, ct: ct, cl: cl, ctTotal: ct + cl,
+      div: div, div20: div20, divEx: divEx, gross: gross, wh: wh,
+      wageInc: wageInc, indTaxable: indTaxable, pit: t, share: share, credit: credit,
+      decided: decided, local: local, repTax: repTax,
+      hiWage: hiWage, hiExt: hiExt, hiTotal: hiTotal, ltcTotal: ltcTotal,
+      hiAll: hiTotal + ltcTotal, total: total,
+      keep: C.KEEP_CORP, totalKeep: total + C.KEEP_CORP
+    };
+  };
+
+  /* ③ 손익분기 — 개인 총부담 = 법인 총부담이 되는 연 이익(10만원 단위) */
+  C.breakeven = function (salary, keep) {
+    keep = keep !== false;
+    var ind = function (p) { return C.indiv(p).total + (keep ? C.KEEP_IND : 0); };
+    var cor = function (p) { return C.corp({ profit: p, salary: salary }).total + (keep ? C.KEEP_CORP : 0); };
+    var prev = 0, p = 0, hit = 0;
+    while (p <= 1000000000) {
+      if (ind(p) - cor(p) <= 0) prev = p; else { hit = p; break; }
+      p += 100000;
+    }
+    if (!hit) hit = 1000000000;
+    return {
+      profit: hit, before: prev,
+      gapBefore: ind(prev) - cor(prev), gapAfter: ind(hit) - cor(hit),
+      keep: keep, salary: salary
+    };
+  };
+
+  /* ④ 성실신고확인대상 법인 함정 — 법인세법 §55①2호 */
+  C.faithful = function (o) {
+    var normal = C.corp({ profit: o.profit, salary: o.salary, faithful: false });
+    var strict = C.corp({ profit: o.profit, salary: o.salary, faithful: true });
+    return {
+      normal: normal, strict: strict,
+      ctDelta: strict.ctTotal - normal.ctTotal,
+      totalDelta: strict.total - normal.total,
+      on: !!o.faithful,
+      rate: o.faithful ? 20 : 10
+    };
+  };
+
+  /* ⑤ 업무용승용차 — 법 §33의2②, 영 §78의3④⑦⑧ */
+  C.car = function (o) {
+    var year = o.year || 2026, kind = o.kind || 'normal';
+    var dep = o.dep || 0, other = o.other || 0;
+    var ratio = (o.ratio || 0) / 100;
+    var log = !!o.log;
+    var limit = (year === 2027) ? (kind === 'ev' ? C.CAR_EV_2027 : C.CAR_2027) : C.CAR_BASE;
+    var total = dep + other;
+    var applied = ratio, capped = false;
+    if (!log) {
+      if (total > C.CAR_LOG_CAP) { applied = C.CAR_LOG_CAP / total; capped = true; }
+      else { applied = 1; }
+    }
+    if (applied > 1) applied = 1;
+    if (applied < 0) applied = 0;
+    var depUse = C.rd(dep * applied);
+    var otherUse = C.rd(other * applied);
+    var depIn = Math.min(depUse, limit);
+    var carry = depUse - depIn;
+    var allowed = depIn + otherUse;
+    var lost = total - depUse - otherUse;
+    return {
+      year: year, kind: kind, log: log, limit: limit, dep: dep, other: other, total: total,
+      applied: applied, logCapped: capped, depUse: depUse, depIn: depIn, carry: carry,
+      otherUse: otherUse, allowed: allowed, lost: lost, out: carry + lost,
+      future: year === 2027
+    };
+  };
+
+  g.CONV = C;
+})(window);
+/* __CORE_END__ */
+</script>
+<script>
+(function () {
+  'use strict';
+  var R = window.CONV;
+  var $ = function (id) { return document.getElementById(id); };
+  var num = function (n) { return R.num(n); };
+  var int = function (v) { return parseInt(String(v).replace(/[^0-9]/g, ''), 10) || 0; };
+  var dec = function (v) {
+    var s = String(v).replace(/[^0-9.]/g, '');
+    var p = parseFloat(s);
+    return isFinite(p) ? p : 0;
+  };
+  var pct = function (x) { return (Math.round(x * 1000) / 10) + '%'; };
+
+  function notes(id, list) {
+    var ul = $(id);
+    ul.innerHTML = '';
+    for (var i = 0; i < list.length; i++) {
+      var li = document.createElement('li');
+      li.textContent = list[i];
+      ul.appendChild(li);
+    }
+  }
+
+  function manwon(n) {
+    return num(Math.round(n / 10000)) + '만원';
+  }
+
+  /* ---------------- ① 개인 vs 법인 ---------------- */
+  function pf() {
+    var profit = int($('pf-profit').value);
+    if (profit <= 0) { CALC.fail($('pf-err'), '연 이익(매출−경비)을 입력해 주세요.'); return; }
+    var salary = int($('pf-salary').value);
+    if (salary < 0) { CALC.fail($('pf-err'), '대표 급여는 0원 이상이어야 합니다.'); return; }
+    CALC.showError($('pf-err'), '');
+
+    var ind = R.indiv(profit);
+    var corp = R.corp({ profit: profit, salary: salary });
+    var be = R.breakeven(salary);
+    var diff = ind.totalKeep - corp.totalKeep;
+    var win = diff > 0;
+
+    $('pf-main').textContent = num(Math.abs(diff)) + '원';
+    $('pf-main').style.color = win ? '#7fe0c8' : '#ffb3ab';
+
+    var sub;
+    if (win) {
+      sub = '법인이 ' + num(diff) + '원 유리합니다. 유지비(개인 150만·법인 300만)를 넣은 금액이고, ' +
+            '세금·보험만 보면 ' + num(ind.total - corp.total) + '원 차이입니다.';
+    } else {
+      sub = '개인 유지가 ' + num(-diff) + '원 유리합니다. 이익이 분기점 ' + manwon(be.profit) +
+            '보다 낮아 법인 유지비가 절감액을 먹습니다.';
+    }
+    $('pf-sub').textContent = sub;
+
+    $('pf-g1').textContent = num(ind.totalKeep) + '원';
+    $('pf-g2').textContent = num(corp.totalKeep) + '원';
+    $('pf-g3').textContent = num(ind.total - corp.total) + '원';
+    $('pf-g4').textContent = manwon(be.profit);
+
+    $('pf-b1').textContent = num(profit) + '원 (매출−경비, 급여 ' + num(salary) + '원 차감 전)';
+    $('pf-b2').textContent = num(ind.decided + ind.local) + '원 (산출 ' + num(ind.pit) +
+      ' − 공제, 지방 포함)';
+    $('pf-b3').textContent = num(ind.hi) + ' + ' + num(ind.ltc) + ' + 연금 ' + num(ind.pension) +
+      ' = ' + num(ind.hi + ind.ltc + ind.pension) + '원';
+    $('pf-b4').textContent = num(corp.ctTotal) + '원 (과표 ' + num(corp.taxable) + ' × ' +
+      (corp.faithful ? '20%' : '10%') + ' + 지방)';
+    $('pf-b5').textContent = num(corp.hiAll) + '원 건보·요양 + 4대보험 ' + num(corp.social) + '원';
+    $('pf-b6').textContent = num(corp.repTax) + '원 (근로+배당 종합 ' + num(corp.decided + corp.local) +
+      ' + 원천 ' + num(corp.wh) + ')';
+    $('pf-b7').textContent = '개인 ' + num(ind.totalKeep) + ' · 법인 ' + num(corp.totalKeep) +
+      ' → ' + (win ? '법인 +' : '개인 +') + num(Math.abs(diff)) + '원';
+    $('pf-b8').textContent = '분기점 ' + manwon(be.profit) + ' — ' + manwon(be.before) + '까지 개인 유리, ' +
+      manwon(be.profit) + '부터 법인 유리';
+
+    var ns = [];
+    if (!win) {
+      ns.push('이익 ' + manwon(profit) + '은 분기점 ' + manwon(be.profit) + ' 아래입니다. 전환 1회성 비용(50만~400만원)까지 넣으면 첫해 손실은 더 커집니다.');
+    }
+    if (win && profit >= 250000000 && profit < 500000000) {
+      ns.push('이익 2억 5,000만~5억 구간은 전환은 유리하지만 배당을 최소화하고 법인 안에서 유보·재투자하는 편이 낫습니다. 배당으로 꺼내면 이중과세가 다시 붙습니다.');
+    }
+    if (profit >= 500000000) {
+      ns.push('이익 5억 이상은 세금만 보면 차이가 작습니다(양쪽 모두 최고 구간). 자산 보호·투자·승계 목적이 아니면 전환 실익이 약합니다.');
+    }
+    if (salary <= 0) {
+      ns.push('대표 급여 0원은 대표가 지역가입자가 되어 배당 전액에 건보료가 붙습니다. 이익 2억 기준 급여 0원은 2,400만원보다 연 459만원 더 냅니다.');
+    }
+    ns.push('급여를 2,400만원으로 낮추면 분기점은 ' + manwon(R.breakeven(24000000).profit) +
+      ', 5,000만원으로 올리면 ' + manwon(R.breakeven(50000000).profit) + '입니다.');
+    ns.push('이 표에는 노란우산공제(연 500만원 소득공제)와 연금저축(연 600만원 세액공제)이 반영되지 않았습니다. 개인 쪽에서 이 공제를 채우면 실효 부담이 100만~200만원 낮아져 분기점이 더 올라갑니다.');
+    notes('pf-warn', ns);
+  }
+
+  /* ---------------- ② 급여 vs 배당 ---------------- */
+  function mx() {
+    var profit = int($('mx-profit').value);
+    if (profit <= 0) { CALC.fail($('mx-err'), '연 이익(영업이익)을 입력해 주세요.'); return; }
+    var salary = int($('mx-salary').value);
+    if (salary < 0) { CALC.fail($('mx-err'), '대표 급여는 0원 이상이어야 합니다.'); return; }
+    CALC.showError($('mx-err'), '');
+
+    var r = R.corp({ profit: profit, salary: salary });
+
+    $('mx-main').textContent = num(r.total) + '원';
+    $('mx-main').style.color = '#7fe0c8';
+
+    var sub;
+    if (r.regional) {
+      sub = '급여 0원이면 대표는 지역가입자입니다. 배당 ' + num(r.div) + '원 전액에 건보료가 붙어 ' +
+            num(r.hiAll) + '원입니다.';
+    } else if (r.divEx > 0) {
+      sub = '배당 ' + num(r.div20) + '원은 15.4%로 종결되고, 초과 ' + num(r.divEx) +
+            '원은 종합과세에 배당가산 ' + num(r.gross) + '원이 붙습니다.';
+    } else {
+      sub = '배당 ' + num(r.div) + '원이 모두 2,000만원 이하 구간이라 15.4% 원천징수로 끝납니다.';
+    }
+    $('mx-sub').textContent = sub;
+
+    $('mx-g1').textContent = num(r.ctTotal) + '원';
+    $('mx-g2').textContent = num(r.div) + '원';
+    $('mx-g3').textContent = num(r.repTax) + '원';
+    $('mx-g4').textContent = num(r.hiAll) + '원';
+
+    $('mx-b1').textContent = num(r.wageInc) + '원 (급여 ' + num(r.salary) + ' − 근로소득공제 ' +
+      num(R.workDed(r.salary)) + ')';
+    $('mx-b2').textContent = num(r.taxable) + '원 (이익 ' + num(r.profit) + ' − 급여 − 법인부담 보험료 ' +
+      num(r.erPension + r.erEmp + r.ind + r.erHi + r.erLtc) + ')';
+    $('mx-b3').textContent = num(r.ctTotal) + '원 (법인세 ' + num(r.ct) + ' + 지방 ' + num(r.cl) + ')';
+    $('mx-b4').textContent = num(r.div20) + ' × 15.4% = ' + num(r.wh) + '원 (종결)';
+    $('mx-b5').textContent = num(r.divEx) + '원 + 가산 11% ' + num(r.gross) + '원 → 종합과세';
+    $('mx-b6').textContent = num(r.hiExt) + '원 (초과배당 ' + num(r.divEx) + ' × 7.19%, 본인부담)';
+    $('mx-b7').textContent = num(r.repTax) + '원 (결정세액 ' + num(r.decided) + ' + 지방 ' +
+      num(r.local) + ' + 원천 ' + num(r.wh) + ')';
+    $('mx-b8').textContent = num(r.total) + '원 (4대보험 ' + num(r.social) + ' + 건보·요양 ' +
+      num(r.hiAll) + ' + 법인세 ' + num(r.ctTotal) + ' + 대표 세금 ' + num(r.repTax) + ')';
+
+    var ns = [];
+    if (r.regional) {
+      ns.push('급여 0원은 세금만 보면 최악입니다. 배당 전액이 건보료 대상이 되고, 근로소득공제·근로소득세액공제도 받지 못합니다.');
+    } else if (r.salary > 60000000) {
+      ns.push('급여 6,000만원을 넘으면 4대보험이 정률로 붙어 3,600만원 기준보다 연 70만~180만원 비싸집니다. 다만 퇴직금·실업급여·신용평가를 함께 보세요.');
+    }
+    if (r.divEx > 0) {
+      ns.push('배당 2,000만원 초과분은 종합과세되고 배당가산 11%가 붙습니다(소득세법 §17③, 2027-01-01 이후 지급분). 가산액은 배당세액공제로 돌려받지만, 다른 소득이 많을수록 한계세율이 높아집니다.');
+    }
+    ns.push('2,000만원 초과 배당은 직장가입자의 보수외소득으로 잡혀 건보료가 추가됩니다. 이 화면은 초과분에 7.19%만 적용했습니다(소득월액보험료).');
+    ns.push('장기요양보험료는 이 화면에서 건보료(보수분+보수외분)의 13.90%로 계산했습니다. 고지서에서는 보수월액 기준으로 부과되므로 실제와 몇만원 차이가 날 수 있습니다.');
+    notes('mx-warn', ns);
+  }
+
+  /* ---------------- ③ 성실신고 함정 ---------------- */
+  function sf() {
+    var profit = int($('sf-profit').value);
+    if (profit <= 0) { CALC.fail($('sf-err'), '연 이익(법인 과세표준의 기초)을 입력해 주세요.'); return; }
+    var salary = int($('sf-salary').value);
+    if (salary < 0) { CALC.fail($('sf-err'), '대표 급여는 0원 이상이어야 합니다.'); return; }
+    CALC.showError($('sf-err'), '');
+
+    var r = R.faithful({ profit: profit, salary: salary, faithful: $('sf-on').value === 'y' });
+
+    var sel = r.on ? r.strict : r.normal;
+    $('sf-main').textContent = num(sel.ctTotal) + '원';
+    $('sf-main').style.color = r.on ? '#ffb3ab' : '#7fe0c8';
+
+    var sub;
+    if (r.on) {
+      sub = '성실신고확인대상 법인은 2억원 이하도 20%입니다(법인세법 §55①2호). 과세표준 ' +
+            num(sel.taxable) + '원에 20%가 적용되어 법인세+지방이 ' + num(sel.ctTotal) +
+            '원이고, 일반 법인(10%)보다 ' + num(r.ctDelta) + '원 많습니다.';
+    } else {
+      sub = '성실신고 대상이 아니면 2억원 이하 구간에 10%가 적용되어 법인세+지방이 ' +
+            num(sel.ctTotal) + '원입니다. 대상이 되면 20%로 ' + num(r.ctDelta) + '원 늘어납니다.';
+    }
+    $('sf-sub').textContent = sub;
+
+    $('sf-g1').textContent = num(r.normal.ctTotal) + '원';
+    $('sf-g2').textContent = num(r.strict.ctTotal) + '원';
+    $('sf-g3').textContent = num(r.totalDelta) + '원';
+    $('sf-g4').textContent = (r.on ? '20%' : '10%');
+
+    $('sf-b1').textContent = num(r.normal.taxable) + '원 (급여 ' + num(salary) + ' + 법인부담 보험료 차감)';
+    $('sf-b2').textContent = num(r.normal.ct) + ' + ' + num(r.normal.cl) + ' = ' + num(r.normal.ctTotal) + '원 (10%)';
+    $('sf-b3').textContent = num(r.strict.ct) + ' + ' + num(r.strict.cl) + ' = ' + num(r.strict.ctTotal) + '원 (20%)';
+    $('sf-b4').textContent = num(r.ctDelta) + '원 (법인세+지방 차액)';
+    $('sf-b5').textContent = '일반 ' + num(r.normal.total) + ' · 성실신고 ' + num(r.strict.total) + '원';
+    $('sf-b6').textContent = num(r.totalDelta * 3) + '원 (3년 누적, 요율·이익이 같다는 가정)';
+    $('sf-b7').textContent = num(profit) + '원 이익 — 과세표준 ' + num(r.normal.taxable) + '원은 2억 미만입니다';
+    $('sf-b8').textContent = r.totalDelta > 0
+      ? '전환 후 3년간 확인서 제출 의무 + 20% 세율 — 업종 기준(15억/7.5억/5억)부터 확인'
+      : '성실신고 대상 아님 — 10% 구간 유지';
+
+    var ns = [];
+    ns.push('성실신고확인대상 법인은 두 갈래입니다(법인세법 §60조의2①). ① 부동산임대업이 주된 사업이거나 이자·배당·임대소득이 매출의 50% 이상 + 상시근로자 5인 미만 + 지배주주 지분 50% 초과 ② 성실신고확인대상 개인사업자가 전환한 법인(3년간).');
+    ns.push('1인 임대법인은 ①에 거의 해당합니다. 매출이 업종별 기준(부동산임대 5억·전문서비스 5억·도소매 15억 등) 미만이면 ②에는 해당하지 않습니다.');
+    ns.push('성실신고 대상이면 확인서 작성 비용(50만~150만원)이 매년 붙습니다. 세율 20%와 함께 계산해야 실제 손익이 나옵니다.');
+    ns.push('이 화면은 법인세율 차이만 계산합니다. 개인 쪽 성실신고(소득세법 §70의2, 신고기한 6월 30일) 가산세는 별개입니다.');
+    notes('sf-warn', ns);
+  }
+
+  /* ---------------- ④ 업무용승용차 ---------------- */
+  function car() {
+    var dep = int($('cr-dep').value);
+    var other = int($('cr-other').value);
+    if (dep + other <= 0) { CALC.fail($('cr-err'), '감가상각비나 관련비용을 입력해 주세요.'); return; }
+    CALC.showError($('cr-err'), '');
+
+    var ratio = dec($('cr-ratio').value);
+    var clamped = false;
+    if (ratio > 100) { ratio = 100; clamped = true; }
+    if (ratio < 0) { ratio = 0; clamped = true; }
+
+    var r = R.car({
+      year: +$('cr-year').value,
+      kind: $('cr-kind').value,
+      dep: dep, other: other, ratio: ratio,
+      log: $('cr-log').value === 'y'
+    });
+
+    $('cr-main').textContent = num(r.allowed) + '원';
+    $('cr-main').style.color = '#7fe0c8';
+
+    var sub;
+    if (r.carry > 0) {
+      sub = '감가상각 ' + num(r.depIn) + '원(한도) + 유류비 등 ' + num(r.otherUse) + '원입니다. 한도를 넘은 ' +
+            num(r.carry) + '원은 다음 해로 이월됩니다.';
+    } else if (r.logCapped) {
+      sub = '운행기록부가 없어 업무사용비율이 ' + pct(r.applied) + '로 보정됐습니다. 총액이 1,500만원에서 잘립니다.';
+    } else {
+      sub = '감가상각 ' + num(r.depIn) + '원 + 유류비 등 ' + num(r.otherUse) + '원입니다. 한도까지 ' +
+            num(Math.max(0, r.limit - r.depUse)) + '원 남았습니다.';
+    }
+    $('cr-sub').textContent = sub;
+
+    $('cr-g1').textContent = num(r.limit) + '원';
+    $('cr-g2').textContent = pct(r.applied);
+    $('cr-g3').textContent = num(r.carry) + '원';
+    $('cr-g4').textContent = num(r.lost) + '원';
+
+    var kindName = r.kind === 'ev' ? '전기·수소 승용차' : '그 밖의 승용차';
+    var yearName = r.future ? '2027년 예정 — 공포 전' : '2026년 시행 중';
+    $('cr-b1').textContent = num(r.limit) + '원 (' + yearName + ' · ' + kindName + ')';
+    $('cr-b2').textContent = r.logCapped
+      ? pct(r.applied) + ' — 운행기록 없음(1,500만 ÷ ' + num(r.total) + ')'
+      : pct(r.applied) + ' — ' + (r.log ? '운행기록부 기준' : '관련비용 1,500만원 이하라 100%');
+    $('cr-b3').textContent = num(r.depUse) + '원 (' + num(r.dep) + ' × ' + pct(r.applied) + ')';
+    $('cr-b4').textContent = num(r.depIn) + '원 인정 · ' + num(r.carry) + '원 이월';
+    $('cr-b5').textContent = num(r.otherUse) + '원 (' + num(r.other) + ' × ' + pct(r.applied) + ')';
+    $('cr-b6').textContent = num(r.allowed) + '원 (감가상각 ' + num(r.depIn) + ' + 그 밖 ' + num(r.otherUse) + ')';
+    $('cr-b7').textContent = num(r.total) + '원';
+    $('cr-b8').textContent = num(r.out) + '원 (이월 ' + num(r.carry) + ' + 영구 ' + num(r.lost) + ')';
+
+    var ns = [];
+    if (r.future) {
+      ns.push('2027년 값은 2026-12-02 국회를 통과한 개정안(의안 2223414 소득세법 §33의2·2223415 법인세법 §27의2, 2026-12-11 정부 이송)입니다. 2026-12-14 현재 공포 전이라 법률 호수와 부칙 시행일이 확정되지 않았습니다.');
+    }
+    if (r.logCapped) {
+      ns.push('운행기록부를 작성하지 않으면 업무사용비율을 다투는 것이 아니라 총액이 1,500만원에서 잘립니다(영 §78의3⑦).');
+    }
+    if (r.carry > 0) {
+      ns.push('한도 초과 ' + num(r.carry) + '원은 다음 과세기간으로 이월됩니다(영 §78의3⑧). 이월액도 업무사용금액 범위에서만 인정됩니다.');
+    }
+    if (clamped) {
+      ns.push('업무사용비율을 0~100%로 보정했습니다.');
+    }
+    ns.push('한도는 감가상각비와 임차료 중 감가상각비 상당액에 각각 적용됩니다(법 §33의2②). 두 금액을 한 칸에 더해 넣으면 한도를 한 번만 적용하게 됩니다.');
+    ns.push('법인은 법인세법 §27의2, 개인은 소득세법 §33의2로 조문이 다르지만 한도 숫자는 같습니다(2026년 800만원).');
+    notes('cr-warn', ns);
+  }
+
+  var comma = { 'pf-profit': pf, 'pf-salary': pf, 'mx-profit': mx, 'mx-salary': mx,
+                'sf-profit': sf, 'sf-salary': sf,
+                'cr-dep': car, 'cr-other': car, 'cr-ratio': car };
+  for (var id in comma) {
+    if (comma.hasOwnProperty(id)) CALC.bindComma($(id), comma[id]);
+  }
+
+  ['cr-kind', 'cr-year', 'cr-log'].forEach(function (i) { $(i).addEventListener('change', car); });
+  $('sf-on').addEventListener('change', sf);
+  ['pf-salary', 'mx-salary', 'sf-salary'].forEach(function (i) {
+    $(i).addEventListener('change', i.indexOf('pf') === 0 ? pf : i.indexOf('mx') === 0 ? mx : sf);
+  });
+
+  var cta = document.querySelector('.kit-cta');
+  if (cta && cta.getAttribute('data-kit-url')) {
+    cta.hidden = false;
+    var link = cta.querySelector('a.btn');
+    if (link) link.href = cta.getAttribute('data-kit-url');
+  }
+
+  pf();
+  mx();
+  sf();
+  car();
+})();
+</script>
+</body>
+</html>
